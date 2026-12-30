@@ -1,0 +1,3001 @@
+visit_id,department,admission_type,length_of_stay_days,total_bill_inr,insurance_covered_inr,patient_out_of_pocket_inr,readmitted_30d
+VIS-50000,General Medicine,Scheduled,9,21225.09,8736.57,12488.52,No
+VIS-50001,Neurology,Emergency,2,71326.2,63866.56,7459.64,Yes
+VIS-50002,Cardiology,Emergency,6,121550.76,71850.36,49700.4,Yes
+VIS-50003,General Medicine,Emergency,13,18454.24,13427.32,5026.92,Yes
+VIS-50004,Orthopedics,Outpatient,0,3788.08,3378.17,409.91,No
+VIS-50005,Neurology,Outpatient,0,4092.4,2935.45,1156.95,No
+VIS-50006,Orthopedics,Emergency,6,17032.18,9466.93,7565.25,No
+VIS-50007,Pediatrics,Scheduled,12,64572.78,41595.4,22977.38,No
+VIS-50008,Pediatrics,Outpatient,0,2711.99,1224.18,1487.81,No
+VIS-50009,Cardiology,Outpatient,0,2841.73,1377.16,1464.57,No
+VIS-50010,Neurology,Scheduled,1,93938.13,52213.02,41725.11,Yes
+VIS-50011,Orthopedics,Emergency,6,53168.14,23520.28,29647.86,No
+VIS-50012,Pediatrics,Outpatient,0,3217.04,1469.39,1747.65,No
+VIS-50013,Pediatrics,Outpatient,0,3518.97,2884.74,634.23,No
+VIS-50014,General Medicine,Scheduled,7,31382.46,16469.51,14912.95,No
+VIS-50015,Orthopedics,Scheduled,13,40397.61,22674.27,17723.34,Yes
+VIS-50016,Cardiology,Emergency,7,44863.91,21839.41,23024.5,No
+VIS-50017,General Medicine,Scheduled,3,26794.52,16133.17,10661.35,No
+VIS-50018,Pediatrics,Emergency,8,42894.86,32123.78,10771.08,No
+VIS-50019,General Medicine,Outpatient,0,951.74,830.55,121.19,No
+VIS-50020,General Medicine,Outpatient,0,2940.94,1968.64,972.3,No
+VIS-50021,Pediatrics,Emergency,7,38043.36,20928.15,17115.21,Yes
+VIS-50022,Orthopedics,Outpatient,0,1490.78,976.36,514.42,No
+VIS-50023,General Medicine,Scheduled,4,61008.71,28297.72,32710.99,Yes
+VIS-50024,General Medicine,Outpatient,0,1109.66,819.56,290.1,No
+VIS-50025,Orthopedics,Emergency,4,8091.41,4565.45,3525.96,No
+VIS-50026,Neurology,Scheduled,10,126543.24,110399.98,16143.26,No
+VIS-50027,General Medicine,Scheduled,13,55418.29,40414.93,15003.36,No
+VIS-50028,Cardiology,Emergency,13,64700.02,41283.04,23416.98,No
+VIS-50029,Pediatrics,Emergency,7,63523.68,32733.08,30790.6,No
+VIS-50030,Neurology,Outpatient,0,4409.23,1966.38,2442.85,No
+VIS-50031,Neurology,Emergency,2,28622.12,14141.82,14480.3,No
+VIS-50032,Cardiology,Scheduled,5,75769.79,51903.53,23866.26,No
+VIS-50033,Cardiology,Scheduled,13,19097.85,12600.71,6497.14,No
+VIS-50034,Orthopedics,Emergency,6,26465.44,10711.36,15754.08,No
+VIS-50035,Orthopedics,Outpatient,0,1065.17,822.34,242.83,No
+VIS-50036,Cardiology,Scheduled,4,33384.2,14023.79,19360.41,No
+VIS-50037,Pediatrics,Emergency,1,58560.65,25708.65,32852.0,No
+VIS-50038,Orthopedics,Outpatient,0,3924.04,2966.37,957.67,No
+VIS-50039,Orthopedics,Scheduled,11,56475.98,40835.1,15640.88,No
+VIS-50040,Orthopedics,Outpatient,0,920.83,467.52,453.31,No
+VIS-50041,General Medicine,Scheduled,11,39151.24,28635.75,10515.49,No
+VIS-50042,General Medicine,Outpatient,0,3664.09,1500.39,2163.7,No
+VIS-50043,Orthopedics,Scheduled,1,46499.35,25065.15,21434.2,No
+VIS-50044,Orthopedics,Emergency,3,35036.26,27320.34,7715.92,No
+VIS-50045,General Medicine,Emergency,9,12304.49,7842.29,4462.2,No
+VIS-50046,Neurology,Outpatient,0,3663.66,3032.74,630.92,No
+VIS-50047,Neurology,Outpatient,0,4092.6,1930.98,2161.62,No
+VIS-50048,Neurology,Emergency,13,47695.48,39650.12,8045.36,No
+VIS-50049,Orthopedics,Outpatient,0,2796.5,1798.37,998.13,No
+VIS-50050,General Medicine,Outpatient,0,2614.53,1178.47,1436.06,No
+VIS-50051,General Medicine,Scheduled,2,48989.46,20737.82,28251.64,No
+VIS-50052,Orthopedics,Emergency,5,60562.8,24264.39,36298.41,No
+VIS-50053,Neurology,Emergency,7,72263.49,51923.03,20340.46,No
+VIS-50054,Cardiology,Outpatient,0,2511.23,1283.32,1227.91,No
+VIS-50055,Pediatrics,Scheduled,2,18565.29,8780.93,9784.36,No
+VIS-50056,Orthopedics,Outpatient,0,1463.2,1025.28,437.92,Yes
+VIS-50057,Cardiology,Emergency,1,17132.71,10357.99,6774.72,No
+VIS-50058,Pediatrics,Outpatient,0,3825.05,2389.71,1435.34,No
+VIS-50059,General Medicine,Scheduled,7,29142.81,13609.92,15532.89,No
+VIS-50060,Cardiology,Emergency,5,21739.7,11448.27,10291.43,No
+VIS-50061,General Medicine,Scheduled,7,38068.61,17112.08,20956.53,Yes
+VIS-50062,Cardiology,Outpatient,0,2040.8,1158.12,882.68,No
+VIS-50063,Neurology,Emergency,1,141205.41,78270.68,62934.73,No
+VIS-50064,General Medicine,Scheduled,6,31868.08,25138.07,6730.01,No
+VIS-50065,Cardiology,Outpatient,0,1180.31,1054.45,125.86,No
+VIS-50066,Orthopedics,Scheduled,6,43294.68,38947.55,4347.13,No
+VIS-50067,Pediatrics,Scheduled,7,52606.16,31193.97,21412.19,No
+VIS-50068,Neurology,Outpatient,0,2950.84,2350.49,600.35,No
+VIS-50069,General Medicine,Outpatient,0,3666.84,1978.49,1688.35,No
+VIS-50070,Neurology,Scheduled,12,51861.67,24453.21,27408.46,No
+VIS-50071,General Medicine,Outpatient,0,2765.7,1991.24,774.46,No
+VIS-50072,Pediatrics,Scheduled,8,54621.49,34873.06,19748.43,No
+VIS-50073,Orthopedics,Scheduled,9,9510.41,6627.26,2883.15,Yes
+VIS-50074,Pediatrics,Outpatient,0,1759.91,1026.29,733.62,No
+VIS-50075,Neurology,Emergency,13,95376.47,52554.89,42821.58,No
+VIS-50076,Pediatrics,Emergency,10,35362.57,30549.55,4813.02,No
+VIS-50077,General Medicine,Emergency,12,51177.7,43079.08,8098.62,Yes
+VIS-50078,Cardiology,Emergency,13,35694.7,16487.08,19207.62,No
+VIS-50079,Orthopedics,Outpatient,0,3935.13,2857.52,1077.61,Yes
+VIS-50080,Cardiology,Outpatient,0,3088.64,1788.1,1300.54,No
+VIS-50081,Neurology,Emergency,5,39040.69,26694.65,12346.04,No
+VIS-50082,Neurology,Emergency,13,19514.52,9827.48,9687.04,Yes
+VIS-50083,Neurology,Outpatient,0,4433.26,3377.37,1055.89,No
+VIS-50084,General Medicine,Scheduled,4,31637.89,17555.91,14081.98,No
+VIS-50085,General Medicine,Outpatient,0,1790.06,1332.29,457.77,No
+VIS-50086,Orthopedics,Outpatient,0,1467.07,691.88,775.19,No
+VIS-50087,Orthopedics,Outpatient,0,1703.56,795.3,908.26,No
+VIS-50088,Cardiology,Scheduled,5,77135.15,44263.4,32871.75,No
+VIS-50089,Pediatrics,Scheduled,10,56174.31,50477.8,5696.51,No
+VIS-50090,General Medicine,Outpatient,0,1571.4,1305.08,266.32,No
+VIS-50091,Cardiology,Scheduled,5,60969.78,43312.0,17657.78,No
+VIS-50092,Pediatrics,Outpatient,0,3749.93,2079.05,1670.88,Yes
+VIS-50093,Neurology,Scheduled,11,100364.73,48377.96,51986.77,No
+VIS-50094,Orthopedics,Scheduled,9,6722.29,5189.31,1532.98,No
+VIS-50095,Neurology,Scheduled,7,45290.54,22739.0,22551.54,No
+VIS-50096,General Medicine,Scheduled,11,12643.98,7658.63,4985.35,No
+VIS-50097,Cardiology,Emergency,2,17492.18,11625.25,5866.93,Yes
+VIS-50098,Neurology,Scheduled,2,137975.92,61574.95,76400.97,No
+VIS-50099,Pediatrics,Scheduled,1,42259.65,33371.97,8887.68,No
+VIS-50100,General Medicine,Scheduled,2,37506.71,32654.8,4851.91,No
+VIS-50101,Cardiology,Scheduled,2,126390.61,59825.3,66565.31,Yes
+VIS-50102,General Medicine,Outpatient,0,2988.45,2491.71,496.74,Yes
+VIS-50103,Cardiology,Scheduled,5,88832.44,57062.04,31770.4,No
+VIS-50104,Pediatrics,Scheduled,9,17113.82,8007.41,9106.41,No
+VIS-50105,Orthopedics,Emergency,7,42223.31,29721.22,12502.09,Yes
+VIS-50106,Orthopedics,Scheduled,11,45080.16,39000.07,6080.09,No
+VIS-50107,Pediatrics,Scheduled,13,57882.16,50860.71,7021.45,No
+VIS-50108,Neurology,Scheduled,5,68570.41,52105.66,16464.75,No
+VIS-50109,Neurology,Emergency,11,39122.17,25303.7,13818.47,No
+VIS-50110,General Medicine,Outpatient,0,2906.31,1433.8,1472.51,Yes
+VIS-50111,Cardiology,Scheduled,10,141350.14,98940.6,42409.54,No
+VIS-50112,Neurology,Emergency,4,22015.69,15558.38,6457.31,Yes
+VIS-50113,Cardiology,Outpatient,0,812.85,370.29,442.56,No
+VIS-50114,Orthopedics,Outpatient,0,932.88,491.52,441.36,No
+VIS-50115,Orthopedics,Emergency,6,54880.9,30385.78,24495.12,No
+VIS-50116,Orthopedics,Outpatient,0,804.15,667.3,136.85,No
+VIS-50117,Pediatrics,Scheduled,4,18293.09,12653.77,5639.32,No
+VIS-50118,Orthopedics,Emergency,10,63891.82,33348.88,30542.94,No
+VIS-50119,Orthopedics,Outpatient,0,3559.55,1975.64,1583.91,No
+VIS-50120,General Medicine,Scheduled,7,18128.15,8573.68,9554.47,Yes
+VIS-50121,Orthopedics,Outpatient,0,1621.02,684.28,936.74,No
+VIS-50122,General Medicine,Outpatient,0,2495.88,1634.48,861.4,No
+VIS-50123,Orthopedics,Scheduled,13,9559.05,3975.81,5583.24,No
+VIS-50124,General Medicine,Scheduled,3,44183.69,39589.55,4594.14,No
+VIS-50125,Pediatrics,Emergency,12,34796.07,27355.58,7440.49,No
+VIS-50126,General Medicine,Emergency,13,30155.77,23790.97,6364.8,No
+VIS-50127,Pediatrics,Emergency,8,34416.69,26750.64,7666.05,No
+VIS-50128,General Medicine,Emergency,12,21311.65,15356.22,5955.43,No
+VIS-50129,Orthopedics,Emergency,8,17812.83,7748.33,10064.5,Yes
+VIS-50130,Neurology,Emergency,3,21116.45,13260.97,7855.48,No
+VIS-50131,Cardiology,Outpatient,0,3114.29,1680.1,1434.19,No
+VIS-50132,Pediatrics,Scheduled,13,34644.34,19023.67,15620.67,No
+VIS-50133,Orthopedics,Outpatient,0,3430.92,2008.3,1422.62,No
+VIS-50134,General Medicine,Emergency,7,58662.95,32870.7,25792.25,No
+VIS-50135,General Medicine,Outpatient,0,4474.24,3271.13,1203.11,No
+VIS-50136,Cardiology,Emergency,1,42250.52,17057.62,25192.9,Yes
+VIS-50137,Cardiology,Scheduled,5,34337.2,20023.26,14313.94,Yes
+VIS-50138,Pediatrics,Scheduled,9,59726.41,52094.81,7631.6,No
+VIS-50139,Orthopedics,Emergency,2,29095.32,15389.71,13705.61,No
+VIS-50140,Orthopedics,Emergency,3,53206.29,37811.76,15394.53,No
+VIS-50141,Orthopedics,Scheduled,4,13119.8,8924.23,4195.57,No
+VIS-50142,Cardiology,Emergency,2,51213.35,33014.05,18199.3,Yes
+VIS-50143,Pediatrics,Outpatient,0,840.96,387.76,453.2,No
+VIS-50144,Orthopedics,Emergency,10,64392.96,52668.23,11724.73,Yes
+VIS-50145,General Medicine,Outpatient,0,820.88,561.18,259.7,No
+VIS-50146,Cardiology,Outpatient,0,1435.1,960.53,474.57,No
+VIS-50147,Orthopedics,Scheduled,6,38450.63,33629.25,4821.38,No
+VIS-50148,Pediatrics,Emergency,5,56022.5,24728.34,31294.16,No
+VIS-50149,Orthopedics,Outpatient,0,3738.04,2413.92,1324.12,No
+VIS-50150,Cardiology,Scheduled,5,45670.25,34390.01,11280.24,No
+VIS-50151,Cardiology,Scheduled,8,129071.83,103073.71,25998.12,No
+VIS-50152,Cardiology,Scheduled,6,21260.76,8513.59,12747.17,No
+VIS-50153,Orthopedics,Scheduled,1,24910.33,18460.96,6449.37,No
+VIS-50154,Neurology,Scheduled,1,46982.65,41243.86,5738.79,No
+VIS-50155,Pediatrics,Scheduled,10,44351.34,33934.07,10417.27,No
+VIS-50156,Cardiology,Outpatient,0,941.57,573.9,367.67,Yes
+VIS-50157,Cardiology,Outpatient,0,3961.1,3319.42,641.68,Yes
+VIS-50158,Orthopedics,Outpatient,0,4357.03,3656.91,700.12,No
+VIS-50159,Orthopedics,Outpatient,0,1674.16,1245.76,428.4,Yes
+VIS-50160,Cardiology,Outpatient,0,4137.29,3032.82,1104.47,No
+VIS-50161,Cardiology,Scheduled,10,132530.43,75832.64,56697.79,No
+VIS-50162,Orthopedics,Emergency,5,42582.32,22196.05,20386.27,No
+VIS-50163,General Medicine,Scheduled,13,35419.29,25321.47,10097.82,No
+VIS-50164,Orthopedics,Scheduled,12,51481.47,20795.49,30685.98,Yes
+VIS-50165,Orthopedics,Outpatient,0,2716.74,2231.8,484.94,Yes
+VIS-50166,Pediatrics,Emergency,3,49656.12,42274.68,7381.44,No
+VIS-50167,General Medicine,Outpatient,0,1143.34,551.1,592.24,No
+VIS-50168,Pediatrics,Emergency,12,22111.54,15174.1,6937.44,No
+VIS-50169,Cardiology,Outpatient,0,2259.05,1104.98,1154.07,No
+VIS-50170,Cardiology,Outpatient,0,1558.69,1008.88,549.81,No
+VIS-50171,General Medicine,Outpatient,0,1652.42,1188.44,463.98,No
+VIS-50172,General Medicine,Scheduled,8,50700.81,30180.59,20520.22,No
+VIS-50173,General Medicine,Scheduled,11,15414.19,13062.21,2351.98,No
+VIS-50174,Pediatrics,Outpatient,0,1214.92,1027.33,187.59,No
+VIS-50175,Pediatrics,Outpatient,0,1837.37,1222.53,614.84,No
+VIS-50176,Orthopedics,Scheduled,2,14603.02,10079.52,4523.5,No
+VIS-50177,Pediatrics,Outpatient,0,1551.46,622.69,928.77,No
+VIS-50178,Neurology,Scheduled,5,116135.15,66077.24,50057.91,Yes
+VIS-50179,Pediatrics,Emergency,12,31463.81,24553.94,6909.87,No
+VIS-50180,Orthopedics,Outpatient,0,2406.14,2158.38,247.76,No
+VIS-50181,General Medicine,Scheduled,6,36491.44,31843.97,4647.47,No
+VIS-50182,Orthopedics,Emergency,3,10346.74,4628.04,5718.7,No
+VIS-50183,General Medicine,Emergency,8,64230.64,39090.62,25140.02,No
+VIS-50184,Orthopedics,Scheduled,8,55827.27,23856.23,31971.04,No
+VIS-50185,Cardiology,Outpatient,0,1883.22,1541.82,341.4,No
+VIS-50186,Neurology,Emergency,6,19547.68,14954.56,4593.12,No
+VIS-50187,General Medicine,Scheduled,9,42039.41,36190.62,5848.79,No
+VIS-50188,Orthopedics,Scheduled,3,40526.6,26376.88,14149.72,No
+VIS-50189,Pediatrics,Outpatient,0,1946.78,879.24,1067.54,No
+VIS-50190,General Medicine,Scheduled,3,25435.48,17601.17,7834.31,No
+VIS-50191,Orthopedics,Emergency,8,36546.18,30464.04,6082.14,No
+VIS-50192,Orthopedics,Scheduled,13,57750.7,24545.57,33205.13,No
+VIS-50193,Orthopedics,Emergency,12,11552.85,9327.96,2224.89,No
+VIS-50194,Pediatrics,Scheduled,10,35589.35,25332.58,10256.77,No
+VIS-50195,Pediatrics,Outpatient,0,2416.91,1126.55,1290.36,No
+VIS-50196,Pediatrics,Scheduled,4,32983.53,24064.11,8919.42,No
+VIS-50197,General Medicine,Emergency,10,59585.35,25684.01,33901.34,No
+VIS-50198,Cardiology,Scheduled,1,84397.95,41120.86,43277.09,No
+VIS-50199,Cardiology,Outpatient,0,3371.22,1446.83,1924.39,No
+VIS-50200,Cardiology,Scheduled,8,133384.88,92324.32,41060.56,No
+VIS-50201,Neurology,Scheduled,8,52220.11,28400.71,23819.4,No
+VIS-50202,Cardiology,Scheduled,5,59707.09,32493.95,27213.14,No
+VIS-50203,Orthopedics,Scheduled,11,18594.55,13448.16,5146.39,No
+VIS-50204,General Medicine,Emergency,12,44111.28,20070.57,24040.71,Yes
+VIS-50205,Cardiology,Outpatient,0,1739.02,1246.18,492.84,No
+VIS-50206,Pediatrics,Outpatient,0,1668.31,1249.48,418.83,No
+VIS-50207,Pediatrics,Scheduled,12,64204.78,53207.92,10996.86,No
+VIS-50208,Cardiology,Outpatient,0,3380.18,2486.88,893.3,No
+VIS-50209,Cardiology,Scheduled,2,120312.01,87432.65,32879.36,No
+VIS-50210,General Medicine,Emergency,7,63128.49,45975.63,17152.86,No
+VIS-50211,General Medicine,Scheduled,4,63263.45,26607.2,36656.25,No
+VIS-50212,General Medicine,Scheduled,8,24986.24,15513.15,9473.09,No
+VIS-50213,Pediatrics,Emergency,11,36125.42,24405.9,11719.52,No
+VIS-50214,Pediatrics,Scheduled,10,60404.12,44248.81,16155.31,No
+VIS-50215,General Medicine,Scheduled,11,6537.94,3567.13,2970.81,Yes
+VIS-50216,Neurology,Emergency,6,133852.74,98911.34,34941.4,No
+VIS-50217,General Medicine,Scheduled,7,56480.0,33770.94,22709.06,No
+VIS-50218,Orthopedics,Outpatient,0,2531.55,1918.06,613.49,Yes
+VIS-50219,Neurology,Scheduled,10,80750.67,39771.45,40979.22,No
+VIS-50220,Pediatrics,Emergency,11,7859.76,4341.27,3518.49,No
+VIS-50221,General Medicine,Outpatient,0,2856.37,2498.75,357.62,No
+VIS-50222,General Medicine,Outpatient,0,1255.5,977.98,277.52,No
+VIS-50223,Cardiology,Scheduled,2,47102.8,40004.98,7097.82,Yes
+VIS-50224,Cardiology,Emergency,5,118937.71,59480.27,59457.44,Yes
+VIS-50225,Pediatrics,Outpatient,0,2667.3,2324.39,342.91,No
+VIS-50226,Pediatrics,Outpatient,0,3581.98,2765.62,816.36,No
+VIS-50227,General Medicine,Outpatient,0,4247.66,2953.33,1294.33,No
+VIS-50228,Cardiology,Outpatient,0,1433.28,582.45,850.83,No
+VIS-50229,General Medicine,Emergency,4,20570.62,8762.14,11808.48,No
+VIS-50230,Pediatrics,Scheduled,3,40219.16,31621.27,8597.89,No
+VIS-50231,General Medicine,Emergency,7,61975.4,45520.12,16455.28,No
+VIS-50232,General Medicine,Scheduled,1,51758.04,26232.76,25525.28,No
+VIS-50233,General Medicine,Outpatient,0,3165.47,1964.64,1200.83,No
+VIS-50234,Neurology,Scheduled,13,102330.09,74494.69,27835.4,No
+VIS-50235,General Medicine,Scheduled,13,30957.55,12619.31,18338.24,No
+VIS-50236,General Medicine,Outpatient,0,2293.78,1694.13,599.65,No
+VIS-50237,Pediatrics,Emergency,6,64210.01,38575.76,25634.25,Yes
+VIS-50238,Pediatrics,Scheduled,11,56383.23,25227.8,31155.43,No
+VIS-50239,General Medicine,Scheduled,3,50654.12,24403.8,26250.32,No
+VIS-50240,Cardiology,Outpatient,0,3462.95,2123.89,1339.06,No
+VIS-50241,General Medicine,Emergency,7,39026.69,27833.07,11193.62,No
+VIS-50242,Pediatrics,Outpatient,0,2017.66,1154.45,863.21,No
+VIS-50243,Orthopedics,Emergency,9,30971.21,14093.32,16877.89,No
+VIS-50244,Pediatrics,Scheduled,3,8531.45,6937.43,1594.02,No
+VIS-50245,Neurology,Scheduled,1,23878.08,15523.92,8354.16,No
+VIS-50246,Cardiology,Outpatient,0,2222.51,1203.38,1019.13,No
+VIS-50247,Neurology,Scheduled,3,27388.79,20313.05,7075.74,No
+VIS-50248,General Medicine,Outpatient,0,2272.88,1291.31,981.57,No
+VIS-50249,General Medicine,Emergency,9,17804.98,10342.16,7462.82,Yes
+VIS-50250,Pediatrics,Emergency,10,26001.87,14009.95,11991.92,Yes
+VIS-50251,Orthopedics,Outpatient,0,2203.21,1278.91,924.3,No
+VIS-50252,Pediatrics,Outpatient,0,3738.98,1986.11,1752.87,No
+VIS-50253,Cardiology,Emergency,4,103188.91,91962.25,11226.66,Yes
+VIS-50254,General Medicine,Emergency,12,53894.2,28497.38,25396.82,No
+VIS-50255,General Medicine,Emergency,11,26893.21,19458.04,7435.17,No
+VIS-50256,Cardiology,Scheduled,3,121835.98,60440.21,61395.77,No
+VIS-50257,Pediatrics,Emergency,7,61979.19,42046.66,19932.53,No
+VIS-50258,Cardiology,Outpatient,0,1826.52,1195.39,631.13,No
+VIS-50259,Orthopedics,Scheduled,12,48121.83,32571.43,15550.4,No
+VIS-50260,Cardiology,Emergency,7,19655.94,11365.17,8290.77,No
+VIS-50261,Cardiology,Outpatient,0,2727.87,2278.85,449.02,No
+VIS-50262,Pediatrics,Scheduled,4,14380.4,7893.98,6486.42,No
+VIS-50263,General Medicine,Outpatient,0,3881.95,3244.11,637.84,No
+VIS-50264,Cardiology,Outpatient,0,2332.86,1407.11,925.75,No
+VIS-50265,General Medicine,Outpatient,0,3035.94,2204.51,831.43,No
+VIS-50266,Cardiology,Scheduled,9,89430.85,36222.54,53208.31,No
+VIS-50267,Cardiology,Emergency,9,25869.41,16051.66,9817.75,No
+VIS-50268,Neurology,Scheduled,2,25319.01,18351.94,6967.07,No
+VIS-50269,Pediatrics,Scheduled,7,39291.62,21563.43,17728.19,No
+VIS-50270,Orthopedics,Outpatient,0,1965.43,1102.06,863.37,Yes
+VIS-50271,Pediatrics,Emergency,8,11684.67,6993.24,4691.43,Yes
+VIS-50272,Neurology,Scheduled,8,53230.35,28454.14,24776.21,No
+VIS-50273,General Medicine,Scheduled,10,16438.97,11532.53,4906.44,Yes
+VIS-50274,Cardiology,Scheduled,1,17275.0,7334.67,9940.33,No
+VIS-50275,Cardiology,Emergency,2,62518.02,50987.85,11530.17,Yes
+VIS-50276,Cardiology,Outpatient,0,3318.75,2920.48,398.27,No
+VIS-50277,Cardiology,Outpatient,0,1219.0,588.56,630.44,Yes
+VIS-50278,General Medicine,Emergency,8,40108.18,20557.75,19550.43,No
+VIS-50279,Cardiology,Scheduled,13,32169.25,28129.73,4039.52,Yes
+VIS-50280,Neurology,Outpatient,0,1053.01,507.63,545.38,No
+VIS-50281,General Medicine,Outpatient,0,1141.23,517.17,624.06,No
+VIS-50282,General Medicine,Emergency,7,17588.4,14011.46,3576.94,No
+VIS-50283,Cardiology,Scheduled,7,73926.12,54618.87,19307.25,No
+VIS-50284,General Medicine,Outpatient,0,2444.65,1808.88,635.77,No
+VIS-50285,General Medicine,Emergency,1,33587.06,17241.0,16346.06,No
+VIS-50286,Neurology,Outpatient,0,2190.76,1288.08,902.68,No
+VIS-50287,Pediatrics,Outpatient,0,4056.67,1945.84,2110.83,Yes
+VIS-50288,Pediatrics,Outpatient,0,4072.96,1958.29,2114.67,Yes
+VIS-50289,General Medicine,Emergency,2,44474.3,28812.28,15662.02,No
+VIS-50290,Pediatrics,Emergency,2,24442.78,17998.57,6444.21,No
+VIS-50291,Orthopedics,Scheduled,3,16101.5,9022.65,7078.85,No
+VIS-50292,General Medicine,Outpatient,0,3381.61,2156.39,1225.22,No
+VIS-50293,Cardiology,Outpatient,0,4487.2,2576.45,1910.75,No
+VIS-50294,Neurology,Outpatient,0,3831.52,3285.11,546.41,No
+VIS-50295,Pediatrics,Scheduled,3,24667.47,18542.65,6124.82,No
+VIS-50296,Neurology,Emergency,3,37512.92,26730.82,10782.1,No
+VIS-50297,Neurology,Scheduled,12,120746.47,92390.36,28356.11,No
+VIS-50298,Cardiology,Emergency,4,65497.76,34974.36,30523.4,No
+VIS-50299,Cardiology,Outpatient,0,2964.39,2563.89,400.5,No
+VIS-50300,Cardiology,Scheduled,4,17653.13,8822.06,8831.07,No
+VIS-50301,General Medicine,Scheduled,9,53382.97,25038.9,28344.07,No
+VIS-50302,Pediatrics,Outpatient,0,1548.36,1320.75,227.61,No
+VIS-50303,Cardiology,Scheduled,3,113547.34,60175.11,53372.23,No
+VIS-50304,Pediatrics,Outpatient,0,3243.14,2672.94,570.2,No
+VIS-50305,Orthopedics,Outpatient,0,2326.23,1276.7,1049.53,No
+VIS-50306,Cardiology,Emergency,3,82957.19,45397.21,37559.98,No
+VIS-50307,General Medicine,Emergency,9,37257.83,32745.5,4512.33,No
+VIS-50308,General Medicine,Emergency,4,18514.94,16342.21,2172.73,No
+VIS-50309,Pediatrics,Emergency,6,12754.64,11235.51,1519.13,No
+VIS-50310,Pediatrics,Outpatient,0,3797.31,1779.42,2017.89,No
+VIS-50311,Pediatrics,Emergency,10,46405.48,31827.03,14578.45,No
+VIS-50312,Pediatrics,Outpatient,0,3099.04,1296.09,1802.95,No
+VIS-50313,Neurology,Outpatient,0,1829.93,1360.06,469.87,No
+VIS-50314,General Medicine,Emergency,5,29126.35,21424.22,7702.13,No
+VIS-50315,Pediatrics,Scheduled,11,13835.94,12399.25,1436.69,No
+VIS-50316,Cardiology,Scheduled,12,112337.14,94240.73,18096.41,No
+VIS-50317,General Medicine,Outpatient,0,855.73,435.65,420.08,No
+VIS-50318,Orthopedics,Emergency,10,5172.8,3216.96,1955.84,No
+VIS-50319,Neurology,Outpatient,0,2727.55,1441.91,1285.64,No
+VIS-50320,Cardiology,Outpatient,0,2073.66,878.97,1194.69,No
+VIS-50321,Cardiology,Scheduled,3,31131.21,18405.83,12725.38,No
+VIS-50322,Cardiology,Emergency,8,108164.96,49090.82,59074.14,No
+VIS-50323,Orthopedics,Scheduled,11,60924.48,47670.16,13254.32,No
+VIS-50324,Pediatrics,Outpatient,0,1838.49,1093.37,745.12,No
+VIS-50325,Orthopedics,Emergency,5,41159.69,17106.78,24052.91,No
+VIS-50326,Orthopedics,Scheduled,8,49691.24,26602.2,23089.04,No
+VIS-50327,General Medicine,Emergency,12,41948.27,23758.3,18189.97,No
+VIS-50328,General Medicine,Outpatient,0,2216.99,1389.16,827.83,No
+VIS-50329,Pediatrics,Scheduled,6,38337.4,28392.59,9944.81,No
+VIS-50330,Orthopedics,Outpatient,0,3481.02,2763.73,717.29,No
+VIS-50331,General Medicine,Outpatient,0,4289.82,3830.39,459.43,Yes
+VIS-50332,Neurology,Scheduled,9,114722.33,94888.33,19834.0,No
+VIS-50333,Pediatrics,Outpatient,0,1965.77,1236.09,729.68,No
+VIS-50334,General Medicine,Emergency,2,45309.8,20513.78,24796.02,No
+VIS-50335,Pediatrics,Emergency,7,59973.44,43900.43,16073.01,No
+VIS-50336,Orthopedics,Outpatient,0,2720.22,1662.57,1057.65,No
+VIS-50337,General Medicine,Scheduled,10,10735.41,6471.27,4264.14,No
+VIS-50338,General Medicine,Outpatient,0,3172.34,1804.66,1367.68,No
+VIS-50339,General Medicine,Outpatient,0,3038.4,1471.88,1566.52,No
+VIS-50340,General Medicine,Outpatient,0,1297.4,576.56,720.84,No
+VIS-50341,Orthopedics,Outpatient,0,1686.38,1365.03,321.35,No
+VIS-50342,General Medicine,Scheduled,4,45315.17,22316.92,22998.25,Yes
+VIS-50343,General Medicine,Emergency,10,63419.38,47559.36,15860.02,No
+VIS-50344,Pediatrics,Scheduled,7,15426.82,11776.54,3650.28,Yes
+VIS-50345,Neurology,Emergency,9,93673.3,51864.49,41808.81,No
+VIS-50346,Pediatrics,Emergency,10,33431.03,22670.05,10760.98,No
+VIS-50347,Cardiology,Scheduled,12,57177.41,43207.63,13969.78,No
+VIS-50348,Pediatrics,Outpatient,0,4182.56,1954.19,2228.37,No
+VIS-50349,Cardiology,Emergency,1,136653.62,66232.81,70420.81,No
+VIS-50350,Pediatrics,Outpatient,0,1404.28,1065.54,338.74,No
+VIS-50351,Cardiology,Scheduled,5,105940.03,57200.44,48739.59,Yes
+VIS-50352,Pediatrics,Scheduled,6,51442.89,23334.34,28108.55,No
+VIS-50353,Orthopedics,Emergency,4,60395.66,39868.47,20527.19,No
+VIS-50354,General Medicine,Outpatient,0,1070.6,859.89,210.71,No
+VIS-50355,Pediatrics,Scheduled,13,60915.06,33691.01,27224.05,No
+VIS-50356,Pediatrics,Scheduled,10,19781.5,10489.46,9292.04,No
+VIS-50357,General Medicine,Scheduled,6,56492.7,28465.76,28026.94,No
+VIS-50358,Pediatrics,Scheduled,1,54692.11,34912.35,19779.76,No
+VIS-50359,Cardiology,Scheduled,8,117550.14,80684.13,36866.01,No
+VIS-50360,Cardiology,Scheduled,6,51069.73,23864.01,27205.72,Yes
+VIS-50361,Orthopedics,Scheduled,10,50583.64,40503.17,10080.47,No
+VIS-50362,Orthopedics,Outpatient,0,1768.73,1176.27,592.46,No
+VIS-50363,General Medicine,Scheduled,4,23585.7,16070.84,7514.86,No
+VIS-50364,Neurology,Emergency,5,120682.21,55366.51,65315.7,Yes
+VIS-50365,Cardiology,Outpatient,0,2962.0,2107.83,854.17,No
+VIS-50366,Orthopedics,Emergency,8,23082.22,17061.45,6020.77,No
+VIS-50367,Pediatrics,Scheduled,13,46974.01,28274.01,18700.0,No
+VIS-50368,Cardiology,Outpatient,0,3973.17,2779.66,1193.51,No
+VIS-50369,Cardiology,Emergency,2,86159.53,44519.41,41640.12,Yes
+VIS-50370,General Medicine,Emergency,4,18121.6,13041.05,5080.55,Yes
+VIS-50371,Pediatrics,Scheduled,7,39784.92,26517.04,13267.88,No
+VIS-50372,General Medicine,Scheduled,2,40134.87,27749.25,12385.62,Yes
+VIS-50373,Orthopedics,Emergency,6,42854.22,22534.92,20319.3,No
+VIS-50374,Orthopedics,Scheduled,11,51846.73,41194.96,10651.77,No
+VIS-50375,General Medicine,Emergency,12,63849.27,51908.23,11941.04,No
+VIS-50376,Neurology,Emergency,12,26620.48,12042.46,14578.02,No
+VIS-50377,Neurology,Outpatient,0,1509.02,1258.24,250.78,No
+VIS-50378,Neurology,Emergency,9,120389.77,94860.71,25529.06,Yes
+VIS-50379,Pediatrics,Outpatient,0,2757.09,1865.51,891.58,No
+VIS-50380,General Medicine,Outpatient,0,3558.8,1521.56,2037.24,No
+VIS-50381,General Medicine,Emergency,11,29959.74,19822.38,10137.36,No
+VIS-50382,Neurology,Emergency,13,123567.66,78378.08,45189.58,No
+VIS-50383,Neurology,Outpatient,0,2358.32,1206.83,1151.49,No
+VIS-50384,Cardiology,Outpatient,0,4302.74,3514.34,788.4,Yes
+VIS-50385,Pediatrics,Outpatient,0,2246.84,1258.84,988.0,No
+VIS-50386,Pediatrics,Outpatient,0,1841.17,1270.64,570.53,No
+VIS-50387,Cardiology,Outpatient,0,1177.5,736.27,441.23,Yes
+VIS-50388,Neurology,Outpatient,0,3939.46,3306.13,633.33,No
+VIS-50389,Cardiology,Emergency,2,138265.27,89939.35,48325.92,No
+VIS-50390,Pediatrics,Scheduled,13,58657.42,31616.28,27041.14,No
+VIS-50391,General Medicine,Outpatient,0,3611.82,2748.86,862.96,No
+VIS-50392,Orthopedics,Outpatient,0,2399.46,1880.45,519.01,No
+VIS-50393,Pediatrics,Emergency,4,23479.74,20364.59,3115.15,No
+VIS-50394,Orthopedics,Outpatient,0,1852.9,1432.49,420.41,No
+VIS-50395,Cardiology,Outpatient,0,3610.38,1533.67,2076.71,No
+VIS-50396,Neurology,Emergency,10,57867.2,47135.1,10732.1,No
+VIS-50397,Orthopedics,Scheduled,13,52107.11,33409.11,18698.0,Yes
+VIS-50398,Cardiology,Emergency,10,142643.0,67485.24,75157.76,No
+VIS-50399,Pediatrics,Scheduled,5,16330.63,14521.81,1808.82,No
+VIS-50400,Neurology,Scheduled,10,27176.92,19703.81,7473.11,No
+VIS-50401,Pediatrics,Scheduled,8,12167.36,10295.43,1871.93,Yes
+VIS-50402,Orthopedics,Scheduled,5,8539.87,4174.57,4365.3,No
+VIS-50403,General Medicine,Scheduled,5,46455.62,36617.15,9838.47,No
+VIS-50404,Cardiology,Scheduled,10,90866.75,63448.12,27418.63,No
+VIS-50405,Neurology,Emergency,9,87075.52,51649.97,35425.55,Yes
+VIS-50406,Pediatrics,Emergency,10,39896.65,20221.09,19675.56,No
+VIS-50407,General Medicine,Scheduled,6,9172.4,5231.7,3940.7,No
+VIS-50408,Pediatrics,Outpatient,0,1877.63,1252.46,625.17,No
+VIS-50409,General Medicine,Scheduled,5,20950.82,16059.19,4891.63,No
+VIS-50410,Orthopedics,Scheduled,3,33741.54,20851.34,12890.2,No
+VIS-50411,Pediatrics,Outpatient,0,4052.29,2416.25,1636.04,No
+VIS-50412,Pediatrics,Outpatient,0,4397.0,1777.62,2619.38,No
+VIS-50413,Orthopedics,Outpatient,0,3064.57,2680.43,384.14,No
+VIS-50414,Cardiology,Emergency,12,44823.5,35202.61,9620.89,No
+VIS-50415,Neurology,Scheduled,1,62630.97,56239.15,6391.82,No
+VIS-50416,Orthopedics,Scheduled,6,24524.69,21095.31,3429.38,No
+VIS-50417,Orthopedics,Outpatient,0,1555.05,1293.01,262.04,No
+VIS-50418,Cardiology,Outpatient,0,4420.47,1896.56,2523.91,No
+VIS-50419,General Medicine,Emergency,10,12893.61,9126.17,3767.44,Yes
+VIS-50420,Orthopedics,Emergency,12,38985.18,19986.83,18998.35,Yes
+VIS-50421,Orthopedics,Outpatient,0,3755.09,3157.17,597.92,No
+VIS-50422,Pediatrics,Scheduled,9,61374.83,49706.51,11668.32,No
+VIS-50423,General Medicine,Emergency,11,17057.13,8276.07,8781.06,Yes
+VIS-50424,Pediatrics,Outpatient,0,1511.4,1198.9,312.5,No
+VIS-50425,General Medicine,Emergency,4,34832.13,31121.05,3711.08,No
+VIS-50426,General Medicine,Emergency,8,28060.86,16240.4,11820.46,No
+VIS-50427,General Medicine,Scheduled,2,19960.08,11629.18,8330.9,No
+VIS-50428,Pediatrics,Outpatient,0,1149.26,474.15,675.11,No
+VIS-50429,General Medicine,Scheduled,11,26878.68,20522.15,6356.53,No
+VIS-50430,Orthopedics,Scheduled,2,21894.16,17809.8,4084.36,No
+VIS-50431,Pediatrics,Emergency,4,15321.41,6485.67,8835.74,No
+VIS-50432,Cardiology,Emergency,2,60965.44,53201.03,7764.41,No
+VIS-50433,Orthopedics,Emergency,6,9897.97,4322.79,5575.18,No
+VIS-50434,Orthopedics,Outpatient,0,4193.32,2870.03,1323.29,No
+VIS-50435,Orthopedics,Emergency,8,40940.14,35358.88,5581.26,No
+VIS-50436,Cardiology,Outpatient,0,2573.21,2223.72,349.49,No
+VIS-50437,Cardiology,Emergency,3,29245.6,13646.87,15598.73,No
+VIS-50438,Pediatrics,Outpatient,0,3676.53,3256.16,420.37,No
+VIS-50439,Pediatrics,Outpatient,0,1079.01,577.5,501.51,Yes
+VIS-50440,Pediatrics,Scheduled,3,64105.51,36592.8,27512.71,No
+VIS-50441,Cardiology,Scheduled,4,124084.71,91519.71,32565.0,No
+VIS-50442,General Medicine,Emergency,12,33258.33,15167.35,18090.98,No
+VIS-50443,Orthopedics,Emergency,5,45308.6,30227.56,15081.04,No
+VIS-50444,Pediatrics,Outpatient,0,1129.01,912.23,216.78,No
+VIS-50445,Pediatrics,Emergency,3,34312.02,22237.51,12074.51,No
+VIS-50446,Neurology,Emergency,6,121002.32,52095.12,68907.2,Yes
+VIS-50447,Orthopedics,Scheduled,5,9691.77,7777.89,1913.88,No
+VIS-50448,Cardiology,Outpatient,0,1603.04,833.82,769.22,No
+VIS-50449,General Medicine,Scheduled,8,51638.07,41455.93,10182.14,No
+VIS-50450,Orthopedics,Scheduled,10,32504.58,28249.11,4255.47,Yes
+VIS-50451,Pediatrics,Outpatient,0,3260.34,2534.61,725.73,No
+VIS-50452,Neurology,Outpatient,0,3827.13,1594.29,2232.84,Yes
+VIS-50453,General Medicine,Outpatient,0,1338.19,976.57,361.62,No
+VIS-50454,Cardiology,Emergency,4,74317.51,39839.77,34477.74,No
+VIS-50455,Pediatrics,Outpatient,0,2881.6,1439.32,1442.28,No
+VIS-50456,General Medicine,Outpatient,0,3075.45,2400.13,675.32,No
+VIS-50457,Orthopedics,Scheduled,6,55866.1,30434.23,25431.87,No
+VIS-50458,Cardiology,Scheduled,9,75356.7,35552.89,39803.81,No
+VIS-50459,Pediatrics,Emergency,6,24033.89,11667.26,12366.63,No
+VIS-50460,Cardiology,Scheduled,10,118718.17,87689.04,31029.13,No
+VIS-50461,General Medicine,Emergency,5,58812.47,36977.02,21835.45,No
+VIS-50462,Neurology,Scheduled,11,59703.36,30109.28,29594.08,No
+VIS-50463,Cardiology,Outpatient,0,3487.46,1533.95,1953.51,No
+VIS-50464,Pediatrics,Outpatient,0,1584.07,1375.97,208.1,No
+VIS-50465,Cardiology,Outpatient,0,1133.3,1018.57,114.73,No
+VIS-50466,General Medicine,Scheduled,8,27592.16,16474.89,11117.27,Yes
+VIS-50467,Orthopedics,Emergency,4,29417.63,15425.04,13992.59,Yes
+VIS-50468,Neurology,Emergency,12,27163.51,11432.8,15730.71,No
+VIS-50469,Cardiology,Scheduled,6,25601.0,14173.7,11427.3,No
+VIS-50470,Pediatrics,Outpatient,0,3413.0,2359.65,1053.35,No
+VIS-50471,General Medicine,Emergency,7,48128.92,31871.1,16257.82,No
+VIS-50472,Cardiology,Outpatient,0,1068.24,646.98,421.26,No
+VIS-50473,Orthopedics,Scheduled,10,35405.16,20571.93,14833.23,No
+VIS-50474,General Medicine,Emergency,6,38580.4,34302.41,4277.99,No
+VIS-50475,Pediatrics,Emergency,8,34915.52,22699.83,12215.69,No
+VIS-50476,Neurology,Outpatient,0,4423.0,1788.8,2634.2,No
+VIS-50477,General Medicine,Emergency,2,32463.33,24335.24,8128.09,No
+VIS-50478,General Medicine,Emergency,12,37716.16,26085.11,11631.05,No
+VIS-50479,Orthopedics,Scheduled,5,23610.22,11311.55,12298.67,No
+VIS-50480,Pediatrics,Outpatient,0,1733.39,1307.27,426.12,No
+VIS-50481,Pediatrics,Scheduled,3,54137.16,22193.35,31943.81,No
+VIS-50482,Cardiology,Scheduled,4,135413.97,103281.71,32132.26,No
+VIS-50483,General Medicine,Outpatient,0,1990.48,944.92,1045.56,No
+VIS-50484,Cardiology,Emergency,12,124746.3,111308.47,13437.83,Yes
+VIS-50485,Cardiology,Outpatient,0,2360.42,1547.74,812.68,No
+VIS-50486,General Medicine,Scheduled,10,36470.92,14783.45,21687.47,No
+VIS-50487,Orthopedics,Scheduled,8,15687.7,12848.73,2838.97,Yes
+VIS-50488,Orthopedics,Scheduled,11,40065.25,32549.4,7515.85,No
+VIS-50489,Pediatrics,Emergency,12,62159.19,48588.51,13570.68,No
+VIS-50490,Neurology,Emergency,2,18724.33,12526.04,6198.29,No
+VIS-50491,Orthopedics,Scheduled,9,20677.23,10529.37,10147.86,No
+VIS-50492,General Medicine,Outpatient,0,3369.21,2425.81,943.4,No
+VIS-50493,Cardiology,Outpatient,0,1794.17,1478.38,315.79,No
+VIS-50494,Cardiology,Outpatient,0,2161.49,1397.43,764.06,Yes
+VIS-50495,Cardiology,Outpatient,0,1873.35,812.24,1061.11,No
+VIS-50496,Orthopedics,Emergency,7,63048.13,55963.51,7084.62,No
+VIS-50497,Cardiology,Emergency,12,76787.31,56696.93,20090.38,No
+VIS-50498,Pediatrics,Outpatient,0,1295.25,1153.99,141.26,No
+VIS-50499,General Medicine,Outpatient,0,1252.47,618.09,634.38,No
+VIS-50500,General Medicine,Emergency,1,23620.79,11850.44,11770.35,No
+VIS-50501,General Medicine,Scheduled,11,29059.13,13083.53,15975.6,No
+VIS-50502,General Medicine,Scheduled,3,22331.93,11282.77,11049.16,No
+VIS-50503,Orthopedics,Emergency,12,38032.6,17273.29,20759.31,No
+VIS-50504,Orthopedics,Outpatient,0,4025.65,2159.83,1865.82,No
+VIS-50505,Neurology,Outpatient,0,3716.24,2564.97,1151.27,Yes
+VIS-50506,Pediatrics,Outpatient,0,2942.26,2382.85,559.41,Yes
+VIS-50507,Orthopedics,Scheduled,13,48454.95,21716.03,26738.92,No
+VIS-50508,General Medicine,Outpatient,0,3250.97,1556.47,1694.5,No
+VIS-50509,Pediatrics,Scheduled,8,8957.83,4881.21,4076.62,No
+VIS-50510,General Medicine,Outpatient,0,3148.39,1799.83,1348.56,No
+VIS-50511,Cardiology,Outpatient,0,4026.66,3400.9,625.76,No
+VIS-50512,Cardiology,Outpatient,0,3871.13,1987.39,1883.74,No
+VIS-50513,Pediatrics,Scheduled,2,33203.01,15404.92,17798.09,No
+VIS-50514,Cardiology,Outpatient,0,2005.82,1678.62,327.2,No
+VIS-50515,General Medicine,Emergency,10,27669.43,23279.61,4389.82,No
+VIS-50516,General Medicine,Emergency,13,38947.98,30870.74,8077.24,No
+VIS-50517,Pediatrics,Scheduled,7,29576.78,17470.16,12106.62,Yes
+VIS-50518,General Medicine,Outpatient,0,2089.36,1789.35,300.01,Yes
+VIS-50519,Orthopedics,Emergency,1,12116.9,7508.45,4608.45,No
+VIS-50520,Neurology,Outpatient,0,1192.81,949.21,243.6,Yes
+VIS-50521,Cardiology,Outpatient,0,908.68,561.07,347.61,No
+VIS-50522,Orthopedics,Scheduled,3,64633.51,41426.51,23207.0,No
+VIS-50523,Cardiology,Emergency,12,60233.84,50002.74,10231.1,No
+VIS-50524,Orthopedics,Scheduled,10,9359.74,3748.31,5611.43,No
+VIS-50525,Orthopedics,Emergency,2,39058.92,20974.39,18084.53,No
+VIS-50526,Orthopedics,Scheduled,12,45502.93,32850.24,12652.69,Yes
+VIS-50527,Orthopedics,Outpatient,0,3318.87,2857.43,461.44,No
+VIS-50528,Pediatrics,Scheduled,12,63164.74,25662.2,37502.54,No
+VIS-50529,Cardiology,Scheduled,2,40360.49,25513.85,14846.64,No
+VIS-50530,Orthopedics,Scheduled,10,58683.77,38628.47,20055.3,No
+VIS-50531,Neurology,Scheduled,2,132522.82,119230.59,13292.23,No
+VIS-50532,Pediatrics,Emergency,4,32465.76,24302.38,8163.38,No
+VIS-50533,Cardiology,Scheduled,6,138722.3,64252.09,74470.21,No
+VIS-50534,General Medicine,Scheduled,1,17105.55,11591.99,5513.56,No
+VIS-50535,General Medicine,Scheduled,10,25370.42,12101.8,13268.62,No
+VIS-50536,Pediatrics,Emergency,7,50563.93,38583.43,11980.5,No
+VIS-50537,Pediatrics,Emergency,7,61706.32,35894.15,25812.17,No
+VIS-50538,General Medicine,Outpatient,0,1088.25,794.93,293.32,No
+VIS-50539,General Medicine,Scheduled,1,45363.62,38435.68,6927.94,Yes
+VIS-50540,General Medicine,Outpatient,0,4289.73,3413.88,875.85,No
+VIS-50541,General Medicine,Outpatient,0,1180.92,942.82,238.1,No
+VIS-50542,General Medicine,Scheduled,10,15984.22,8635.93,7348.29,Yes
+VIS-50543,Pediatrics,Scheduled,12,45636.7,31741.37,13895.33,No
+VIS-50544,Neurology,Emergency,13,96074.74,47446.36,48628.38,No
+VIS-50545,General Medicine,Scheduled,9,22906.01,11693.63,11212.38,No
+VIS-50546,Cardiology,Outpatient,0,4265.26,3215.65,1049.61,No
+VIS-50547,Cardiology,Outpatient,0,2230.48,1345.95,884.53,No
+VIS-50548,Neurology,Scheduled,8,57401.6,48462.76,8938.84,No
+VIS-50549,Neurology,Scheduled,13,123885.92,79731.57,44154.35,No
+VIS-50550,General Medicine,Outpatient,0,2878.16,1250.53,1627.63,No
+VIS-50551,Cardiology,Emergency,2,70791.52,42996.04,27795.48,No
+VIS-50552,General Medicine,Scheduled,7,37685.03,17598.29,20086.74,No
+VIS-50553,Orthopedics,Scheduled,2,48015.78,43081.72,4934.06,No
+VIS-50554,Cardiology,Emergency,4,23091.59,9511.19,13580.4,No
+VIS-50555,Orthopedics,Outpatient,0,2034.52,1385.21,649.31,No
+VIS-50556,General Medicine,Emergency,13,56630.87,32970.88,23659.99,No
+VIS-50557,Cardiology,Emergency,5,109424.5,76973.38,32451.12,No
+VIS-50558,Orthopedics,Scheduled,10,9423.78,6309.62,3114.16,No
+VIS-50559,General Medicine,Emergency,3,32616.52,28019.03,4597.49,No
+VIS-50560,Cardiology,Scheduled,7,52958.15,26014.7,26943.45,No
+VIS-50561,Orthopedics,Emergency,7,52575.13,24175.88,28399.25,No
+VIS-50562,Orthopedics,Scheduled,6,13628.79,11382.5,2246.29,No
+VIS-50563,General Medicine,Scheduled,7,13693.85,11857.2,1836.65,No
+VIS-50564,General Medicine,Outpatient,0,3543.92,2046.82,1497.1,No
+VIS-50565,Pediatrics,Outpatient,0,4452.44,3909.91,542.53,No
+VIS-50566,Orthopedics,Outpatient,0,2243.02,1281.72,961.3,No
+VIS-50567,General Medicine,Outpatient,0,3994.94,2765.3,1229.64,No
+VIS-50568,Cardiology,Outpatient,0,2272.98,1666.91,606.07,No
+VIS-50569,Pediatrics,Outpatient,0,3230.08,2897.29,332.79,No
+VIS-50570,Orthopedics,Emergency,3,34203.53,16594.15,17609.38,No
+VIS-50571,General Medicine,Scheduled,13,49594.41,27145.4,22449.01,No
+VIS-50572,Neurology,Outpatient,0,1011.67,680.96,330.71,No
+VIS-50573,Pediatrics,Emergency,7,37970.3,19263.6,18706.7,No
+VIS-50574,Pediatrics,Emergency,13,64901.83,44783.2,20118.63,No
+VIS-50575,General Medicine,Scheduled,7,50095.29,39529.17,10566.12,No
+VIS-50576,General Medicine,Outpatient,0,1651.86,1386.94,264.92,No
+VIS-50577,Pediatrics,Outpatient,0,1931.05,1097.06,833.99,No
+VIS-50578,General Medicine,Outpatient,0,3349.94,1629.0,1720.94,No
+VIS-50579,Orthopedics,Scheduled,9,13934.44,10351.28,3583.16,Yes
+VIS-50580,Neurology,Scheduled,2,12942.91,9620.01,3322.9,No
+VIS-50581,Cardiology,Outpatient,0,3659.55,2265.07,1394.48,No
+VIS-50582,Pediatrics,Outpatient,0,3018.08,2103.02,915.06,No
+VIS-50583,Cardiology,Scheduled,3,101495.34,81121.8,20373.54,Yes
+VIS-50584,Pediatrics,Outpatient,0,881.73,675.95,205.78,No
+VIS-50585,Orthopedics,Emergency,4,27719.31,20414.1,7305.21,No
+VIS-50586,Orthopedics,Outpatient,0,2767.51,2022.87,744.64,No
+VIS-50587,General Medicine,Outpatient,0,3381.97,2577.42,804.55,No
+VIS-50588,Cardiology,Emergency,8,124328.95,87495.57,36833.38,No
+VIS-50589,Pediatrics,Scheduled,1,22192.54,9814.51,12378.03,No
+VIS-50590,Cardiology,Outpatient,0,4155.82,2873.53,1282.29,No
+VIS-50591,Pediatrics,Scheduled,11,45328.58,38294.25,7034.33,No
+VIS-50592,Neurology,Emergency,2,65004.5,27224.11,37780.39,No
+VIS-50593,Cardiology,Outpatient,0,3248.85,1947.77,1301.08,No
+VIS-50594,Cardiology,Scheduled,2,99926.33,59602.07,40324.26,No
+VIS-50595,Cardiology,Scheduled,2,40411.24,21297.86,19113.38,No
+VIS-50596,Neurology,Scheduled,11,12820.13,8810.76,4009.37,No
+VIS-50597,Orthopedics,Outpatient,0,1253.66,608.42,645.24,No
+VIS-50598,Orthopedics,Outpatient,0,4333.31,3718.73,614.58,No
+VIS-50599,Neurology,Outpatient,0,3975.78,1899.71,2076.07,No
+VIS-50600,Pediatrics,Outpatient,0,1437.81,1268.87,168.94,Yes
+VIS-50601,Neurology,Emergency,2,99712.06,40464.35,59247.71,No
+VIS-50602,General Medicine,Outpatient,0,4189.84,2698.17,1491.67,No
+VIS-50603,Pediatrics,Emergency,7,59963.46,25071.32,34892.14,No
+VIS-50604,Neurology,Outpatient,0,2888.35,2422.11,466.24,No
+VIS-50605,Neurology,Emergency,6,108225.39,86512.47,21712.92,No
+VIS-50606,Pediatrics,Outpatient,0,2258.04,1157.29,1100.75,Yes
+VIS-50607,Neurology,Outpatient,0,1066.87,500.36,566.51,Yes
+VIS-50608,General Medicine,Scheduled,12,36725.22,18583.34,18141.88,No
+VIS-50609,General Medicine,Emergency,7,24089.61,10579.29,13510.32,No
+VIS-50610,Cardiology,Scheduled,6,66127.34,34285.07,31842.27,No
+VIS-50611,General Medicine,Emergency,10,15431.3,6698.02,8733.28,No
+VIS-50612,General Medicine,Outpatient,0,3519.88,2908.33,611.55,No
+VIS-50613,General Medicine,Outpatient,0,4308.57,3561.15,747.42,No
+VIS-50614,Cardiology,Emergency,1,105198.94,70955.95,34242.99,No
+VIS-50615,Pediatrics,Outpatient,0,2621.45,2254.3,367.15,No
+VIS-50616,Pediatrics,Emergency,6,30160.4,17346.41,12813.99,No
+VIS-50617,Orthopedics,Emergency,4,38059.02,18626.69,19432.33,No
+VIS-50618,Orthopedics,Scheduled,9,44077.04,24337.4,19739.64,No
+VIS-50619,General Medicine,Scheduled,6,12603.84,5820.92,6782.92,No
+VIS-50620,Neurology,Emergency,9,117157.19,95035.48,22121.71,No
+VIS-50621,Orthopedics,Scheduled,8,5324.21,4154.0,1170.21,No
+VIS-50622,Orthopedics,Outpatient,0,3926.81,1943.36,1983.45,No
+VIS-50623,Pediatrics,Scheduled,13,35138.08,23639.42,11498.66,No
+VIS-50624,Orthopedics,Outpatient,0,2408.01,1301.09,1106.92,No
+VIS-50625,Orthopedics,Emergency,5,12253.94,5705.08,6548.86,No
+VIS-50626,Pediatrics,Scheduled,10,40052.4,20933.76,19118.64,No
+VIS-50627,Cardiology,Outpatient,0,1129.34,790.45,338.89,No
+VIS-50628,General Medicine,Outpatient,0,4004.06,2904.29,1099.77,No
+VIS-50629,General Medicine,Outpatient,0,1918.45,946.62,971.83,No
+VIS-50630,General Medicine,Outpatient,0,1438.41,1131.89,306.52,Yes
+VIS-50631,Pediatrics,Emergency,12,20070.88,13797.81,6273.07,No
+VIS-50632,Neurology,Emergency,7,82910.19,50959.12,31951.07,Yes
+VIS-50633,General Medicine,Outpatient,0,2871.84,2076.73,795.11,No
+VIS-50634,Orthopedics,Scheduled,11,25306.51,14339.77,10966.74,No
+VIS-50635,Neurology,Outpatient,0,3716.92,1977.07,1739.85,No
+VIS-50636,Pediatrics,Outpatient,0,2198.32,1897.49,300.83,No
+VIS-50637,Orthopedics,Emergency,8,31251.92,26551.65,4700.27,No
+VIS-50638,General Medicine,Scheduled,13,12803.95,8164.05,4639.9,No
+VIS-50639,Neurology,Scheduled,12,30036.54,21083.97,8952.57,No
+VIS-50640,Neurology,Outpatient,0,1174.53,855.61,318.92,No
+VIS-50641,Cardiology,Outpatient,0,1342.21,976.87,365.34,No
+VIS-50642,Orthopedics,Emergency,5,59011.55,39188.34,19823.21,No
+VIS-50643,General Medicine,Emergency,12,46097.15,25646.6,20450.55,No
+VIS-50644,Orthopedics,Scheduled,8,45317.65,38283.36,7034.29,No
+VIS-50645,General Medicine,Emergency,10,13754.08,9366.08,4388.0,No
+VIS-50646,General Medicine,Scheduled,9,36167.58,30873.8,5293.78,Yes
+VIS-50647,Orthopedics,Emergency,5,34319.26,27942.83,6376.43,No
+VIS-50648,Cardiology,Emergency,8,50248.3,36420.84,13827.46,No
+VIS-50649,Cardiology,Emergency,9,47919.45,36191.98,11727.47,No
+VIS-50650,Orthopedics,Emergency,1,50747.45,43420.45,7327.0,No
+VIS-50651,Orthopedics,Scheduled,7,22889.86,16381.12,6508.74,No
+VIS-50652,Cardiology,Outpatient,0,2992.22,1897.54,1094.68,Yes
+VIS-50653,Neurology,Emergency,7,134287.51,83409.67,50877.84,No
+VIS-50654,General Medicine,Outpatient,0,2701.4,2404.07,297.33,Yes
+VIS-50655,Orthopedics,Outpatient,0,3034.69,2354.33,680.36,No
+VIS-50656,Cardiology,Scheduled,11,128404.72,94459.73,33944.99,No
+VIS-50657,General Medicine,Outpatient,0,3467.75,1553.65,1914.1,No
+VIS-50658,Orthopedics,Outpatient,0,849.93,589.86,260.07,No
+VIS-50659,Cardiology,Emergency,11,31265.41,15458.99,15806.42,No
+VIS-50660,Orthopedics,Emergency,2,21142.45,12577.44,8565.01,No
+VIS-50661,Cardiology,Scheduled,12,69243.32,46992.23,22251.09,No
+VIS-50662,Neurology,Outpatient,0,1821.46,735.84,1085.62,No
+VIS-50663,Cardiology,Emergency,2,73361.05,60973.53,12387.52,Yes
+VIS-50664,Pediatrics,Scheduled,12,52028.47,32223.7,19804.77,No
+VIS-50665,Pediatrics,Scheduled,8,63377.52,45083.15,18294.37,No
+VIS-50666,General Medicine,Scheduled,7,42759.89,21421.77,21338.12,Yes
+VIS-50667,Pediatrics,Outpatient,0,4019.52,3016.94,1002.58,No
+VIS-50668,Cardiology,Outpatient,0,2071.78,1149.91,921.87,No
+VIS-50669,Pediatrics,Emergency,3,13211.48,8693.93,4517.55,No
+VIS-50670,General Medicine,Scheduled,10,54978.73,30877.38,24101.35,No
+VIS-50671,Orthopedics,Outpatient,0,3655.19,2640.02,1015.17,No
+VIS-50672,Orthopedics,Scheduled,4,19172.04,15820.71,3351.33,No
+VIS-50673,General Medicine,Scheduled,3,37314.86,26886.86,10428.0,No
+VIS-50674,General Medicine,Outpatient,0,4477.14,2189.72,2287.42,No
+VIS-50675,Orthopedics,Outpatient,0,4395.9,2307.08,2088.82,No
+VIS-50676,Neurology,Outpatient,0,2473.09,1635.63,837.46,No
+VIS-50677,Cardiology,Emergency,4,49722.61,26633.85,23088.76,No
+VIS-50678,Pediatrics,Scheduled,10,22615.52,11256.46,11359.06,No
+VIS-50679,General Medicine,Outpatient,0,4049.0,1714.06,2334.94,No
+VIS-50680,General Medicine,Outpatient,0,3275.26,1480.67,1794.59,No
+VIS-50681,Orthopedics,Outpatient,0,3017.56,2059.21,958.35,No
+VIS-50682,Pediatrics,Scheduled,13,21074.53,10480.65,10593.88,Yes
+VIS-50683,Orthopedics,Outpatient,0,2303.66,1495.55,808.11,No
+VIS-50684,Pediatrics,Outpatient,0,2863.56,2064.41,799.15,No
+VIS-50685,Cardiology,Emergency,5,81309.65,42693.21,38616.44,No
+VIS-50686,General Medicine,Emergency,10,8160.17,7138.25,1021.92,No
+VIS-50687,Pediatrics,Outpatient,0,2601.06,1374.24,1226.82,No
+VIS-50688,Cardiology,Scheduled,1,93199.29,44833.56,48365.73,No
+VIS-50689,Neurology,Scheduled,6,116754.98,73373.25,43381.73,No
+VIS-50690,Cardiology,Scheduled,13,29105.29,18076.7,11028.59,No
+VIS-50691,Cardiology,Scheduled,5,121669.96,100886.59,20783.37,No
+VIS-50692,Cardiology,Outpatient,0,1143.83,484.61,659.22,Yes
+VIS-50693,Orthopedics,Emergency,5,34961.57,18747.2,16214.37,No
+VIS-50694,Orthopedics,Scheduled,9,10091.54,8472.19,1619.35,Yes
+VIS-50695,Pediatrics,Scheduled,3,54042.78,42119.29,11923.49,No
+VIS-50696,Pediatrics,Outpatient,0,2515.9,1011.25,1504.65,Yes
+VIS-50697,Pediatrics,Outpatient,0,3096.15,2055.69,1040.46,No
+VIS-50698,Orthopedics,Outpatient,0,2645.88,1382.13,1263.75,Yes
+VIS-50699,Neurology,Emergency,3,73328.95,65566.07,7762.88,No
+VIS-50700,Orthopedics,Scheduled,9,15959.27,14232.2,1727.07,No
+VIS-50701,Neurology,Scheduled,8,137481.66,118740.03,18741.63,No
+VIS-50702,General Medicine,Emergency,9,48719.3,19730.75,28988.55,No
+VIS-50703,Pediatrics,Outpatient,0,2897.15,2469.75,427.4,No
+VIS-50704,Pediatrics,Emergency,10,17351.65,9774.87,7576.78,Yes
+VIS-50705,Neurology,Outpatient,0,2281.66,1644.98,636.68,Yes
+VIS-50706,Pediatrics,Scheduled,10,25538.6,15951.24,9587.36,Yes
+VIS-50707,Cardiology,Outpatient,0,3595.36,2075.61,1519.75,No
+VIS-50708,Pediatrics,Scheduled,8,16574.18,9007.6,7566.58,No
+VIS-50709,Pediatrics,Outpatient,0,3268.92,2006.76,1262.16,No
+VIS-50710,General Medicine,Outpatient,0,4139.37,2270.51,1868.86,No
+VIS-50711,Cardiology,Outpatient,0,3902.17,3367.61,534.56,No
+VIS-50712,Pediatrics,Emergency,7,25366.48,15689.65,9676.83,No
+VIS-50713,Pediatrics,Scheduled,2,14103.81,12303.01,1800.8,No
+VIS-50714,Pediatrics,Outpatient,0,2141.6,1254.43,887.17,No
+VIS-50715,Cardiology,Outpatient,0,2259.38,1197.4,1061.98,No
+VIS-50716,Orthopedics,Outpatient,0,2788.11,2243.24,544.87,No
+VIS-50717,Orthopedics,Scheduled,11,7713.97,5093.1,2620.87,No
+VIS-50718,Neurology,Scheduled,12,79933.16,38481.08,41452.08,No
+VIS-50719,Neurology,Outpatient,0,3038.59,2625.34,413.25,No
+VIS-50720,Orthopedics,Scheduled,5,61514.35,54197.22,7317.13,No
+VIS-50721,General Medicine,Outpatient,0,3481.47,2590.58,890.89,No
+VIS-50722,Pediatrics,Scheduled,10,6694.72,5931.0,763.72,No
+VIS-50723,Orthopedics,Emergency,7,15510.28,11432.17,4078.11,Yes
+VIS-50724,Orthopedics,Scheduled,5,33526.47,23857.6,9668.87,No
+VIS-50725,Orthopedics,Emergency,1,63555.55,51668.28,11887.27,No
+VIS-50726,Pediatrics,Outpatient,0,3024.32,1312.11,1712.21,No
+VIS-50727,Pediatrics,Scheduled,11,55655.49,34586.97,21068.52,No
+VIS-50728,General Medicine,Outpatient,0,1184.64,728.82,455.82,No
+VIS-50729,Orthopedics,Scheduled,10,31228.81,22185.23,9043.58,Yes
+VIS-50730,Orthopedics,Outpatient,0,882.66,506.28,376.38,Yes
+VIS-50731,Cardiology,Outpatient,0,1718.76,1077.22,641.54,No
+VIS-50732,Orthopedics,Scheduled,6,53679.04,44270.63,9408.41,No
+VIS-50733,Orthopedics,Scheduled,6,42331.47,36995.91,5335.56,No
+VIS-50734,Orthopedics,Emergency,12,21924.4,14076.81,7847.59,No
+VIS-50735,Pediatrics,Outpatient,0,3915.26,2946.65,968.61,No
+VIS-50736,Neurology,Scheduled,6,109776.46,73951.16,35825.3,No
+VIS-50737,Cardiology,Emergency,3,78728.42,65643.69,13084.73,No
+VIS-50738,Pediatrics,Scheduled,1,7653.95,4063.26,3590.69,No
+VIS-50739,Neurology,Emergency,7,132542.97,110239.51,22303.46,No
+VIS-50740,Orthopedics,Scheduled,6,45144.91,29684.75,15460.16,No
+VIS-50741,Orthopedics,Emergency,5,53807.68,33795.21,20012.47,No
+VIS-50742,Orthopedics,Scheduled,3,61152.17,53569.52,7582.65,No
+VIS-50743,Cardiology,Emergency,13,30399.55,16796.87,13602.68,No
+VIS-50744,Neurology,Outpatient,0,3585.5,1581.95,2003.55,No
+VIS-50745,Orthopedics,Outpatient,0,1371.88,1009.63,362.25,No
+VIS-50746,Orthopedics,Emergency,6,35938.07,19101.13,16836.94,No
+VIS-50747,Orthopedics,Outpatient,0,3489.93,2515.9,974.03,No
+VIS-50748,Cardiology,Emergency,10,81209.14,34757.15,46451.99,No
+VIS-50749,Neurology,Emergency,9,74848.92,50983.14,23865.78,No
+VIS-50750,Neurology,Emergency,12,49686.21,25765.73,23920.48,No
+VIS-50751,Pediatrics,Emergency,8,51081.92,22355.28,28726.64,No
+VIS-50752,Neurology,Scheduled,11,23889.4,10219.33,13670.07,No
+VIS-50753,General Medicine,Outpatient,0,1657.38,1456.48,200.9,No
+VIS-50754,Pediatrics,Outpatient,0,967.18,515.22,451.96,No
+VIS-50755,General Medicine,Scheduled,13,15625.51,10795.81,4829.7,No
+VIS-50756,Orthopedics,Outpatient,0,2308.3,1482.62,825.68,No
+VIS-50757,General Medicine,Outpatient,0,910.19,529.23,380.96,No
+VIS-50758,Pediatrics,Emergency,8,18612.13,12494.23,6117.9,No
+VIS-50759,General Medicine,Emergency,8,7440.78,5058.54,2382.24,No
+VIS-50760,Neurology,Outpatient,0,4040.24,3307.44,732.8,No
+VIS-50761,Cardiology,Emergency,1,130368.73,77324.86,53043.87,No
+VIS-50762,General Medicine,Outpatient,0,3384.55,1950.91,1433.64,No
+VIS-50763,Orthopedics,Emergency,7,40670.47,30080.2,10590.27,No
+VIS-50764,Pediatrics,Outpatient,0,3744.62,2193.92,1550.7,No
+VIS-50765,Cardiology,Outpatient,0,1841.36,1207.04,634.32,No
+VIS-50766,Neurology,Scheduled,1,110689.64,53858.36,56831.28,No
+VIS-50767,Pediatrics,Emergency,7,24811.13,13445.71,11365.42,No
+VIS-50768,General Medicine,Emergency,2,31575.94,15806.62,15769.32,Yes
+VIS-50769,Orthopedics,Outpatient,0,4426.23,3630.97,795.26,No
+VIS-50770,Pediatrics,Scheduled,3,55750.03,44544.35,11205.68,No
+VIS-50771,Orthopedics,Scheduled,10,30119.57,17953.17,12166.4,No
+VIS-50772,General Medicine,Emergency,2,59302.11,36775.97,22526.14,Yes
+VIS-50773,Pediatrics,Emergency,10,10836.95,6559.71,4277.24,No
+VIS-50774,Pediatrics,Scheduled,1,59173.54,29373.25,29800.29,No
+VIS-50775,General Medicine,Outpatient,0,4090.35,3238.2,852.15,Yes
+VIS-50776,Orthopedics,Emergency,5,43807.5,35679.77,8127.73,No
+VIS-50777,Pediatrics,Emergency,13,24481.5,17258.29,7223.21,No
+VIS-50778,Pediatrics,Emergency,8,54331.61,41893.53,12438.08,No
+VIS-50779,Cardiology,Emergency,12,48198.38,35008.1,13190.28,No
+VIS-50780,Pediatrics,Scheduled,6,13530.63,6106.27,7424.36,Yes
+VIS-50781,Orthopedics,Scheduled,4,38071.74,25718.81,12352.93,No
+VIS-50782,Neurology,Emergency,13,29132.39,16706.69,12425.7,Yes
+VIS-50783,Neurology,Scheduled,10,59531.86,30367.02,29164.84,No
+VIS-50784,Neurology,Emergency,1,89108.22,65265.57,23842.65,No
+VIS-50785,Orthopedics,Outpatient,0,1567.94,1323.98,243.96,No
+VIS-50786,Cardiology,Outpatient,0,2330.97,2097.7,233.27,No
+VIS-50787,Pediatrics,Emergency,10,23486.24,16173.69,7312.55,No
+VIS-50788,Pediatrics,Scheduled,2,14262.02,10499.62,3762.4,No
+VIS-50789,Cardiology,Scheduled,2,96301.05,69887.57,26413.48,No
+VIS-50790,Pediatrics,Outpatient,0,3020.74,2258.06,762.68,No
+VIS-50791,Orthopedics,Emergency,11,38540.49,20161.27,18379.22,No
+VIS-50792,Pediatrics,Scheduled,3,60870.98,29200.04,31670.94,No
+VIS-50793,Orthopedics,Scheduled,2,60591.59,36580.0,24011.59,No
+VIS-50794,Pediatrics,Outpatient,0,2917.77,1846.79,1070.98,No
+VIS-50795,General Medicine,Emergency,4,49322.7,38553.16,10769.54,No
+VIS-50796,General Medicine,Outpatient,0,3778.29,2687.73,1090.56,No
+VIS-50797,Pediatrics,Emergency,4,11591.2,7837.25,3753.95,No
+VIS-50798,Neurology,Emergency,5,124378.9,80752.26,43626.64,No
+VIS-50799,General Medicine,Emergency,9,5307.14,2714.78,2592.36,Yes
+VIS-50800,Pediatrics,Scheduled,3,5122.14,3003.61,2118.53,No
+VIS-50801,Pediatrics,Outpatient,0,1948.14,885.8,1062.34,No
+VIS-50802,General Medicine,Scheduled,6,52578.34,22761.96,29816.38,No
+VIS-50803,Neurology,Emergency,10,134548.01,54707.6,79840.41,No
+VIS-50804,Pediatrics,Scheduled,11,28952.87,12849.91,16102.96,No
+VIS-50805,Orthopedics,Emergency,13,42860.62,29893.44,12967.18,No
+VIS-50806,Pediatrics,Outpatient,0,2548.49,2257.36,291.13,No
+VIS-50807,Cardiology,Scheduled,4,49198.64,20384.98,28813.66,No
+VIS-50808,Neurology,Scheduled,7,127412.77,100860.43,26552.34,No
+VIS-50809,Pediatrics,Scheduled,4,40216.32,29464.59,10751.73,Yes
+VIS-50810,Pediatrics,Scheduled,7,46361.8,38451.24,7910.56,No
+VIS-50811,General Medicine,Outpatient,0,3083.55,2690.93,392.62,No
+VIS-50812,Orthopedics,Emergency,1,10041.69,8098.56,1943.13,Yes
+VIS-50813,Pediatrics,Outpatient,0,3869.35,3091.16,778.19,No
+VIS-50814,Pediatrics,Outpatient,0,942.43,417.62,524.81,No
+VIS-50815,Orthopedics,Emergency,9,46446.5,26914.12,19532.38,No
+VIS-50816,Orthopedics,Outpatient,0,1322.84,936.93,385.91,No
+VIS-50817,Pediatrics,Scheduled,13,37843.4,15460.25,22383.15,No
+VIS-50818,Orthopedics,Emergency,1,12643.17,8057.52,4585.65,No
+VIS-50819,General Medicine,Scheduled,5,63167.23,25529.26,37637.97,No
+VIS-50820,General Medicine,Scheduled,8,30948.56,23855.33,7093.23,No
+VIS-50821,Orthopedics,Outpatient,0,3735.22,1990.27,1744.95,No
+VIS-50822,Pediatrics,Emergency,8,52794.76,41046.68,11748.08,No
+VIS-50823,Cardiology,Outpatient,0,1249.06,799.44,449.62,No
+VIS-50824,Cardiology,Outpatient,0,2895.12,1314.37,1580.75,No
+VIS-50825,General Medicine,Scheduled,6,64947.85,55832.15,9115.7,No
+VIS-50826,Cardiology,Outpatient,0,2213.88,1658.16,555.72,No
+VIS-50827,Neurology,Outpatient,0,1153.54,879.23,274.31,No
+VIS-50828,Orthopedics,Scheduled,6,50863.13,26216.38,24646.75,No
+VIS-50829,Pediatrics,Scheduled,11,40649.72,18812.41,21837.31,No
+VIS-50830,Orthopedics,Outpatient,0,3443.24,3020.55,422.69,No
+VIS-50831,Pediatrics,Outpatient,0,2768.59,1586.81,1181.78,Yes
+VIS-50832,Orthopedics,Outpatient,0,1795.58,928.71,866.87,No
+VIS-50833,Cardiology,Emergency,2,74252.93,62313.58,11939.35,No
+VIS-50834,Cardiology,Outpatient,0,2966.85,1874.07,1092.78,No
+VIS-50835,General Medicine,Outpatient,0,1678.89,1220.68,458.21,No
+VIS-50836,Orthopedics,Scheduled,4,56244.46,29985.63,26258.83,No
+VIS-50837,General Medicine,Outpatient,0,2322.38,2054.29,268.09,No
+VIS-50838,Orthopedics,Emergency,8,47912.84,30520.99,17391.85,No
+VIS-50839,Neurology,Emergency,2,137562.89,84212.82,53350.07,No
+VIS-50840,General Medicine,Emergency,6,29930.13,12939.31,16990.82,No
+VIS-50841,Neurology,Emergency,3,73359.45,55313.83,18045.62,No
+VIS-50842,Cardiology,Outpatient,0,1479.38,991.94,487.44,Yes
+VIS-50843,Cardiology,Outpatient,0,2191.59,1935.42,256.17,No
+VIS-50844,General Medicine,Emergency,7,36747.37,17043.97,19703.4,No
+VIS-50845,Pediatrics,Outpatient,0,1649.48,982.31,667.17,No
+VIS-50846,Pediatrics,Scheduled,9,6568.39,3461.67,3106.72,No
+VIS-50847,Cardiology,Emergency,8,46285.86,33965.31,12320.55,No
+VIS-50848,Pediatrics,Outpatient,0,3325.52,1449.42,1876.1,Yes
+VIS-50849,Pediatrics,Outpatient,0,3975.55,3563.31,412.24,Yes
+VIS-50850,Neurology,Emergency,12,29427.63,22281.2,7146.43,No
+VIS-50851,Orthopedics,Outpatient,0,3285.46,1940.5,1344.96,No
+VIS-50852,Neurology,Emergency,8,57221.34,33426.63,23794.71,No
+VIS-50853,Neurology,Scheduled,9,52044.0,33321.12,18722.88,No
+VIS-50854,Pediatrics,Scheduled,2,30962.05,23188.53,7773.52,No
+VIS-50855,Orthopedics,Emergency,6,57241.2,39825.07,17416.13,No
+VIS-50856,Orthopedics,Outpatient,0,2948.28,1892.83,1055.45,No
+VIS-50857,Pediatrics,Outpatient,0,3170.5,1577.97,1592.53,No
+VIS-50858,Pediatrics,Outpatient,0,1223.65,595.79,627.86,No
+VIS-50859,Pediatrics,Outpatient,0,1246.46,1069.32,177.14,No
+VIS-50860,Orthopedics,Emergency,9,35139.99,23748.44,11391.55,No
+VIS-50861,General Medicine,Emergency,13,48099.58,33186.45,14913.13,Yes
+VIS-50862,Orthopedics,Scheduled,2,16732.16,10313.78,6418.38,No
+VIS-50863,Neurology,Scheduled,9,84857.71,63988.02,20869.69,Yes
+VIS-50864,General Medicine,Outpatient,0,4190.81,3355.98,834.83,No
+VIS-50865,Neurology,Scheduled,2,80194.36,48567.31,31627.05,No
+VIS-50866,Orthopedics,Emergency,9,33842.81,14427.57,19415.24,No
+VIS-50867,Orthopedics,Emergency,1,40116.94,21109.78,19007.16,No
+VIS-50868,General Medicine,Outpatient,0,3362.07,2726.0,636.07,No
+VIS-50869,Pediatrics,Emergency,6,23125.5,15727.69,7397.81,Yes
+VIS-50870,Pediatrics,Outpatient,0,2038.03,1713.25,324.78,No
+VIS-50871,Pediatrics,Scheduled,6,14392.68,8504.29,5888.39,No
+VIS-50872,Pediatrics,Scheduled,2,61929.48,34524.63,27404.85,No
+VIS-50873,General Medicine,Emergency,11,7851.04,3146.0,4705.04,No
+VIS-50874,General Medicine,Scheduled,7,32645.19,15999.54,16645.65,No
+VIS-50875,Cardiology,Outpatient,0,3329.2,1889.59,1439.61,No
+VIS-50876,Pediatrics,Outpatient,0,3429.88,1508.21,1921.67,No
+VIS-50877,Pediatrics,Outpatient,0,3117.35,2189.31,928.04,No
+VIS-50878,General Medicine,Outpatient,0,2060.1,1843.5,216.6,No
+VIS-50879,Cardiology,Outpatient,0,1085.7,465.88,619.82,No
+VIS-50880,General Medicine,Emergency,10,60926.8,36308.59,24618.21,No
+VIS-50881,Neurology,Outpatient,0,1504.69,902.88,601.81,No
+VIS-50882,Neurology,Scheduled,4,132858.39,57782.15,75076.24,No
+VIS-50883,Orthopedics,Emergency,4,18528.34,9129.41,9398.93,Yes
+VIS-50884,Neurology,Emergency,11,21380.08,13392.96,7987.12,No
+VIS-50885,Orthopedics,Emergency,9,10015.42,8791.37,1224.05,No
+VIS-50886,Neurology,Outpatient,0,2126.1,1456.57,669.53,No
+VIS-50887,General Medicine,Scheduled,2,14118.38,6352.17,7766.21,No
+VIS-50888,General Medicine,Emergency,9,33946.88,26175.98,7770.9,No
+VIS-50889,Pediatrics,Scheduled,9,32228.84,26706.24,5522.6,No
+VIS-50890,Orthopedics,Scheduled,12,55174.47,44365.17,10809.3,No
+VIS-50891,Orthopedics,Emergency,6,46744.71,37824.27,8920.44,No
+VIS-50892,Cardiology,Outpatient,0,3384.04,2727.12,656.92,Yes
+VIS-50893,Cardiology,Emergency,10,90565.89,46315.54,44250.35,No
+VIS-50894,Orthopedics,Scheduled,13,7844.75,5468.42,2376.33,Yes
+VIS-50895,Cardiology,Scheduled,7,111384.53,53610.55,57773.98,Yes
+VIS-50896,Cardiology,Scheduled,4,59687.28,33674.46,26012.82,No
+VIS-50897,Cardiology,Emergency,1,123212.75,74991.83,48220.92,No
+VIS-50898,Pediatrics,Scheduled,9,19797.23,12194.36,7602.87,No
+VIS-50899,Pediatrics,Emergency,13,45206.62,27980.21,17226.41,No
+VIS-50900,Neurology,Scheduled,9,92298.77,73078.1,19220.67,Yes
+VIS-50901,Pediatrics,Emergency,11,11721.78,8323.55,3398.23,No
+VIS-50902,Neurology,Emergency,13,30129.26,21719.87,8409.39,No
+VIS-50903,General Medicine,Emergency,1,64993.2,50976.14,14017.06,No
+VIS-50904,Orthopedics,Scheduled,12,25130.08,12651.88,12478.2,No
+VIS-50905,Neurology,Outpatient,0,2307.68,1458.94,848.74,No
+VIS-50906,Neurology,Outpatient,0,3965.26,3281.62,683.64,No
+VIS-50907,Neurology,Emergency,4,95927.29,72219.02,23708.27,No
+VIS-50908,Pediatrics,Scheduled,7,45748.93,38431.27,7317.66,No
+VIS-50909,Neurology,Scheduled,3,96650.06,60562.0,36088.06,No
+VIS-50910,General Medicine,Outpatient,0,1996.59,1563.21,433.38,No
+VIS-50911,Orthopedics,Scheduled,5,54751.47,29182.14,25569.33,No
+VIS-50912,Neurology,Emergency,5,16487.68,13748.99,2738.69,Yes
+VIS-50913,Orthopedics,Scheduled,8,27047.27,14831.15,12216.12,Yes
+VIS-50914,Neurology,Scheduled,9,138952.67,79244.66,59708.01,No
+VIS-50915,General Medicine,Emergency,1,27713.18,21029.65,6683.53,No
+VIS-50916,General Medicine,Scheduled,2,6007.09,4648.76,1358.33,No
+VIS-50917,Pediatrics,Scheduled,11,16521.05,7042.94,9478.11,No
+VIS-50918,Cardiology,Emergency,5,137570.96,65357.97,72212.99,Yes
+VIS-50919,General Medicine,Outpatient,0,3942.23,2069.1,1873.13,No
+VIS-50920,General Medicine,Outpatient,0,1522.97,1370.57,152.4,Yes
+VIS-50921,Neurology,Scheduled,1,142007.46,115199.64,26807.82,No
+VIS-50922,General Medicine,Outpatient,0,1387.86,1051.34,336.52,No
+VIS-50923,Pediatrics,Scheduled,6,64538.87,56905.13,7633.74,No
+VIS-50924,General Medicine,Emergency,13,55673.18,41398.42,14274.76,No
+VIS-50925,General Medicine,Outpatient,0,4176.79,3115.14,1061.65,No
+VIS-50926,Cardiology,Outpatient,0,1316.93,1118.19,198.74,No
+VIS-50927,Orthopedics,Outpatient,0,1916.45,1055.92,860.53,No
+VIS-50928,Cardiology,Emergency,6,105369.55,42240.46,63129.09,No
+VIS-50929,Orthopedics,Scheduled,3,35315.29,26750.39,8564.9,No
+VIS-50930,Pediatrics,Scheduled,4,22495.83,10754.28,11741.55,No
+VIS-50931,Orthopedics,Emergency,3,46724.75,25400.51,21324.24,No
+VIS-50932,General Medicine,Outpatient,0,3684.75,2989.26,695.49,No
+VIS-50933,Cardiology,Emergency,5,49960.99,39417.1,10543.89,No
+VIS-50934,Cardiology,Emergency,9,23414.95,14924.39,8490.56,No
+VIS-50935,General Medicine,Emergency,13,39461.83,17843.4,21618.43,No
+VIS-50936,Orthopedics,Outpatient,0,2267.12,1245.0,1022.12,No
+VIS-50937,Cardiology,Outpatient,0,4047.79,2581.54,1466.25,No
+VIS-50938,Pediatrics,Scheduled,10,7700.64,6037.99,1662.65,Yes
+VIS-50939,Cardiology,Outpatient,0,3160.26,2820.08,340.18,No
+VIS-50940,Cardiology,Outpatient,0,975.68,695.46,280.22,Yes
+VIS-50941,Pediatrics,Outpatient,0,1219.04,520.14,698.9,No
+VIS-50942,Cardiology,Emergency,3,61040.55,31165.22,29875.33,No
+VIS-50943,General Medicine,Scheduled,2,18717.32,9915.83,8801.49,No
+VIS-50944,Orthopedics,Outpatient,0,1398.61,1003.11,395.5,No
+VIS-50945,Orthopedics,Scheduled,13,52587.45,21519.44,31068.01,No
+VIS-50946,Neurology,Outpatient,0,1659.33,1084.01,575.32,No
+VIS-50947,General Medicine,Emergency,13,26880.26,24134.7,2745.56,No
+VIS-50948,Cardiology,Scheduled,6,132748.8,104119.96,28628.84,No
+VIS-50949,Cardiology,Outpatient,0,3706.44,2908.39,798.05,Yes
+VIS-50950,Pediatrics,Emergency,10,36442.13,28158.55,8283.58,No
+VIS-50951,Pediatrics,Outpatient,0,1147.41,851.03,296.38,No
+VIS-50952,Cardiology,Outpatient,0,4298.18,2360.49,1937.69,No
+VIS-50953,Orthopedics,Scheduled,1,47546.54,37630.86,9915.68,No
+VIS-50954,General Medicine,Scheduled,9,7106.54,5137.62,1968.92,No
+VIS-50955,General Medicine,Outpatient,0,4310.61,2217.6,2093.01,Yes
+VIS-50956,Orthopedics,Outpatient,0,1065.4,947.67,117.73,No
+VIS-50957,Orthopedics,Scheduled,11,41179.71,36743.1,4436.61,No
+VIS-50958,Pediatrics,Outpatient,0,2257.41,1325.0,932.41,No
+VIS-50959,Cardiology,Scheduled,10,142458.2,110631.85,31826.35,No
+VIS-50960,Orthopedics,Emergency,3,60384.02,44725.45,15658.57,No
+VIS-50961,Cardiology,Emergency,3,91642.94,63412.81,28230.13,Yes
+VIS-50962,Orthopedics,Scheduled,8,47072.76,23085.71,23987.05,Yes
+VIS-50963,Orthopedics,Outpatient,0,3840.04,2434.29,1405.75,No
+VIS-50964,Neurology,Outpatient,0,3835.16,2933.77,901.39,No
+VIS-50965,Pediatrics,Scheduled,12,40947.83,36614.29,4333.54,No
+VIS-50966,General Medicine,Emergency,6,20099.84,14206.72,5893.12,No
+VIS-50967,Neurology,Outpatient,0,1957.02,1518.83,438.19,No
+VIS-50968,Pediatrics,Outpatient,0,3262.9,2796.13,466.77,Yes
+VIS-50969,Orthopedics,Emergency,3,46270.97,32708.53,13562.44,No
+VIS-50970,General Medicine,Outpatient,0,2174.43,1700.97,473.46,No
+VIS-50971,Cardiology,Scheduled,6,130072.67,81819.75,48252.92,Yes
+VIS-50972,Neurology,Emergency,6,65208.59,35600.35,29608.24,Yes
+VIS-50973,Cardiology,Outpatient,0,3384.45,2188.11,1196.34,No
+VIS-50974,Pediatrics,Emergency,3,17563.8,7806.75,9757.05,No
+VIS-50975,General Medicine,Emergency,12,26184.93,22649.93,3535.0,No
+VIS-50976,Orthopedics,Outpatient,0,2820.47,1565.97,1254.5,No
+VIS-50977,Cardiology,Emergency,11,17005.37,10722.16,6283.21,No
+VIS-50978,Orthopedics,Scheduled,11,7514.47,5460.69,2053.78,No
+VIS-50979,Pediatrics,Outpatient,0,1798.36,1172.98,625.38,No
+VIS-50980,Neurology,Outpatient,0,3862.75,2091.25,1771.5,No
+VIS-50981,Cardiology,Emergency,6,40794.67,36394.8,4399.87,No
+VIS-50982,Cardiology,Scheduled,11,129822.03,106992.42,22829.61,No
+VIS-50983,Orthopedics,Emergency,10,47963.69,21650.51,26313.18,No
+VIS-50984,Cardiology,Emergency,12,103626.53,60486.23,43140.3,No
+VIS-50985,General Medicine,Outpatient,0,3294.24,1637.72,1656.52,Yes
+VIS-50986,Pediatrics,Scheduled,8,63578.62,40648.11,22930.51,No
+VIS-50987,Orthopedics,Emergency,9,43020.97,21699.69,21321.28,Yes
+VIS-50988,General Medicine,Scheduled,3,43956.57,24445.86,19510.71,No
+VIS-50989,Neurology,Emergency,2,72302.1,47751.87,24550.23,No
+VIS-50990,Pediatrics,Outpatient,0,4027.54,1901.17,2126.37,Yes
+VIS-50991,Orthopedics,Outpatient,0,1012.4,840.77,171.63,No
+VIS-50992,Orthopedics,Scheduled,10,25658.26,14915.79,10742.47,No
+VIS-50993,Orthopedics,Scheduled,10,22199.77,19028.53,3171.24,No
+VIS-50994,Neurology,Outpatient,0,2272.45,943.17,1329.28,No
+VIS-50995,General Medicine,Outpatient,0,2575.67,2024.09,551.58,No
+VIS-50996,Cardiology,Outpatient,0,4337.53,3610.89,726.64,Yes
+VIS-50997,General Medicine,Scheduled,12,60469.15,53955.72,6513.43,Yes
+VIS-50998,Orthopedics,Outpatient,0,3061.68,1426.54,1635.14,No
+VIS-50999,Orthopedics,Scheduled,7,6192.31,3819.88,2372.43,No
+VIS-51000,Cardiology,Scheduled,12,85899.34,67014.75,18884.59,No
+VIS-51001,Pediatrics,Scheduled,8,9109.23,5982.75,3126.48,No
+VIS-51002,General Medicine,Scheduled,13,26583.86,21543.43,5040.43,No
+VIS-51003,Pediatrics,Scheduled,11,23268.77,20754.62,2514.15,Yes
+VIS-51004,Pediatrics,Emergency,9,43884.87,34156.61,9728.26,No
+VIS-51005,Cardiology,Emergency,1,14377.88,11086.7,3291.18,No
+VIS-51006,Pediatrics,Outpatient,0,3718.2,2543.06,1175.14,No
+VIS-51007,Neurology,Scheduled,13,121914.03,76998.55,44915.48,No
+VIS-51008,Cardiology,Outpatient,0,919.69,751.86,167.83,No
+VIS-51009,General Medicine,Outpatient,0,1102.71,569.48,533.23,No
+VIS-51010,Cardiology,Emergency,1,134450.66,111691.64,22759.02,No
+VIS-51011,Neurology,Emergency,11,93925.72,76894.83,17030.89,Yes
+VIS-51012,Pediatrics,Outpatient,0,4353.29,3345.91,1007.38,No
+VIS-51013,General Medicine,Emergency,1,32455.89,24275.13,8180.76,Yes
+VIS-51014,Orthopedics,Emergency,11,16438.09,6641.66,9796.43,Yes
+VIS-51015,Pediatrics,Emergency,4,27210.56,24359.16,2851.4,No
+VIS-51016,Pediatrics,Scheduled,12,60739.51,36198.09,24541.42,No
+VIS-51017,General Medicine,Emergency,3,11918.46,7030.84,4887.62,No
+VIS-51018,General Medicine,Emergency,7,58532.3,52338.78,6193.52,No
+VIS-51019,Orthopedics,Outpatient,0,2760.05,1437.83,1322.22,No
+VIS-51020,General Medicine,Outpatient,0,1059.2,928.46,130.74,No
+VIS-51021,Neurology,Outpatient,0,2279.11,1350.59,928.52,Yes
+VIS-51022,Cardiology,Outpatient,0,1700.02,763.47,936.55,No
+VIS-51023,Cardiology,Emergency,6,88512.36,58554.14,29958.22,No
+VIS-51024,General Medicine,Emergency,3,14146.98,10654.3,3492.68,No
+VIS-51025,Neurology,Emergency,12,137189.07,96653.36,40535.71,No
+VIS-51026,Orthopedics,Scheduled,3,17676.71,15486.31,2190.4,No
+VIS-51027,Cardiology,Outpatient,0,3141.82,1859.52,1282.3,Yes
+VIS-51028,Cardiology,Scheduled,5,122556.28,76107.73,46448.55,No
+VIS-51029,Orthopedics,Scheduled,4,40753.8,21312.83,19440.97,No
+VIS-51030,General Medicine,Outpatient,0,3225.59,2222.17,1003.42,No
+VIS-51031,Orthopedics,Scheduled,9,29559.29,25711.36,3847.93,Yes
+VIS-51032,Neurology,Emergency,12,25544.79,14632.24,10912.55,No
+VIS-51033,Cardiology,Scheduled,1,29466.54,13480.33,15986.21,No
+VIS-51034,Pediatrics,Emergency,1,47129.58,27479.4,19650.18,Yes
+VIS-51035,Orthopedics,Emergency,13,52834.62,44465.6,8369.02,No
+VIS-51036,Cardiology,Scheduled,12,124025.06,105432.0,18593.06,Yes
+VIS-51037,General Medicine,Outpatient,0,2142.12,987.48,1154.64,Yes
+VIS-51038,General Medicine,Emergency,12,63131.27,49385.38,13745.89,No
+VIS-51039,Orthopedics,Scheduled,5,43497.0,20479.29,23017.71,Yes
+VIS-51040,Neurology,Outpatient,0,1368.18,1152.3,215.88,No
+VIS-51041,Orthopedics,Outpatient,0,1049.15,668.94,380.21,No
+VIS-51042,Cardiology,Scheduled,8,84471.77,71748.89,12722.88,No
+VIS-51043,Pediatrics,Emergency,4,49464.44,21628.25,27836.19,No
+VIS-51044,Pediatrics,Emergency,9,6083.83,2665.92,3417.91,No
+VIS-51045,Orthopedics,Outpatient,0,883.5,766.58,116.92,No
+VIS-51046,General Medicine,Emergency,7,39697.61,31209.1,8488.51,No
+VIS-51047,Pediatrics,Outpatient,0,4462.55,2109.75,2352.8,No
+VIS-51048,Orthopedics,Scheduled,3,49252.0,41630.08,7621.92,No
+VIS-51049,Neurology,Scheduled,6,32157.97,26591.19,5566.78,No
+VIS-51050,Orthopedics,Scheduled,6,10232.23,6844.26,3387.97,No
+VIS-51051,Cardiology,Emergency,5,120306.44,58051.6,62254.84,Yes
+VIS-51052,Cardiology,Outpatient,0,3796.18,2320.29,1475.89,Yes
+VIS-51053,Orthopedics,Scheduled,13,32410.23,21881.2,10529.03,No
+VIS-51054,Cardiology,Scheduled,8,16753.83,8456.98,8296.85,No
+VIS-51055,Orthopedics,Emergency,11,50975.39,42270.33,8705.06,No
+VIS-51056,General Medicine,Emergency,1,29716.93,24272.07,5444.86,No
+VIS-51057,Orthopedics,Emergency,11,53983.63,22222.51,31761.12,No
+VIS-51058,Pediatrics,Scheduled,12,13646.3,5592.58,8053.72,No
+VIS-51059,General Medicine,Emergency,11,32795.19,20281.21,12513.98,No
+VIS-51060,Neurology,Emergency,13,82009.66,70700.77,11308.89,No
+VIS-51061,Pediatrics,Outpatient,0,2167.61,1699.54,468.07,No
+VIS-51062,General Medicine,Scheduled,10,64396.23,56619.31,7776.92,No
+VIS-51063,Orthopedics,Outpatient,0,3622.7,1963.44,1659.26,No
+VIS-51064,Cardiology,Outpatient,0,3871.55,3422.77,448.78,Yes
+VIS-51065,Neurology,Scheduled,4,44061.79,29334.29,14727.5,No
+VIS-51066,Cardiology,Scheduled,7,63160.75,44560.38,18600.37,No
+VIS-51067,Pediatrics,Scheduled,6,11646.48,5991.53,5654.95,No
+VIS-51068,Orthopedics,Scheduled,7,64898.6,40930.89,23967.71,No
+VIS-51069,General Medicine,Scheduled,3,20456.16,15917.21,4538.95,No
+VIS-51070,Orthopedics,Scheduled,3,11035.02,6351.2,4683.82,No
+VIS-51071,Neurology,Scheduled,1,39294.34,17086.49,22207.85,No
+VIS-51072,Orthopedics,Outpatient,0,2914.76,2386.83,527.93,No
+VIS-51073,General Medicine,Outpatient,0,2041.97,850.88,1191.09,Yes
+VIS-51074,Cardiology,Scheduled,7,33806.67,15150.32,18656.35,No
+VIS-51075,General Medicine,Scheduled,4,33099.28,23783.5,9315.78,No
+VIS-51076,Pediatrics,Scheduled,9,45228.08,33208.76,12019.32,Yes
+VIS-51077,Pediatrics,Emergency,5,44886.58,30294.92,14591.66,No
+VIS-51078,Neurology,Outpatient,0,854.56,375.05,479.51,No
+VIS-51079,Cardiology,Scheduled,5,112469.74,88674.17,23795.57,No
+VIS-51080,Pediatrics,Outpatient,0,1692.3,1183.09,509.21,No
+VIS-51081,Orthopedics,Emergency,9,60330.44,44357.19,15973.25,No
+VIS-51082,Cardiology,Scheduled,12,30417.75,12211.22,18206.53,No
+VIS-51083,General Medicine,Scheduled,1,28966.78,12859.77,16107.01,No
+VIS-51084,General Medicine,Outpatient,0,1955.18,1486.84,468.34,No
+VIS-51085,General Medicine,Outpatient,0,2618.06,1934.45,683.61,No
+VIS-51086,General Medicine,Scheduled,6,23814.95,11887.88,11927.07,No
+VIS-51087,General Medicine,Emergency,8,51274.29,33453.19,17821.1,No
+VIS-51088,General Medicine,Scheduled,1,27918.53,15528.36,12390.17,No
+VIS-51089,Cardiology,Emergency,12,58567.59,41726.57,16841.02,No
+VIS-51090,Cardiology,Scheduled,13,141174.9,112762.65,28412.25,No
+VIS-51091,Cardiology,Scheduled,10,65659.28,32436.83,33222.45,No
+VIS-51092,Cardiology,Scheduled,9,29294.11,21228.05,8066.06,No
+VIS-51093,General Medicine,Scheduled,8,21080.24,13010.59,8069.65,No
+VIS-51094,General Medicine,Scheduled,6,48405.23,24027.25,24377.98,Yes
+VIS-51095,Orthopedics,Emergency,9,20711.32,12390.82,8320.5,No
+VIS-51096,Cardiology,Emergency,3,102505.38,46344.13,56161.25,No
+VIS-51097,Orthopedics,Outpatient,0,4184.86,3050.06,1134.8,No
+VIS-51098,Neurology,Outpatient,0,2184.18,1963.79,220.39,No
+VIS-51099,General Medicine,Scheduled,4,16558.86,12694.57,3864.29,No
+VIS-51100,Pediatrics,Outpatient,0,3452.16,2851.46,600.7,No
+VIS-51101,Orthopedics,Scheduled,3,31267.23,16036.44,15230.79,No
+VIS-51102,Neurology,Emergency,5,18137.73,8218.09,9919.64,No
+VIS-51103,Orthopedics,Emergency,11,39707.25,15925.52,23781.73,No
+VIS-51104,General Medicine,Scheduled,12,39828.25,30460.49,9367.76,No
+VIS-51105,Orthopedics,Outpatient,0,3322.31,2696.29,626.02,No
+VIS-51106,General Medicine,Emergency,1,49115.94,24290.0,24825.94,No
+VIS-51107,General Medicine,Emergency,1,43737.34,27954.37,15782.97,Yes
+VIS-51108,Neurology,Scheduled,2,56994.57,39469.5,17525.07,Yes
+VIS-51109,Neurology,Emergency,13,123105.66,108221.49,14884.17,No
+VIS-51110,Cardiology,Scheduled,1,136391.91,116884.05,19507.86,No
+VIS-51111,Orthopedics,Emergency,3,23126.03,9432.39,13693.64,No
+VIS-51112,General Medicine,Emergency,2,21909.95,9303.23,12606.72,No
+VIS-51113,Orthopedics,Outpatient,0,2698.12,2372.86,325.26,No
+VIS-51114,Pediatrics,Outpatient,0,4447.34,1908.13,2539.21,No
+VIS-51115,General Medicine,Emergency,10,14801.73,10228.01,4573.72,No
+VIS-51116,Pediatrics,Scheduled,7,34696.96,15254.08,19442.88,No
+VIS-51117,General Medicine,Emergency,13,16652.84,12213.79,4439.05,Yes
+VIS-51118,Cardiology,Outpatient,0,2316.59,1140.0,1176.59,No
+VIS-51119,Neurology,Outpatient,0,2201.82,918.32,1283.5,No
+VIS-51120,Cardiology,Scheduled,8,87927.46,47429.44,40498.02,Yes
+VIS-51121,General Medicine,Scheduled,2,7078.14,4711.71,2366.43,No
+VIS-51122,Pediatrics,Scheduled,4,53435.21,35668.01,17767.2,Yes
+VIS-51123,Pediatrics,Emergency,8,47560.32,37181.28,10379.04,Yes
+VIS-51124,Orthopedics,Scheduled,11,64990.51,27961.51,37029.0,No
+VIS-51125,General Medicine,Scheduled,10,20344.51,8221.04,12123.47,No
+VIS-51126,Pediatrics,Emergency,1,57067.95,43206.35,13861.6,No
+VIS-51127,Orthopedics,Scheduled,11,41621.1,36506.71,5114.39,No
+VIS-51128,General Medicine,Scheduled,8,18859.29,9360.89,9498.4,No
+VIS-51129,General Medicine,Emergency,13,22743.03,10801.87,11941.16,No
+VIS-51130,Orthopedics,Outpatient,0,875.48,500.32,375.16,No
+VIS-51131,Pediatrics,Emergency,8,25612.47,19237.95,6374.52,No
+VIS-51132,Pediatrics,Scheduled,2,58965.09,46045.81,12919.28,No
+VIS-51133,Pediatrics,Scheduled,3,9514.12,8261.54,1252.58,No
+VIS-51134,Pediatrics,Outpatient,0,4233.91,3391.2,842.71,No
+VIS-51135,Cardiology,Scheduled,9,62487.51,25862.29,36625.22,No
+VIS-51136,Orthopedics,Emergency,10,49451.95,24883.66,24568.29,No
+VIS-51137,General Medicine,Emergency,13,44512.74,25717.9,18794.84,No
+VIS-51138,Cardiology,Emergency,5,101439.97,88603.33,12836.64,No
+VIS-51139,Neurology,Outpatient,0,2828.87,1988.14,840.73,No
+VIS-51140,General Medicine,Outpatient,0,2517.93,2261.5,256.43,No
+VIS-51141,Orthopedics,Scheduled,7,60696.44,33917.82,26778.62,No
+VIS-51142,General Medicine,Outpatient,0,3316.13,2854.17,461.96,No
+VIS-51143,Orthopedics,Scheduled,5,41876.6,31378.86,10497.74,No
+VIS-51144,Cardiology,Scheduled,10,67626.49,57045.13,10581.36,No
+VIS-51145,Pediatrics,Outpatient,0,1632.79,1406.34,226.45,No
+VIS-51146,Neurology,Emergency,2,12242.08,7669.81,4572.27,No
+VIS-51147,Cardiology,Emergency,2,142435.65,119072.87,23362.78,No
+VIS-51148,Cardiology,Outpatient,0,3598.58,3208.56,390.02,No
+VIS-51149,Pediatrics,Scheduled,1,64639.46,47416.83,17222.63,No
+VIS-51150,Cardiology,Outpatient,0,3649.71,1932.6,1717.11,No
+VIS-51151,Cardiology,Scheduled,6,18054.99,9653.31,8401.68,No
+VIS-51152,Neurology,Outpatient,0,2443.12,1896.35,546.77,No
+VIS-51153,Pediatrics,Scheduled,7,12006.97,6775.83,5231.14,No
+VIS-51154,General Medicine,Outpatient,0,3764.7,2279.61,1485.09,No
+VIS-51155,Orthopedics,Emergency,5,16158.91,10717.58,5441.33,No
+VIS-51156,Orthopedics,Emergency,3,44459.74,38050.53,6409.21,No
+VIS-51157,Neurology,Scheduled,11,99586.53,75253.6,24332.93,Yes
+VIS-51158,General Medicine,Outpatient,0,3163.87,1725.87,1438.0,No
+VIS-51159,Pediatrics,Scheduled,10,57701.27,26937.15,30764.12,No
+VIS-51160,Orthopedics,Outpatient,0,3485.27,1899.12,1586.15,Yes
+VIS-51161,General Medicine,Emergency,13,24649.36,13970.28,10679.08,No
+VIS-51162,Pediatrics,Outpatient,0,1964.73,1505.59,459.14,No
+VIS-51163,Orthopedics,Outpatient,0,882.49,540.63,341.86,No
+VIS-51164,General Medicine,Emergency,13,59497.14,53486.04,6011.1,No
+VIS-51165,Orthopedics,Emergency,10,11208.62,4676.76,6531.86,Yes
+VIS-51166,General Medicine,Outpatient,0,2572.75,1484.8,1087.95,No
+VIS-51167,Pediatrics,Emergency,9,35510.02,15729.73,19780.29,No
+VIS-51168,Pediatrics,Emergency,11,31870.53,18432.69,13437.84,No
+VIS-51169,Orthopedics,Outpatient,0,2924.85,1804.21,1120.64,No
+VIS-51170,Cardiology,Scheduled,11,108990.71,92159.6,16831.11,No
+VIS-51171,Orthopedics,Scheduled,12,16774.1,10277.17,6496.93,No
+VIS-51172,Orthopedics,Emergency,8,9421.91,3888.91,5533.0,No
+VIS-51173,Orthopedics,Scheduled,2,56445.21,49535.98,6909.23,No
+VIS-51174,Cardiology,Outpatient,0,2630.69,1243.34,1387.35,No
+VIS-51175,Pediatrics,Scheduled,3,12641.43,9946.97,2694.46,No
+VIS-51176,Pediatrics,Outpatient,0,3286.67,1643.78,1642.89,No
+VIS-51177,Cardiology,Outpatient,0,1625.39,1400.54,224.85,No
+VIS-51178,Pediatrics,Scheduled,7,9909.58,5086.31,4823.27,No
+VIS-51179,Cardiology,Scheduled,11,49582.03,41033.24,8548.79,No
+VIS-51180,General Medicine,Emergency,9,22813.7,13854.27,8959.43,No
+VIS-51181,Orthopedics,Scheduled,2,57106.21,35609.81,21496.4,No
+VIS-51182,Neurology,Scheduled,10,52877.62,37786.54,15091.08,Yes
+VIS-51183,Orthopedics,Outpatient,0,3686.97,2373.34,1313.63,No
+VIS-51184,Pediatrics,Emergency,7,39633.96,22526.82,17107.14,No
+VIS-51185,General Medicine,Outpatient,0,1150.38,599.7,550.68,No
+VIS-51186,General Medicine,Scheduled,8,14387.96,7670.47,6717.49,No
+VIS-51187,General Medicine,Scheduled,6,9806.94,7372.69,2434.25,No
+VIS-51188,General Medicine,Emergency,6,29089.29,13217.43,15871.86,No
+VIS-51189,General Medicine,Scheduled,8,63193.33,43020.94,20172.39,No
+VIS-51190,Neurology,Outpatient,0,1468.95,866.32,602.63,No
+VIS-51191,General Medicine,Outpatient,0,2065.76,1191.04,874.72,No
+VIS-51192,Orthopedics,Emergency,11,54200.85,41070.46,13130.39,Yes
+VIS-51193,Pediatrics,Scheduled,3,57547.36,37498.66,20048.7,No
+VIS-51194,Neurology,Outpatient,0,3520.9,1544.25,1976.65,No
+VIS-51195,Cardiology,Outpatient,0,2528.21,2161.07,367.14,No
+VIS-51196,Pediatrics,Scheduled,8,43932.48,37299.11,6633.37,No
+VIS-51197,Cardiology,Scheduled,13,71854.69,44023.8,27830.89,No
+VIS-51198,Pediatrics,Outpatient,0,3939.88,1603.05,2336.83,No
+VIS-51199,Cardiology,Emergency,12,66512.9,28608.91,37903.99,No
+VIS-51200,Pediatrics,Outpatient,0,3825.84,2470.72,1355.12,No
+VIS-51201,Pediatrics,Outpatient,0,2967.0,1307.6,1659.4,No
+VIS-51202,Cardiology,Outpatient,0,2728.58,1696.12,1032.46,No
+VIS-51203,Pediatrics,Outpatient,0,3228.99,1597.94,1631.05,No
+VIS-51204,Neurology,Scheduled,11,50851.83,40744.31,10107.52,No
+VIS-51205,Pediatrics,Emergency,10,28529.75,16655.3,11874.45,No
+VIS-51206,Pediatrics,Emergency,13,53302.64,31408.27,21894.37,Yes
+VIS-51207,Orthopedics,Scheduled,1,28038.78,11565.08,16473.7,No
+VIS-51208,Cardiology,Scheduled,2,98928.07,71909.04,27019.03,No
+VIS-51209,General Medicine,Outpatient,0,3255.13,2560.92,694.21,Yes
+VIS-51210,Orthopedics,Outpatient,0,4018.03,2136.54,1881.49,No
+VIS-51211,Orthopedics,Emergency,13,31620.39,22399.82,9220.57,No
+VIS-51212,Cardiology,Scheduled,6,132036.41,95521.43,36514.98,No
+VIS-51213,Pediatrics,Scheduled,2,64584.13,46166.85,18417.28,No
+VIS-51214,General Medicine,Outpatient,0,1426.04,1068.32,357.72,No
+VIS-51215,Orthopedics,Scheduled,10,47925.13,37980.38,9944.75,No
+VIS-51216,Orthopedics,Emergency,2,46901.69,36537.59,10364.1,No
+VIS-51217,Orthopedics,Scheduled,3,32368.64,22237.78,10130.86,No
+VIS-51218,General Medicine,Scheduled,3,23229.19,20196.33,3032.86,No
+VIS-51219,Pediatrics,Outpatient,0,900.8,711.84,188.96,No
+VIS-51220,General Medicine,Scheduled,4,43173.25,36499.93,6673.32,No
+VIS-51221,General Medicine,Scheduled,9,23942.51,15656.32,8286.19,Yes
+VIS-51222,Neurology,Scheduled,9,85441.4,64101.41,21339.99,No
+VIS-51223,Orthopedics,Scheduled,11,12328.13,10251.33,2076.8,No
+VIS-51224,Cardiology,Outpatient,0,963.81,645.64,318.17,No
+VIS-51225,Cardiology,Outpatient,0,3768.83,3154.57,614.26,No
+VIS-51226,Neurology,Outpatient,0,1254.87,956.99,297.88,No
+VIS-51227,Neurology,Scheduled,2,30270.42,23516.82,6753.6,No
+VIS-51228,General Medicine,Outpatient,0,2911.18,2514.3,396.88,No
+VIS-51229,Orthopedics,Outpatient,0,3505.1,1980.9,1524.2,No
+VIS-51230,Cardiology,Outpatient,0,829.57,578.49,251.08,No
+VIS-51231,General Medicine,Emergency,2,31527.48,16909.14,14618.34,No
+VIS-51232,Neurology,Outpatient,0,3135.63,2083.91,1051.72,No
+VIS-51233,Neurology,Scheduled,13,110165.23,68503.43,41661.8,No
+VIS-51234,Cardiology,Outpatient,0,4307.24,2708.01,1599.23,No
+VIS-51235,Orthopedics,Emergency,6,5967.18,3009.18,2958.0,No
+VIS-51236,Cardiology,Outpatient,0,4124.93,2940.05,1184.88,No
+VIS-51237,Neurology,Scheduled,5,140569.04,112144.45,28424.59,No
+VIS-51238,Pediatrics,Scheduled,5,56945.96,30427.87,26518.09,No
+VIS-51239,Pediatrics,Outpatient,0,4310.87,1991.46,2319.41,No
+VIS-51240,General Medicine,Outpatient,0,1238.58,653.57,585.01,No
+VIS-51241,Neurology,Scheduled,7,143968.93,111952.44,32016.49,No
+VIS-51242,General Medicine,Emergency,9,50912.97,21979.26,28933.71,No
+VIS-51243,Cardiology,Outpatient,0,1057.1,749.38,307.72,Yes
+VIS-51244,Pediatrics,Emergency,1,45733.41,37039.68,8693.73,No
+VIS-51245,Neurology,Scheduled,5,105515.68,84499.85,21015.83,No
+VIS-51246,Cardiology,Scheduled,5,95703.74,85537.0,10166.74,No
+VIS-51247,General Medicine,Scheduled,5,57480.57,45696.68,11783.89,Yes
+VIS-51248,Cardiology,Emergency,9,111585.63,52157.08,59428.55,No
+VIS-51249,Neurology,Outpatient,0,1398.39,802.06,596.33,Yes
+VIS-51250,Cardiology,Scheduled,11,45276.37,23022.62,22253.75,No
+VIS-51251,Pediatrics,Outpatient,0,2514.66,1479.1,1035.56,No
+VIS-51252,Pediatrics,Scheduled,6,28688.85,20611.72,8077.13,No
+VIS-51253,Pediatrics,Scheduled,8,44779.08,24400.85,20378.23,No
+VIS-51254,Orthopedics,Emergency,8,13185.5,6123.14,7062.36,No
+VIS-51255,Pediatrics,Scheduled,6,26258.31,19880.21,6378.1,No
+VIS-51256,Pediatrics,Emergency,6,19568.42,8974.03,10594.39,No
+VIS-51257,Orthopedics,Outpatient,0,1886.45,1648.67,237.78,No
+VIS-51258,General Medicine,Outpatient,0,3430.11,2432.94,997.17,No
+VIS-51259,General Medicine,Outpatient,0,1097.76,858.67,239.09,No
+VIS-51260,Orthopedics,Scheduled,10,58240.74,47299.66,10941.08,No
+VIS-51261,General Medicine,Scheduled,8,43462.52,31358.46,12104.06,No
+VIS-51262,Neurology,Emergency,11,66750.12,50129.26,16620.86,No
+VIS-51263,General Medicine,Emergency,1,34146.3,27152.25,6994.05,No
+VIS-51264,Cardiology,Scheduled,9,104859.35,65751.62,39107.73,No
+VIS-51265,Orthopedics,Scheduled,13,48845.31,19605.4,29239.91,No
+VIS-51266,Cardiology,Scheduled,11,119025.91,105158.68,13867.23,No
+VIS-51267,Orthopedics,Outpatient,0,1775.53,925.69,849.84,No
+VIS-51268,Pediatrics,Scheduled,9,56471.49,26815.19,29656.3,No
+VIS-51269,General Medicine,Outpatient,0,3873.21,3329.44,543.77,No
+VIS-51270,General Medicine,Emergency,8,56305.07,37759.23,18545.84,No
+VIS-51271,Pediatrics,Emergency,4,9849.72,5297.48,4552.24,No
+VIS-51272,Cardiology,Scheduled,11,31101.39,26930.15,4171.24,No
+VIS-51273,Orthopedics,Outpatient,0,3111.62,2575.43,536.19,No
+VIS-51274,Cardiology,Emergency,11,138748.33,87120.9,51627.43,No
+VIS-51275,Neurology,Scheduled,1,26619.19,23374.08,3245.11,No
+VIS-51276,Neurology,Emergency,2,110267.66,49246.74,61020.92,No
+VIS-51277,Neurology,Outpatient,0,1303.63,1132.6,171.03,No
+VIS-51278,Orthopedics,Emergency,1,62028.04,39088.98,22939.06,No
+VIS-51279,General Medicine,Scheduled,11,53006.96,33432.4,19574.56,No
+VIS-51280,Pediatrics,Outpatient,0,1866.95,1169.94,697.01,No
+VIS-51281,Pediatrics,Emergency,12,7855.9,4833.34,3022.56,No
+VIS-51282,General Medicine,Outpatient,0,2415.59,1615.28,800.31,Yes
+VIS-51283,Cardiology,Scheduled,3,81834.68,73453.18,8381.5,No
+VIS-51284,Orthopedics,Scheduled,9,36624.41,14914.92,21709.49,No
+VIS-51285,Pediatrics,Emergency,6,56114.02,36476.07,19637.95,No
+VIS-51286,Pediatrics,Scheduled,5,63854.0,34597.04,29256.96,No
+VIS-51287,Pediatrics,Outpatient,0,2398.1,1164.84,1233.26,No
+VIS-51288,General Medicine,Scheduled,8,14827.66,12789.56,2038.1,No
+VIS-51289,Orthopedics,Scheduled,10,27618.16,16356.66,11261.5,No
+VIS-51290,Cardiology,Emergency,3,106713.2,71839.19,34874.01,No
+VIS-51291,Orthopedics,Emergency,12,40020.08,34624.92,5395.16,No
+VIS-51292,General Medicine,Emergency,12,10207.36,6529.69,3677.67,Yes
+VIS-51293,General Medicine,Emergency,12,17596.57,9574.27,8022.3,No
+VIS-51294,Orthopedics,Scheduled,10,46611.48,20900.26,25711.22,No
+VIS-51295,Orthopedics,Emergency,3,46884.57,32780.9,14103.67,No
+VIS-51296,General Medicine,Scheduled,5,41541.43,35551.02,5990.41,No
+VIS-51297,Cardiology,Scheduled,1,51106.91,22506.51,28600.4,No
+VIS-51298,Pediatrics,Emergency,7,14795.31,9216.9,5578.41,No
+VIS-51299,Pediatrics,Outpatient,0,1646.62,1205.84,440.78,No
+VIS-51300,Pediatrics,Outpatient,0,3787.96,1705.93,2082.03,No
+VIS-51301,Pediatrics,Emergency,3,34313.98,15076.1,19237.88,No
+VIS-51302,Neurology,Emergency,11,58709.67,29486.82,29222.85,Yes
+VIS-51303,Cardiology,Scheduled,13,30076.18,14005.16,16071.02,No
+VIS-51304,Orthopedics,Scheduled,2,28554.6,16816.1,11738.5,No
+VIS-51305,General Medicine,Scheduled,7,30067.73,18193.79,11873.94,No
+VIS-51306,General Medicine,Scheduled,1,58161.74,36430.95,21730.79,No
+VIS-51307,Cardiology,Scheduled,1,137035.13,88464.45,48570.68,No
+VIS-51308,Pediatrics,Scheduled,9,55366.87,23759.35,31607.52,No
+VIS-51309,Cardiology,Outpatient,0,2236.26,1635.79,600.47,No
+VIS-51310,Pediatrics,Outpatient,0,2868.94,2200.07,668.87,No
+VIS-51311,Cardiology,Scheduled,7,123877.24,58050.86,65826.38,No
+VIS-51312,Orthopedics,Emergency,3,8027.19,4121.83,3905.36,No
+VIS-51313,Pediatrics,Scheduled,5,36969.95,19974.2,16995.75,Yes
+VIS-51314,Orthopedics,Outpatient,0,2274.94,1383.38,891.56,No
+VIS-51315,Pediatrics,Outpatient,0,2209.82,1327.62,882.2,No
+VIS-51316,General Medicine,Outpatient,0,2095.33,1053.61,1041.72,No
+VIS-51317,Orthopedics,Outpatient,0,3169.72,1384.33,1785.39,No
+VIS-51318,Pediatrics,Outpatient,0,2344.11,1278.09,1066.02,No
+VIS-51319,Pediatrics,Scheduled,13,24330.09,19211.22,5118.87,No
+VIS-51320,General Medicine,Scheduled,2,38978.02,16728.39,22249.63,No
+VIS-51321,Orthopedics,Scheduled,13,27387.83,15969.25,11418.58,No
+VIS-51322,Neurology,Outpatient,0,928.36,460.83,467.53,No
+VIS-51323,Neurology,Scheduled,5,67544.83,51081.17,16463.66,No
+VIS-51324,General Medicine,Emergency,9,16765.38,9484.56,7280.82,No
+VIS-51325,Cardiology,Outpatient,0,1169.68,700.22,469.46,No
+VIS-51326,General Medicine,Outpatient,0,4028.61,3458.77,569.84,Yes
+VIS-51327,Neurology,Emergency,10,104012.62,73391.17,30621.45,No
+VIS-51328,Pediatrics,Emergency,13,27853.31,22614.39,5238.92,Yes
+VIS-51329,Orthopedics,Scheduled,13,64116.42,47603.6,16512.82,No
+VIS-51330,Neurology,Emergency,5,60837.04,53536.73,7300.31,No
+VIS-51331,Cardiology,Outpatient,0,1704.5,1168.92,535.58,No
+VIS-51332,General Medicine,Scheduled,13,33410.45,17539.18,15871.27,No
+VIS-51333,Cardiology,Emergency,1,137759.81,102931.49,34828.32,No
+VIS-51334,General Medicine,Outpatient,0,3256.74,2638.38,618.36,No
+VIS-51335,Orthopedics,Scheduled,11,48835.59,43160.37,5675.22,No
+VIS-51336,Orthopedics,Scheduled,8,14917.52,10574.66,4342.86,No
+VIS-51337,General Medicine,Scheduled,6,7408.76,6008.38,1400.38,No
+VIS-51338,General Medicine,Emergency,2,37227.74,28118.42,9109.32,No
+VIS-51339,Cardiology,Scheduled,11,55933.67,44048.8,11884.87,No
+VIS-51340,General Medicine,Emergency,6,7559.47,5283.2,2276.27,No
+VIS-51341,Pediatrics,Outpatient,0,4115.78,2245.29,1870.49,No
+VIS-51342,Cardiology,Outpatient,0,892.88,396.26,496.62,No
+VIS-51343,Pediatrics,Outpatient,0,846.82,643.55,203.27,No
+VIS-51344,Cardiology,Scheduled,9,51789.5,42195.88,9593.62,No
+VIS-51345,Orthopedics,Emergency,3,34835.25,27365.84,7469.41,No
+VIS-51346,Pediatrics,Outpatient,0,2467.94,1036.07,1431.87,No
+VIS-51347,Orthopedics,Emergency,5,26598.66,11370.73,15227.93,No
+VIS-51348,Orthopedics,Emergency,7,56826.7,25660.98,31165.72,No
+VIS-51349,Cardiology,Emergency,10,51578.85,41893.41,9685.44,No
+VIS-51350,Neurology,Outpatient,0,3215.32,2267.81,947.51,Yes
+VIS-51351,General Medicine,Outpatient,0,2274.85,1580.68,694.17,No
+VIS-51352,Cardiology,Scheduled,13,63693.74,32271.46,31422.28,No
+VIS-51353,Orthopedics,Scheduled,2,60968.55,26721.18,34247.37,No
+VIS-51354,Neurology,Outpatient,0,3380.55,2697.88,682.67,No
+VIS-51355,General Medicine,Outpatient,0,2791.36,2272.73,518.63,No
+VIS-51356,Neurology,Outpatient,0,1446.1,760.18,685.92,No
+VIS-51357,Cardiology,Scheduled,11,30299.8,24633.06,5666.74,No
+VIS-51358,Cardiology,Emergency,13,37755.14,21009.82,16745.32,No
+VIS-51359,Orthopedics,Emergency,1,42616.19,34348.09,8268.1,No
+VIS-51360,Cardiology,Emergency,5,19450.48,8448.08,11002.4,No
+VIS-51361,Cardiology,Outpatient,0,2517.17,1440.74,1076.43,Yes
+VIS-51362,Orthopedics,Outpatient,0,2501.07,1963.86,537.21,No
+VIS-51363,Orthopedics,Emergency,4,60068.29,32700.39,27367.9,No
+VIS-51364,Orthopedics,Emergency,9,27195.37,11426.08,15769.29,No
+VIS-51365,Pediatrics,Scheduled,10,58795.68,27938.0,30857.68,No
+VIS-51366,General Medicine,Outpatient,0,3075.8,2709.3,366.5,No
+VIS-51367,General Medicine,Scheduled,4,28405.88,19887.54,8518.34,No
+VIS-51368,Cardiology,Outpatient,0,2748.35,1342.51,1405.84,No
+VIS-51369,Pediatrics,Outpatient,0,1148.63,831.43,317.2,No
+VIS-51370,Neurology,Outpatient,0,4091.59,2911.81,1179.78,No
+VIS-51371,Cardiology,Scheduled,7,95989.12,57967.84,38021.28,Yes
+VIS-51372,General Medicine,Outpatient,0,2411.76,1768.76,643.0,No
+VIS-51373,General Medicine,Outpatient,0,3670.23,1673.27,1996.96,No
+VIS-51374,Orthopedics,Outpatient,0,2296.62,1287.73,1008.89,Yes
+VIS-51375,General Medicine,Outpatient,0,2505.65,1049.34,1456.31,No
+VIS-51376,Pediatrics,Scheduled,5,30321.5,25992.55,4328.95,No
+VIS-51377,Cardiology,Outpatient,0,4487.24,3798.42,688.82,No
+VIS-51378,Orthopedics,Outpatient,0,3649.67,1832.05,1817.62,Yes
+VIS-51379,Orthopedics,Scheduled,13,60727.38,45777.98,14949.4,No
+VIS-51380,General Medicine,Scheduled,5,27778.79,22404.45,5374.34,No
+VIS-51381,General Medicine,Emergency,13,34410.12,20770.03,13640.09,Yes
+VIS-51382,Cardiology,Outpatient,0,1545.02,1249.1,295.92,No
+VIS-51383,Neurology,Scheduled,6,13347.62,8625.2,4722.42,No
+VIS-51384,Cardiology,Scheduled,8,37905.16,30271.16,7634.0,No
+VIS-51385,General Medicine,Emergency,4,60735.58,47293.3,13442.28,No
+VIS-51386,General Medicine,Scheduled,9,32382.31,22050.86,10331.45,No
+VIS-51387,Cardiology,Outpatient,0,1284.13,839.41,444.72,No
+VIS-51388,Orthopedics,Emergency,6,32154.38,17568.82,14585.56,No
+VIS-51389,Orthopedics,Outpatient,0,3733.12,2261.2,1471.92,No
+VIS-51390,General Medicine,Scheduled,8,35047.73,20883.93,14163.8,No
+VIS-51391,Orthopedics,Outpatient,0,4266.25,1926.77,2339.48,No
+VIS-51392,Orthopedics,Outpatient,0,4123.94,2730.21,1393.73,No
+VIS-51393,Pediatrics,Scheduled,4,33394.95,23047.77,10347.18,No
+VIS-51394,Cardiology,Outpatient,0,1106.94,979.09,127.85,No
+VIS-51395,Neurology,Scheduled,9,105691.45,57225.75,48465.7,Yes
+VIS-51396,Pediatrics,Outpatient,0,2118.6,1270.59,848.01,No
+VIS-51397,Neurology,Scheduled,11,116501.83,78748.0,37753.83,Yes
+VIS-51398,Pediatrics,Emergency,11,23532.09,19449.69,4082.4,No
+VIS-51399,Cardiology,Outpatient,0,2023.3,1070.29,953.01,No
+VIS-51400,General Medicine,Scheduled,9,37539.23,19413.57,18125.66,No
+VIS-51401,Pediatrics,Outpatient,0,892.12,594.1,298.02,No
+VIS-51402,Neurology,Outpatient,0,1427.73,662.87,764.86,Yes
+VIS-51403,Pediatrics,Emergency,1,56084.86,41963.46,14121.4,No
+VIS-51404,General Medicine,Emergency,1,62394.35,51780.63,10613.72,No
+VIS-51405,Orthopedics,Scheduled,7,16525.2,6853.87,9671.33,No
+VIS-51406,Neurology,Emergency,3,114738.1,57080.58,57657.52,Yes
+VIS-51407,Cardiology,Scheduled,7,26877.72,18533.78,8343.94,No
+VIS-51408,Cardiology,Scheduled,1,74867.87,60934.62,13933.25,No
+VIS-51409,General Medicine,Emergency,1,35508.09,22904.05,12604.04,No
+VIS-51410,General Medicine,Outpatient,0,2885.79,2286.05,599.74,No
+VIS-51411,Orthopedics,Scheduled,7,26686.34,16308.7,10377.64,No
+VIS-51412,Neurology,Scheduled,4,125863.74,74733.78,51129.96,No
+VIS-51413,General Medicine,Emergency,2,23207.42,11390.82,11816.6,No
+VIS-51414,Cardiology,Outpatient,0,2595.35,1234.86,1360.49,No
+VIS-51415,General Medicine,Emergency,5,16630.14,12849.06,3781.08,No
+VIS-51416,General Medicine,Emergency,5,39371.03,19082.34,20288.69,No
+VIS-51417,Neurology,Outpatient,0,1529.53,923.64,605.89,No
+VIS-51418,Pediatrics,Emergency,4,19490.28,13107.23,6383.05,No
+VIS-51419,General Medicine,Emergency,9,31241.71,16626.77,14614.94,No
+VIS-51420,Neurology,Outpatient,0,1827.71,1491.78,335.93,No
+VIS-51421,Pediatrics,Scheduled,2,7407.77,4462.32,2945.45,No
+VIS-51422,General Medicine,Scheduled,4,52785.91,31057.45,21728.46,No
+VIS-51423,Orthopedics,Scheduled,2,54208.41,26512.71,27695.7,No
+VIS-51424,Orthopedics,Emergency,11,59042.83,30105.88,28936.95,No
+VIS-51425,General Medicine,Scheduled,10,63793.21,34808.12,28985.09,No
+VIS-51426,Cardiology,Outpatient,0,1219.0,700.52,518.48,Yes
+VIS-51427,Cardiology,Scheduled,4,48509.15,36413.34,12095.81,Yes
+VIS-51428,General Medicine,Outpatient,0,3133.29,2814.17,319.12,No
+VIS-51429,Orthopedics,Emergency,6,57582.14,37617.21,19964.93,No
+VIS-51430,General Medicine,Outpatient,0,1400.55,1054.16,346.39,Yes
+VIS-51431,Orthopedics,Scheduled,5,34012.76,17749.7,16263.06,No
+VIS-51432,Orthopedics,Outpatient,0,4421.51,3862.4,559.11,No
+VIS-51433,General Medicine,Outpatient,0,2024.8,1630.36,394.44,No
+VIS-51434,Pediatrics,Scheduled,11,34466.17,25592.44,8873.73,No
+VIS-51435,Pediatrics,Scheduled,10,46628.13,25957.71,20670.42,No
+VIS-51436,General Medicine,Emergency,13,30303.58,13357.86,16945.72,No
+VIS-51437,Orthopedics,Outpatient,0,3454.9,3054.52,400.38,No
+VIS-51438,Orthopedics,Outpatient,0,1346.32,1026.71,319.61,No
+VIS-51439,Pediatrics,Scheduled,10,18835.82,8820.56,10015.26,No
+VIS-51440,Orthopedics,Outpatient,0,2231.5,1508.32,723.18,No
+VIS-51441,Cardiology,Outpatient,0,4440.45,3132.76,1307.69,No
+VIS-51442,Cardiology,Scheduled,6,58387.04,36300.73,22086.31,Yes
+VIS-51443,Neurology,Scheduled,2,133767.01,85059.96,48707.05,No
+VIS-51444,Cardiology,Outpatient,0,4037.04,2716.91,1320.13,No
+VIS-51445,Pediatrics,Outpatient,0,3596.48,2879.89,716.59,No
+VIS-51446,Orthopedics,Scheduled,1,27220.71,21935.68,5285.03,Yes
+VIS-51447,Cardiology,Scheduled,5,55948.81,49251.69,6697.12,No
+VIS-51448,General Medicine,Emergency,11,43381.58,21081.28,22300.3,No
+VIS-51449,Neurology,Outpatient,0,1660.49,755.73,904.76,No
+VIS-51450,General Medicine,Outpatient,0,2133.91,1504.98,628.93,No
+VIS-51451,Pediatrics,Outpatient,0,3816.0,2869.32,946.68,No
+VIS-51452,Neurology,Emergency,3,40025.09,22813.17,17211.92,No
+VIS-51453,Cardiology,Scheduled,3,122140.14,109000.83,13139.31,No
+VIS-51454,Cardiology,Outpatient,0,2842.44,2332.5,509.94,No
+VIS-51455,Orthopedics,Emergency,10,35693.97,23078.51,12615.46,No
+VIS-51456,Pediatrics,Scheduled,5,41817.2,31868.89,9948.31,No
+VIS-51457,Cardiology,Outpatient,0,3136.24,1964.95,1171.29,No
+VIS-51458,Pediatrics,Scheduled,3,38500.06,19242.76,19257.3,No
+VIS-51459,Orthopedics,Scheduled,6,47085.75,22586.29,24499.46,No
+VIS-51460,General Medicine,Scheduled,11,26480.95,14431.84,12049.11,No
+VIS-51461,Cardiology,Outpatient,0,3799.68,3221.62,578.06,No
+VIS-51462,General Medicine,Emergency,7,18272.3,10741.68,7530.62,No
+VIS-51463,Neurology,Outpatient,0,3443.06,2938.15,504.91,Yes
+VIS-51464,Pediatrics,Scheduled,6,28125.0,22473.38,5651.62,No
+VIS-51465,Neurology,Outpatient,0,3370.99,2371.35,999.64,No
+VIS-51466,Orthopedics,Outpatient,0,919.97,780.79,139.18,No
+VIS-51467,Cardiology,Outpatient,0,2244.08,1110.22,1133.86,No
+VIS-51468,Cardiology,Scheduled,10,140095.19,61377.25,78717.94,No
+VIS-51469,Pediatrics,Emergency,8,39372.04,30520.71,8851.33,No
+VIS-51470,Orthopedics,Outpatient,0,2647.46,2257.51,389.95,No
+VIS-51471,Orthopedics,Outpatient,0,1715.53,1014.82,700.71,No
+VIS-51472,General Medicine,Scheduled,4,34489.44,13876.05,20613.39,No
+VIS-51473,Neurology,Outpatient,0,3846.61,3012.53,834.08,No
+VIS-51474,General Medicine,Scheduled,6,25306.08,14740.02,10566.06,Yes
+VIS-51475,Neurology,Emergency,11,87129.37,60364.16,26765.21,No
+VIS-51476,General Medicine,Emergency,13,45413.33,22920.04,22493.29,Yes
+VIS-51477,Cardiology,Outpatient,0,2283.23,1691.1,592.13,No
+VIS-51478,Neurology,Scheduled,3,49644.21,33060.48,16583.73,No
+VIS-51479,Cardiology,Scheduled,10,32691.08,13536.01,19155.07,No
+VIS-51480,Cardiology,Outpatient,0,1174.41,473.36,701.05,No
+VIS-51481,General Medicine,Scheduled,12,19465.95,12046.83,7419.12,No
+VIS-51482,Orthopedics,Outpatient,0,872.3,420.42,451.88,No
+VIS-51483,Orthopedics,Outpatient,0,3612.62,3080.91,531.71,Yes
+VIS-51484,Cardiology,Outpatient,0,1213.54,548.74,664.8,No
+VIS-51485,Pediatrics,Outpatient,0,4126.23,3128.07,998.16,No
+VIS-51486,Orthopedics,Scheduled,12,35642.48,20493.55,15148.93,Yes
+VIS-51487,Pediatrics,Outpatient,0,2490.74,2160.68,330.06,No
+VIS-51488,Neurology,Outpatient,0,1039.69,484.98,554.71,No
+VIS-51489,Neurology,Emergency,7,29733.01,23455.25,6277.76,No
+VIS-51490,Orthopedics,Outpatient,0,3970.0,3492.06,477.94,No
+VIS-51491,Neurology,Scheduled,13,101478.58,89147.66,12330.92,No
+VIS-51492,Orthopedics,Scheduled,6,10672.26,5636.04,5036.22,No
+VIS-51493,General Medicine,Outpatient,0,3320.33,1820.32,1500.01,No
+VIS-51494,Cardiology,Emergency,12,29417.02,13965.51,15451.51,No
+VIS-51495,General Medicine,Emergency,6,48956.82,28704.3,20252.52,No
+VIS-51496,Pediatrics,Emergency,3,61673.94,45703.32,15970.62,No
+VIS-51497,Orthopedics,Scheduled,1,50500.92,20471.97,30028.95,No
+VIS-51498,Neurology,Outpatient,0,3848.1,2790.46,1057.64,No
+VIS-51499,General Medicine,Scheduled,2,42236.96,17271.26,24965.7,No
+VIS-51500,Orthopedics,Outpatient,0,813.74,597.04,216.7,No
+VIS-51501,Cardiology,Emergency,11,116431.13,95498.49,20932.64,No
+VIS-51502,Orthopedics,Outpatient,0,2295.18,1331.39,963.79,No
+VIS-51503,Cardiology,Outpatient,0,4030.27,2431.51,1598.76,Yes
+VIS-51504,Cardiology,Scheduled,11,88182.14,67355.81,20826.33,Yes
+VIS-51505,Cardiology,Outpatient,0,1508.79,1214.03,294.76,No
+VIS-51506,Orthopedics,Emergency,10,8292.14,7461.46,830.68,No
+VIS-51507,Cardiology,Outpatient,0,2853.83,1912.94,940.89,Yes
+VIS-51508,General Medicine,Emergency,10,39011.63,32274.0,6737.63,No
+VIS-51509,General Medicine,Outpatient,0,3982.25,1704.63,2277.62,No
+VIS-51510,Orthopedics,Emergency,3,7325.13,3322.26,4002.87,No
+VIS-51511,General Medicine,Emergency,12,54275.5,45331.33,8944.17,No
+VIS-51512,Orthopedics,Scheduled,13,29338.01,17286.43,12051.58,Yes
+VIS-51513,Neurology,Emergency,11,82268.94,42206.3,40062.64,No
+VIS-51514,General Medicine,Outpatient,0,2773.55,1671.39,1102.16,No
+VIS-51515,Neurology,Scheduled,1,62849.35,41657.12,21192.23,No
+VIS-51516,Cardiology,Emergency,11,36738.22,20648.89,16089.33,No
+VIS-51517,Cardiology,Outpatient,0,1091.65,544.54,547.11,Yes
+VIS-51518,Pediatrics,Scheduled,8,17419.42,7290.07,10129.35,No
+VIS-51519,Cardiology,Emergency,9,106997.19,83863.78,23133.41,Yes
+VIS-51520,General Medicine,Outpatient,0,3324.37,2832.32,492.05,No
+VIS-51521,Cardiology,Scheduled,7,101831.0,41608.63,60222.37,No
+VIS-51522,Neurology,Emergency,11,132722.71,76280.02,56442.69,No
+VIS-51523,Cardiology,Scheduled,7,72763.88,61582.44,11181.44,No
+VIS-51524,Pediatrics,Emergency,3,50548.24,20741.77,29806.47,No
+VIS-51525,Pediatrics,Scheduled,9,45092.94,34529.46,10563.48,No
+VIS-51526,Neurology,Outpatient,0,4267.04,2225.89,2041.15,Yes
+VIS-51527,General Medicine,Emergency,13,45188.04,35541.15,9646.89,No
+VIS-51528,Cardiology,Outpatient,0,1466.83,1084.91,381.92,No
+VIS-51529,Pediatrics,Emergency,9,49654.88,43229.78,6425.1,No
+VIS-51530,General Medicine,Emergency,5,26478.53,14650.87,11827.66,Yes
+VIS-51531,Orthopedics,Outpatient,0,1743.46,829.5,913.96,No
+VIS-51532,Cardiology,Emergency,7,48994.54,31724.88,17269.66,No
+VIS-51533,General Medicine,Emergency,13,54504.74,48640.8,5863.94,No
+VIS-51534,Neurology,Scheduled,1,72229.18,30351.43,41877.75,No
+VIS-51535,Orthopedics,Emergency,6,33146.02,16214.63,16931.39,Yes
+VIS-51536,General Medicine,Scheduled,10,5641.1,4674.43,966.67,No
+VIS-51537,Pediatrics,Scheduled,1,21209.27,15761.67,5447.6,No
+VIS-51538,Pediatrics,Emergency,10,58002.65,35523.96,22478.69,Yes
+VIS-51539,General Medicine,Outpatient,0,2642.85,1709.47,933.38,No
+VIS-51540,Cardiology,Emergency,6,67379.0,35569.49,31809.51,Yes
+VIS-51541,Orthopedics,Emergency,6,9438.67,8317.59,1121.08,No
+VIS-51542,Pediatrics,Outpatient,0,1885.61,1077.65,807.96,No
+VIS-51543,Cardiology,Outpatient,0,1285.46,758.34,527.12,No
+VIS-51544,General Medicine,Scheduled,7,14864.36,9431.94,5432.42,No
+VIS-51545,Orthopedics,Scheduled,7,25329.1,12837.4,12491.7,No
+VIS-51546,General Medicine,Outpatient,0,1048.25,522.28,525.97,No
+VIS-51547,Pediatrics,Scheduled,11,51696.85,36204.35,15492.5,No
+VIS-51548,General Medicine,Scheduled,10,42311.51,33313.96,8997.55,Yes
+VIS-51549,Pediatrics,Outpatient,0,3759.05,2917.34,841.71,No
+VIS-51550,General Medicine,Outpatient,0,2087.02,1425.03,661.99,No
+VIS-51551,Neurology,Outpatient,0,1622.01,1166.97,455.04,No
+VIS-51552,General Medicine,Outpatient,0,2982.99,2033.94,949.05,No
+VIS-51553,Neurology,Emergency,12,14918.74,12493.9,2424.84,No
+VIS-51554,Orthopedics,Scheduled,3,10341.37,6139.87,4201.5,No
+VIS-51555,Pediatrics,Emergency,7,49487.69,22845.86,26641.83,Yes
+VIS-51556,Cardiology,Emergency,11,130022.69,80321.23,49701.46,Yes
+VIS-51557,Orthopedics,Outpatient,0,1560.27,1303.44,256.83,No
+VIS-51558,General Medicine,Outpatient,0,3726.68,3169.14,557.54,No
+VIS-51559,Cardiology,Outpatient,0,2219.54,1542.01,677.53,No
+VIS-51560,Neurology,Outpatient,0,2338.94,1008.36,1330.58,No
+VIS-51561,Neurology,Scheduled,10,129574.58,98629.29,30945.29,No
+VIS-51562,General Medicine,Scheduled,2,42262.42,30704.67,11557.75,No
+VIS-51563,Neurology,Outpatient,0,3804.12,2380.79,1423.33,No
+VIS-51564,Orthopedics,Emergency,12,51545.99,24819.42,26726.57,No
+VIS-51565,General Medicine,Scheduled,11,39445.52,27739.4,11706.12,No
+VIS-51566,Neurology,Scheduled,2,111465.13,71465.92,39999.21,No
+VIS-51567,Pediatrics,Outpatient,0,3420.37,1471.49,1948.88,Yes
+VIS-51568,Cardiology,Emergency,1,75877.71,45443.4,30434.31,Yes
+VIS-51569,Pediatrics,Outpatient,0,1361.8,1183.88,177.92,No
+VIS-51570,General Medicine,Outpatient,0,1785.59,1081.6,703.99,No
+VIS-51571,Pediatrics,Outpatient,0,2192.59,1347.8,844.79,No
+VIS-51572,Neurology,Emergency,13,90029.64,61104.72,28924.92,No
+VIS-51573,General Medicine,Outpatient,0,1901.77,1043.24,858.53,No
+VIS-51574,Pediatrics,Emergency,13,17321.91,7565.66,9756.25,No
+VIS-51575,Cardiology,Scheduled,2,16728.0,11720.18,5007.82,Yes
+VIS-51576,Cardiology,Scheduled,12,40265.78,26073.54,14192.24,No
+VIS-51577,General Medicine,Outpatient,0,2794.59,2072.53,722.06,No
+VIS-51578,Cardiology,Emergency,2,30569.64,19509.73,11059.91,No
+VIS-51579,General Medicine,Emergency,12,6761.33,3540.69,3220.64,No
+VIS-51580,Cardiology,Scheduled,11,21934.07,12989.07,8945.0,No
+VIS-51581,General Medicine,Scheduled,9,62126.33,25269.95,36856.38,No
+VIS-51582,General Medicine,Outpatient,0,931.25,444.74,486.51,No
+VIS-51583,Orthopedics,Outpatient,0,2547.64,2020.29,527.35,No
+VIS-51584,Pediatrics,Scheduled,3,46296.44,40085.13,6211.31,Yes
+VIS-51585,General Medicine,Emergency,1,18386.95,10711.52,7675.43,Yes
+VIS-51586,General Medicine,Scheduled,12,62851.09,54286.2,8564.89,No
+VIS-51587,General Medicine,Scheduled,2,6362.2,4566.38,1795.82,No
+VIS-51588,Orthopedics,Outpatient,0,4056.34,2191.37,1864.97,No
+VIS-51589,Cardiology,Scheduled,10,64069.3,44840.63,19228.67,No
+VIS-51590,Cardiology,Outpatient,0,2220.19,1785.16,435.03,No
+VIS-51591,Cardiology,Outpatient,0,2547.18,2019.72,527.46,No
+VIS-51592,Neurology,Outpatient,0,4394.19,3702.33,691.86,No
+VIS-51593,General Medicine,Emergency,8,42685.13,33874.58,8810.55,Yes
+VIS-51594,Cardiology,Outpatient,0,4050.72,3029.01,1021.71,No
+VIS-51595,General Medicine,Outpatient,0,902.95,534.41,368.54,No
+VIS-51596,Neurology,Scheduled,10,131293.02,64316.33,66976.69,No
+VIS-51597,Pediatrics,Outpatient,0,1589.81,725.48,864.33,Yes
+VIS-51598,General Medicine,Emergency,2,23897.5,19269.4,4628.1,No
+VIS-51599,Orthopedics,Outpatient,0,1072.35,840.04,232.31,No
+VIS-51600,Orthopedics,Emergency,11,59904.51,50752.21,9152.3,No
+VIS-51601,Orthopedics,Scheduled,11,36566.24,15918.2,20648.04,Yes
+VIS-51602,Pediatrics,Outpatient,0,1133.28,813.3,319.98,No
+VIS-51603,Orthopedics,Emergency,4,28846.22,21929.88,6916.34,No
+VIS-51604,General Medicine,Emergency,9,27870.12,16897.03,10973.09,No
+VIS-51605,General Medicine,Emergency,9,8049.6,5358.71,2690.89,No
+VIS-51606,General Medicine,Scheduled,7,25857.5,16762.85,9094.65,No
+VIS-51607,General Medicine,Emergency,1,22573.84,13938.7,8635.14,No
+VIS-51608,Pediatrics,Outpatient,0,4202.02,2291.4,1910.62,No
+VIS-51609,Pediatrics,Outpatient,0,3785.1,3385.79,399.31,No
+VIS-51610,Cardiology,Scheduled,10,33291.72,28021.16,5270.56,No
+VIS-51611,Orthopedics,Emergency,11,60893.43,48305.97,12587.46,No
+VIS-51612,General Medicine,Emergency,5,49589.76,40709.89,8879.87,No
+VIS-51613,Orthopedics,Emergency,5,34450.84,28203.9,6246.94,No
+VIS-51614,Pediatrics,Emergency,2,30959.66,13541.43,17418.23,No
+VIS-51615,Orthopedics,Outpatient,0,4229.32,2907.15,1322.17,No
+VIS-51616,Neurology,Scheduled,7,52633.08,33440.55,19192.53,No
+VIS-51617,Orthopedics,Scheduled,13,27235.39,13600.54,13634.85,No
+VIS-51618,Neurology,Scheduled,1,103925.04,55143.25,48781.79,No
+VIS-51619,General Medicine,Scheduled,1,50557.21,23794.78,26762.43,No
+VIS-51620,Orthopedics,Scheduled,12,24630.06,15680.63,8949.43,No
+VIS-51621,Orthopedics,Emergency,10,60320.47,31859.11,28461.36,No
+VIS-51622,Orthopedics,Scheduled,12,20366.32,10310.79,10055.53,No
+VIS-51623,Orthopedics,Emergency,1,25849.93,17432.07,8417.86,No
+VIS-51624,Orthopedics,Outpatient,0,1527.32,773.32,754.0,No
+VIS-51625,Neurology,Outpatient,0,2787.22,1936.58,850.64,No
+VIS-51626,Pediatrics,Emergency,11,64956.38,31034.19,33922.19,No
+VIS-51627,Pediatrics,Emergency,10,48083.26,36197.63,11885.63,No
+VIS-51628,General Medicine,Outpatient,0,2543.87,1403.2,1140.67,No
+VIS-51629,Cardiology,Emergency,7,142729.24,111571.23,31158.01,No
+VIS-51630,Cardiology,Emergency,4,18540.19,14799.89,3740.3,No
+VIS-51631,Pediatrics,Scheduled,4,22154.09,19781.31,2372.78,No
+VIS-51632,Orthopedics,Scheduled,9,55287.04,22571.95,32715.09,No
+VIS-51633,Cardiology,Outpatient,0,2740.13,2205.67,534.46,No
+VIS-51634,Neurology,Scheduled,4,12624.64,8091.7,4532.94,No
+VIS-51635,Pediatrics,Outpatient,0,2489.99,1148.79,1341.2,No
+VIS-51636,Orthopedics,Scheduled,8,6309.03,4913.79,1395.24,No
+VIS-51637,Orthopedics,Emergency,1,39409.16,17060.4,22348.76,No
+VIS-51638,Neurology,Emergency,3,96154.66,80177.63,15977.03,No
+VIS-51639,Orthopedics,Scheduled,12,17084.5,12235.73,4848.77,No
+VIS-51640,Orthopedics,Scheduled,1,64189.84,31731.7,32458.14,No
+VIS-51641,General Medicine,Scheduled,1,55028.25,40745.31,14282.94,No
+VIS-51642,Cardiology,Emergency,3,73689.76,35640.01,38049.75,Yes
+VIS-51643,Cardiology,Emergency,4,53170.57,36299.95,16870.62,No
+VIS-51644,Neurology,Emergency,6,13641.06,5490.38,8150.68,No
+VIS-51645,Pediatrics,Outpatient,0,3365.07,2922.96,442.11,No
+VIS-51646,Neurology,Outpatient,0,1772.67,765.78,1006.89,No
+VIS-51647,Pediatrics,Emergency,3,28679.34,22223.88,6455.46,No
+VIS-51648,Cardiology,Emergency,8,69006.72,51928.03,17078.69,No
+VIS-51649,Neurology,Emergency,8,125557.49,91127.45,34430.04,No
+VIS-51650,General Medicine,Emergency,3,56084.36,23530.46,32553.9,No
+VIS-51651,Pediatrics,Outpatient,0,3672.01,2672.33,999.68,No
+VIS-51652,Orthopedics,Outpatient,0,3637.16,2569.32,1067.84,No
+VIS-51653,Cardiology,Emergency,3,77800.76,55729.98,22070.78,No
+VIS-51654,General Medicine,Emergency,12,52467.15,35108.08,17359.07,Yes
+VIS-51655,Neurology,Outpatient,0,3975.13,2246.84,1728.29,Yes
+VIS-51656,Cardiology,Scheduled,13,78292.41,40483.35,37809.06,Yes
+VIS-51657,General Medicine,Emergency,6,59023.47,37076.09,21947.38,No
+VIS-51658,Cardiology,Scheduled,1,143720.65,85148.24,58572.41,No
+VIS-51659,Neurology,Emergency,1,35312.51,26267.55,9044.96,Yes
+VIS-51660,Neurology,Scheduled,11,142211.32,76130.67,66080.65,No
+VIS-51661,General Medicine,Emergency,11,19744.57,15713.73,4030.84,Yes
+VIS-51662,Cardiology,Emergency,5,136226.13,121232.19,14993.94,No
+VIS-51663,Pediatrics,Emergency,10,56066.52,42009.26,14057.26,No
+VIS-51664,Pediatrics,Scheduled,7,59963.39,39345.61,20617.78,No
+VIS-51665,Cardiology,Emergency,1,73317.11,35607.67,37709.44,No
+VIS-51666,Neurology,Scheduled,2,32091.22,28595.4,3495.82,Yes
+VIS-51667,Orthopedics,Scheduled,11,18357.27,9845.98,8511.29,No
+VIS-51668,Orthopedics,Outpatient,0,1927.37,1318.68,608.69,No
+VIS-51669,Orthopedics,Emergency,9,19983.12,12414.54,7568.58,No
+VIS-51670,Cardiology,Outpatient,0,4379.31,2188.16,2191.15,No
+VIS-51671,Cardiology,Emergency,1,32757.42,25891.75,6865.67,No
+VIS-51672,Orthopedics,Outpatient,0,3337.43,1531.64,1805.79,No
+VIS-51673,Pediatrics,Emergency,3,35695.97,21949.91,13746.06,No
+VIS-51674,Cardiology,Scheduled,8,16549.51,8368.83,8180.68,No
+VIS-51675,General Medicine,Scheduled,2,17695.11,11940.5,5754.61,No
+VIS-51676,Orthopedics,Scheduled,10,61014.2,50666.26,10347.94,No
+VIS-51677,Neurology,Scheduled,12,120637.65,101986.84,18650.81,No
+VIS-51678,Cardiology,Emergency,12,89932.19,59827.36,30104.83,No
+VIS-51679,General Medicine,Scheduled,13,9603.93,5001.85,4602.08,No
+VIS-51680,Cardiology,Emergency,7,30425.43,18003.74,12421.69,No
+VIS-51681,Neurology,Outpatient,0,3503.23,2607.74,895.49,No
+VIS-51682,Orthopedics,Emergency,13,50423.52,27425.94,22997.58,No
+VIS-51683,Pediatrics,Outpatient,0,4344.96,2071.37,2273.59,Yes
+VIS-51684,Orthopedics,Scheduled,2,17335.62,9346.3,7989.32,No
+VIS-51685,Orthopedics,Emergency,3,43943.86,20247.39,23696.47,No
+VIS-51686,Cardiology,Emergency,10,69301.69,37307.02,31994.67,No
+VIS-51687,Cardiology,Outpatient,0,1221.25,515.07,706.18,No
+VIS-51688,General Medicine,Outpatient,0,2043.77,881.26,1162.51,No
+VIS-51689,Orthopedics,Emergency,9,27046.7,22427.65,4619.05,No
+VIS-51690,Pediatrics,Emergency,4,32206.79,15753.15,16453.64,No
+VIS-51691,Neurology,Emergency,12,50973.42,41894.78,9078.64,No
+VIS-51692,Neurology,Scheduled,7,85504.49,76777.76,8726.73,No
+VIS-51693,Pediatrics,Scheduled,6,41387.3,24635.35,16751.95,Yes
+VIS-51694,Neurology,Scheduled,7,66901.89,41739.59,25162.3,No
+VIS-51695,Pediatrics,Emergency,7,27403.56,14879.74,12523.82,No
+VIS-51696,General Medicine,Emergency,2,44330.52,20374.18,23956.34,No
+VIS-51697,Neurology,Scheduled,1,19209.08,13800.67,5408.41,No
+VIS-51698,Orthopedics,Emergency,10,56984.58,46956.2,10028.38,No
+VIS-51699,Orthopedics,Emergency,6,63477.94,46636.88,16841.06,No
+VIS-51700,Cardiology,Outpatient,0,1004.64,456.78,547.86,No
+VIS-51701,General Medicine,Scheduled,7,47550.79,33444.53,14106.26,No
+VIS-51702,General Medicine,Outpatient,0,1733.28,1247.34,485.94,No
+VIS-51703,Cardiology,Emergency,2,69192.43,51539.69,17652.74,No
+VIS-51704,General Medicine,Outpatient,0,1801.38,783.13,1018.25,No
+VIS-51705,Cardiology,Outpatient,0,1592.71,1193.03,399.68,No
+VIS-51706,Orthopedics,Scheduled,2,31459.03,22094.4,9364.63,No
+VIS-51707,Neurology,Emergency,9,61423.92,51231.17,10192.75,Yes
+VIS-51708,Neurology,Emergency,12,68630.21,33119.18,35511.03,No
+VIS-51709,Pediatrics,Emergency,11,53485.03,23055.68,30429.35,Yes
+VIS-51710,General Medicine,Emergency,5,63718.91,51385.44,12333.47,No
+VIS-51711,Pediatrics,Outpatient,0,1330.33,600.61,729.72,No
+VIS-51712,Orthopedics,Outpatient,0,3553.16,2096.61,1456.55,Yes
+VIS-51713,Cardiology,Scheduled,7,85030.41,70954.45,14075.96,No
+VIS-51714,General Medicine,Outpatient,0,2180.17,1175.41,1004.76,No
+VIS-51715,Orthopedics,Outpatient,0,3244.12,2014.1,1230.02,No
+VIS-51716,General Medicine,Scheduled,1,57891.56,40934.9,16956.66,Yes
+VIS-51717,General Medicine,Emergency,4,43490.5,31294.59,12195.91,No
+VIS-51718,Cardiology,Emergency,2,105583.32,73596.48,31986.84,No
+VIS-51719,General Medicine,Scheduled,11,13894.54,5979.16,7915.38,No
+VIS-51720,Orthopedics,Emergency,13,47775.09,37704.4,10070.69,No
+VIS-51721,General Medicine,Emergency,5,64167.52,51172.19,12995.33,No
+VIS-51722,Pediatrics,Emergency,1,62575.98,28294.12,34281.86,No
+VIS-51723,Pediatrics,Emergency,10,29551.64,22749.65,6801.99,No
+VIS-51724,Cardiology,Emergency,7,129340.54,84323.36,45017.18,No
+VIS-51725,Orthopedics,Emergency,2,40481.96,16447.73,24034.23,No
+VIS-51726,General Medicine,Outpatient,0,1237.68,924.66,313.02,Yes
+VIS-51727,General Medicine,Scheduled,3,63692.05,40151.8,23540.25,No
+VIS-51728,General Medicine,Outpatient,0,3068.8,1421.87,1646.93,No
+VIS-51729,Pediatrics,Outpatient,0,1191.74,581.48,610.26,Yes
+VIS-51730,General Medicine,Emergency,5,39335.07,30637.51,8697.56,No
+VIS-51731,Pediatrics,Outpatient,0,3469.36,3027.51,441.85,No
+VIS-51732,General Medicine,Emergency,9,19235.55,9271.42,9964.13,No
+VIS-51733,General Medicine,Emergency,10,45946.61,27622.39,18324.22,No
+VIS-51734,General Medicine,Scheduled,13,62955.97,35245.32,27710.65,Yes
+VIS-51735,Neurology,Scheduled,13,42809.05,29683.31,13125.74,No
+VIS-51736,General Medicine,Emergency,4,34450.78,17143.65,17307.13,No
+VIS-51737,General Medicine,Outpatient,0,1961.83,1352.71,609.12,No
+VIS-51738,Pediatrics,Emergency,8,28274.14,23060.24,5213.9,No
+VIS-51739,Orthopedics,Outpatient,0,3897.31,2808.24,1089.07,No
+VIS-51740,Cardiology,Outpatient,0,3847.09,1912.53,1934.56,No
+VIS-51741,Neurology,Emergency,11,13110.24,10153.84,2956.4,No
+VIS-51742,Cardiology,Outpatient,0,1251.69,788.69,463.0,No
+VIS-51743,General Medicine,Outpatient,0,2091.33,954.62,1136.71,No
+VIS-51744,Cardiology,Outpatient,0,1921.24,1082.75,838.49,No
+VIS-51745,Orthopedics,Scheduled,8,10615.18,5527.63,5087.55,No
+VIS-51746,Pediatrics,Scheduled,10,46259.46,38012.35,8247.11,No
+VIS-51747,Cardiology,Emergency,4,97478.64,50052.47,47426.17,No
+VIS-51748,Cardiology,Outpatient,0,1718.06,1126.97,591.09,No
+VIS-51749,Pediatrics,Emergency,11,26700.05,19388.37,7311.68,No
+VIS-51750,General Medicine,Scheduled,4,34277.88,14676.37,19601.51,No
+VIS-51751,Orthopedics,Emergency,2,7717.45,3630.81,4086.64,No
+VIS-51752,Orthopedics,Emergency,8,14287.85,11338.15,2949.7,No
+VIS-51753,Orthopedics,Emergency,1,43809.09,25056.42,18752.67,No
+VIS-51754,Neurology,Emergency,12,76592.24,57521.43,19070.81,Yes
+VIS-51755,Cardiology,Scheduled,12,91862.99,71619.5,20243.49,Yes
+VIS-51756,Cardiology,Outpatient,0,4401.22,3174.78,1226.44,Yes
+VIS-51757,Pediatrics,Scheduled,5,50330.32,34771.09,15559.23,No
+VIS-51758,Neurology,Scheduled,8,140774.91,91152.48,49622.43,No
+VIS-51759,Pediatrics,Scheduled,6,40457.06,24131.76,16325.3,No
+VIS-51760,Neurology,Scheduled,10,12194.99,5789.37,6405.62,Yes
+VIS-51761,Cardiology,Scheduled,4,24472.17,21692.97,2779.2,No
+VIS-51762,Pediatrics,Outpatient,0,3378.83,2436.0,942.83,No
+VIS-51763,Orthopedics,Scheduled,9,23304.08,11585.12,11718.96,No
+VIS-51764,Cardiology,Outpatient,0,2330.96,1907.29,423.67,No
+VIS-51765,Cardiology,Outpatient,0,3299.05,2676.25,622.8,No
+VIS-51766,Neurology,Emergency,12,56346.85,43752.78,12594.07,No
+VIS-51767,General Medicine,Scheduled,3,57419.35,26289.08,31130.27,No
+VIS-51768,Cardiology,Scheduled,9,63527.68,25979.83,37547.85,No
+VIS-51769,Pediatrics,Scheduled,1,7659.42,5776.06,1883.36,No
+VIS-51770,Orthopedics,Outpatient,0,4441.57,2230.79,2210.78,No
+VIS-51771,Orthopedics,Outpatient,0,2611.97,2142.78,469.19,Yes
+VIS-51772,Orthopedics,Emergency,12,26032.52,19169.4,6863.12,No
+VIS-51773,Pediatrics,Scheduled,4,58949.73,34615.47,24334.26,No
+VIS-51774,Cardiology,Emergency,13,126495.91,81432.35,45063.56,No
+VIS-51775,Neurology,Scheduled,10,17029.65,11092.59,5937.06,Yes
+VIS-51776,Pediatrics,Scheduled,13,53506.36,31539.95,21966.41,Yes
+VIS-51777,Orthopedics,Scheduled,3,34398.14,16844.29,17553.85,No
+VIS-51778,Orthopedics,Scheduled,2,45406.93,40737.84,4669.09,No
+VIS-51779,Pediatrics,Scheduled,13,13757.29,10656.52,3100.77,No
+VIS-51780,General Medicine,Scheduled,13,45048.15,21542.37,23505.78,No
+VIS-51781,Neurology,Emergency,4,42602.81,17777.48,24825.33,No
+VIS-51782,Orthopedics,Scheduled,13,12041.0,6889.44,5151.56,No
+VIS-51783,Neurology,Emergency,4,29909.91,20255.71,9654.2,No
+VIS-51784,Pediatrics,Scheduled,9,22996.2,19983.01,3013.19,No
+VIS-51785,Cardiology,Scheduled,10,143889.49,67081.17,76808.32,No
+VIS-51786,Pediatrics,Emergency,12,8257.03,5120.29,3136.74,No
+VIS-51787,Orthopedics,Emergency,6,24854.85,12161.75,12693.1,No
+VIS-51788,Orthopedics,Outpatient,0,2742.71,1192.71,1550.0,No
+VIS-51789,Pediatrics,Outpatient,0,1565.53,1096.92,468.61,No
+VIS-51790,General Medicine,Outpatient,0,4357.94,1969.36,2388.58,No
+VIS-51791,Pediatrics,Scheduled,6,32633.98,24804.92,7829.06,No
+VIS-51792,Orthopedics,Scheduled,6,46563.04,31511.83,15051.21,No
+VIS-51793,Neurology,Scheduled,13,59875.61,30911.41,28964.2,No
+VIS-51794,Cardiology,Emergency,6,37828.49,30158.63,7669.86,No
+VIS-51795,General Medicine,Scheduled,8,23216.66,17407.99,5808.67,No
+VIS-51796,Orthopedics,Emergency,4,21780.64,15532.72,6247.92,No
+VIS-51797,Pediatrics,Outpatient,0,3935.94,1995.23,1940.71,No
+VIS-51798,Orthopedics,Scheduled,1,5885.64,4433.43,1452.21,No
+VIS-51799,Orthopedics,Scheduled,11,58618.59,39292.79,19325.8,No
+VIS-51800,Pediatrics,Emergency,3,28573.62,19062.85,9510.77,Yes
+VIS-51801,Orthopedics,Emergency,8,42009.8,19314.53,22695.27,No
+VIS-51802,General Medicine,Emergency,1,53333.89,24937.19,28396.7,Yes
+VIS-51803,Orthopedics,Outpatient,0,2505.66,1042.73,1462.93,No
+VIS-51804,Cardiology,Emergency,5,24317.27,12711.69,11605.58,Yes
+VIS-51805,Pediatrics,Outpatient,0,2804.28,1813.54,990.74,No
+VIS-51806,General Medicine,Emergency,2,12294.78,7124.76,5170.02,No
+VIS-51807,Pediatrics,Emergency,10,54480.47,41211.64,13268.83,No
+VIS-51808,General Medicine,Emergency,4,43873.43,26488.74,17384.69,No
+VIS-51809,Cardiology,Emergency,3,90755.17,40533.17,50222.0,Yes
+VIS-51810,Cardiology,Emergency,1,12051.55,9186.99,2864.56,Yes
+VIS-51811,Orthopedics,Scheduled,5,62604.37,30806.12,31798.25,Yes
+VIS-51812,Neurology,Emergency,9,29334.11,16354.13,12979.98,No
+VIS-51813,Pediatrics,Emergency,3,16007.72,10409.97,5597.75,No
+VIS-51814,Orthopedics,Scheduled,1,64169.52,43448.03,20721.49,No
+VIS-51815,Neurology,Scheduled,1,23907.65,13089.03,10818.62,No
+VIS-51816,General Medicine,Scheduled,1,49498.74,31201.83,18296.91,No
+VIS-51817,Neurology,Emergency,4,24629.93,10673.43,13956.5,No
+VIS-51818,Neurology,Emergency,5,109464.15,52547.11,56917.04,No
+VIS-51819,Orthopedics,Outpatient,0,4090.72,2861.54,1229.18,No
+VIS-51820,Pediatrics,Scheduled,8,25981.72,10452.17,15529.55,Yes
+VIS-51821,Cardiology,Outpatient,0,1955.77,962.2,993.57,No
+VIS-51822,Orthopedics,Emergency,10,60979.87,43550.23,17429.64,Yes
+VIS-51823,General Medicine,Emergency,13,9479.02,4892.38,4586.64,No
+VIS-51824,General Medicine,Outpatient,0,2085.92,1687.43,398.49,No
+VIS-51825,General Medicine,Scheduled,11,44175.68,26340.3,17835.38,No
+VIS-51826,General Medicine,Scheduled,7,46249.37,35014.68,11234.69,No
+VIS-51827,General Medicine,Emergency,10,32181.08,27113.69,5067.39,No
+VIS-51828,Cardiology,Emergency,4,125535.11,78347.24,47187.87,No
+VIS-51829,Cardiology,Outpatient,0,3941.19,2906.67,1034.52,No
+VIS-51830,General Medicine,Emergency,2,54024.07,44391.57,9632.5,No
+VIS-51831,Orthopedics,Scheduled,2,15246.33,7976.37,7269.96,No
+VIS-51832,Orthopedics,Scheduled,2,43801.01,36907.2,6893.81,No
+VIS-51833,Pediatrics,Emergency,1,56059.01,46537.52,9521.49,No
+VIS-51834,Pediatrics,Outpatient,0,1148.81,494.24,654.57,No
+VIS-51835,Orthopedics,Outpatient,0,1704.97,1083.55,621.42,No
+VIS-51836,General Medicine,Emergency,11,63678.8,29010.51,34668.29,No
+VIS-51837,General Medicine,Emergency,6,32712.52,27579.18,5133.34,No
+VIS-51838,Neurology,Scheduled,4,82516.13,42893.33,39622.8,No
+VIS-51839,Cardiology,Scheduled,3,58586.08,34301.48,24284.6,No
+VIS-51840,Cardiology,Emergency,1,64161.38,55755.36,8406.02,No
+VIS-51841,Orthopedics,Scheduled,12,58671.34,39957.26,18714.08,No
+VIS-51842,Pediatrics,Outpatient,0,1574.18,1359.36,214.82,No
+VIS-51843,Pediatrics,Scheduled,7,21748.94,13719.09,8029.85,No
+VIS-51844,Cardiology,Outpatient,0,2652.43,2364.35,288.08,No
+VIS-51845,General Medicine,Outpatient,0,1949.11,1710.6,238.51,No
+VIS-51846,Pediatrics,Scheduled,9,58558.0,24012.25,34545.75,No
+VIS-51847,Pediatrics,Outpatient,0,3142.05,1894.91,1247.14,No
+VIS-51848,Cardiology,Emergency,12,78997.7,69121.13,9876.57,No
+VIS-51849,General Medicine,Emergency,4,41244.15,33289.3,7954.85,No
+VIS-51850,Pediatrics,Emergency,13,6189.8,3132.03,3057.77,No
+VIS-51851,Cardiology,Emergency,1,110653.39,93220.82,17432.57,No
+VIS-51852,Pediatrics,Scheduled,3,25125.81,12582.79,12543.02,Yes
+VIS-51853,Orthopedics,Outpatient,0,3050.32,2647.96,402.36,No
+VIS-51854,General Medicine,Outpatient,0,3879.07,1712.7,2166.37,No
+VIS-51855,Pediatrics,Scheduled,9,25729.28,22465.93,3263.35,No
+VIS-51856,Cardiology,Emergency,1,16916.11,7462.81,9453.3,No
+VIS-51857,Neurology,Emergency,1,12129.01,6233.53,5895.48,Yes
+VIS-51858,Orthopedics,Outpatient,0,3981.38,2719.61,1261.77,No
+VIS-51859,Orthopedics,Outpatient,0,2822.15,1394.19,1427.96,No
+VIS-51860,General Medicine,Scheduled,5,44027.08,26179.46,17847.62,No
+VIS-51861,Cardiology,Emergency,13,91373.33,44267.18,47106.15,No
+VIS-51862,General Medicine,Scheduled,5,15140.42,10278.68,4861.74,No
+VIS-51863,Neurology,Outpatient,0,941.5,664.19,277.31,No
+VIS-51864,Cardiology,Scheduled,13,44345.81,22626.45,21719.36,No
+VIS-51865,Cardiology,Outpatient,0,4466.3,2437.63,2028.67,No
+VIS-51866,Pediatrics,Emergency,8,30067.46,23123.6,6943.86,No
+VIS-51867,Orthopedics,Outpatient,0,4222.79,1871.95,2350.84,No
+VIS-51868,Cardiology,Scheduled,1,46614.36,29201.64,17412.72,No
+VIS-51869,Pediatrics,Scheduled,8,47923.44,26120.13,21803.31,No
+VIS-51870,Orthopedics,Scheduled,11,6562.59,3978.06,2584.53,No
+VIS-51871,Orthopedics,Emergency,2,5786.81,4731.99,1054.82,No
+VIS-51872,Cardiology,Outpatient,0,2523.77,2245.02,278.75,No
+VIS-51873,Cardiology,Emergency,1,98328.61,48200.26,50128.35,No
+VIS-51874,Cardiology,Scheduled,11,139978.05,60268.53,79709.52,No
+VIS-51875,General Medicine,Scheduled,8,6782.13,3380.7,3401.43,No
+VIS-51876,Pediatrics,Emergency,10,64272.34,53749.62,10522.72,No
+VIS-51877,Pediatrics,Emergency,2,33308.69,27970.32,5338.37,No
+VIS-51878,Neurology,Emergency,5,113929.05,61905.8,52023.25,No
+VIS-51879,Orthopedics,Outpatient,0,3191.26,1802.84,1388.42,No
+VIS-51880,General Medicine,Emergency,10,19867.13,14542.62,5324.51,No
+VIS-51881,Cardiology,Scheduled,6,56227.15,32099.06,24128.09,No
+VIS-51882,General Medicine,Emergency,3,40466.79,34479.19,5987.6,No
+VIS-51883,Cardiology,Emergency,13,24817.18,19866.92,4950.26,No
+VIS-51884,Cardiology,Emergency,9,115037.73,66596.16,48441.57,No
+VIS-51885,General Medicine,Scheduled,9,52975.05,46943.48,6031.57,No
+VIS-51886,Cardiology,Emergency,8,121144.43,93579.89,27564.54,No
+VIS-51887,Orthopedics,Scheduled,13,55915.11,43538.29,12376.82,No
+VIS-51888,Cardiology,Outpatient,0,3349.64,2948.27,401.37,No
+VIS-51889,Pediatrics,Outpatient,0,3552.58,2186.03,1366.55,No
+VIS-51890,Orthopedics,Outpatient,0,2978.15,1252.93,1725.22,No
+VIS-51891,Neurology,Emergency,7,42147.36,37742.1,4405.26,No
+VIS-51892,Cardiology,Scheduled,5,23044.81,19994.66,3050.15,No
+VIS-51893,Orthopedics,Emergency,10,15713.29,13876.14,1837.15,No
+VIS-51894,Orthopedics,Scheduled,2,16586.4,10564.5,6021.9,Yes
+VIS-51895,Pediatrics,Emergency,3,50473.43,24342.54,26130.89,No
+VIS-51896,Orthopedics,Emergency,5,61864.91,30802.95,31061.96,No
+VIS-51897,General Medicine,Outpatient,0,3813.42,2427.74,1385.68,No
+VIS-51898,Orthopedics,Outpatient,0,4471.15,3298.34,1172.81,No
+VIS-51899,Neurology,Scheduled,8,17806.8,11264.08,6542.72,No
+VIS-51900,Orthopedics,Scheduled,1,6925.19,4136.38,2788.81,No
+VIS-51901,Pediatrics,Scheduled,11,46012.95,40571.74,5441.21,No
+VIS-51902,Orthopedics,Emergency,1,6536.43,4731.44,1804.99,No
+VIS-51903,Cardiology,Outpatient,0,4095.69,2472.48,1623.21,Yes
+VIS-51904,General Medicine,Emergency,7,33330.38,24828.49,8501.89,No
+VIS-51905,Pediatrics,Emergency,1,60464.46,48122.39,12342.07,No
+VIS-51906,Pediatrics,Scheduled,3,19991.21,11668.69,8322.52,No
+VIS-51907,Neurology,Outpatient,0,3176.91,2025.42,1151.49,No
+VIS-51908,Orthopedics,Outpatient,0,3386.5,2441.45,945.05,No
+VIS-51909,General Medicine,Scheduled,8,22235.71,15982.92,6252.79,No
+VIS-51910,Orthopedics,Emergency,9,27035.43,13186.42,13849.01,No
+VIS-51911,Pediatrics,Scheduled,5,38087.07,24698.85,13388.22,No
+VIS-51912,Cardiology,Scheduled,6,63024.46,33375.31,29649.15,No
+VIS-51913,Pediatrics,Emergency,13,34491.29,29552.0,4939.29,No
+VIS-51914,Pediatrics,Scheduled,8,32360.33,20977.1,11383.23,No
+VIS-51915,Orthopedics,Outpatient,0,3264.17,2556.81,707.36,Yes
+VIS-51916,Orthopedics,Scheduled,3,9879.65,4169.84,5709.81,No
+VIS-51917,Cardiology,Outpatient,0,4339.51,2563.8,1775.71,No
+VIS-51918,Cardiology,Outpatient,0,1180.53,565.94,614.59,No
+VIS-51919,Pediatrics,Outpatient,0,2050.99,1223.4,827.59,No
+VIS-51920,Neurology,Scheduled,1,13157.46,10493.34,2664.12,No
+VIS-51921,Pediatrics,Emergency,9,53961.16,46593.15,7368.01,No
+VIS-51922,Cardiology,Outpatient,0,1216.3,1043.74,172.56,No
+VIS-51923,General Medicine,Scheduled,2,21709.54,9974.14,11735.4,No
+VIS-51924,Neurology,Emergency,12,72084.35,39701.44,32382.91,No
+VIS-51925,Orthopedics,Emergency,11,55638.53,40626.58,15011.95,No
+VIS-51926,Neurology,Scheduled,9,114043.9,57223.74,56820.16,No
+VIS-51927,Cardiology,Scheduled,11,31940.27,13597.38,18342.89,No
+VIS-51928,General Medicine,Emergency,2,31800.01,27883.57,3916.44,No
+VIS-51929,Pediatrics,Emergency,8,24964.09,14098.46,10865.63,No
+VIS-51930,Orthopedics,Scheduled,3,61909.46,37762.13,24147.33,No
+VIS-51931,Cardiology,Outpatient,0,3966.25,2126.85,1839.4,No
+VIS-51932,Neurology,Emergency,13,32006.44,18006.84,13999.6,No
+VIS-51933,General Medicine,Outpatient,0,2389.64,2107.72,281.92,No
+VIS-51934,Orthopedics,Emergency,9,31681.05,15710.37,15970.68,Yes
+VIS-51935,Cardiology,Outpatient,0,4355.39,2819.97,1535.42,No
+VIS-51936,General Medicine,Outpatient,0,3742.45,2691.08,1051.37,No
+VIS-51937,Neurology,Scheduled,10,119602.93,61259.4,58343.53,No
+VIS-51938,General Medicine,Scheduled,13,27086.62,20526.68,6559.94,No
+VIS-51939,Pediatrics,Emergency,4,46731.8,34639.38,12092.42,No
+VIS-51940,Pediatrics,Outpatient,0,1984.88,1741.48,243.4,Yes
+VIS-51941,Orthopedics,Scheduled,8,54472.18,34327.43,20144.75,No
+VIS-51942,Cardiology,Scheduled,4,139691.38,82746.01,56945.37,No
+VIS-51943,Pediatrics,Emergency,3,41607.55,24155.02,17452.53,No
+VIS-51944,General Medicine,Emergency,1,36723.88,21379.15,15344.73,Yes
+VIS-51945,Cardiology,Emergency,4,128041.66,53626.66,74415.0,No
+VIS-51946,General Medicine,Scheduled,2,59301.46,30724.69,28576.77,No
+VIS-51947,General Medicine,Emergency,9,10411.72,4789.61,5622.11,Yes
+VIS-51948,Neurology,Scheduled,2,104742.53,88015.5,16727.03,No
+VIS-51949,General Medicine,Scheduled,8,42707.82,18283.56,24424.26,No
+VIS-51950,Pediatrics,Scheduled,10,17610.23,10259.73,7350.5,No
+VIS-51951,Orthopedics,Scheduled,10,12491.59,6367.07,6124.52,No
+VIS-51952,Pediatrics,Emergency,7,22115.37,15984.91,6130.46,No
+VIS-51953,General Medicine,Scheduled,6,15139.08,8525.87,6613.21,No
+VIS-51954,General Medicine,Outpatient,0,1697.55,693.11,1004.44,No
+VIS-51955,General Medicine,Emergency,4,60056.64,50863.07,9193.57,No
+VIS-51956,Cardiology,Emergency,3,133856.92,96138.94,37717.98,No
+VIS-51957,Pediatrics,Outpatient,0,1738.1,696.44,1041.66,No
+VIS-51958,Pediatrics,Emergency,12,17127.08,12671.26,4455.82,No
+VIS-51959,Pediatrics,Scheduled,12,32272.61,16400.54,15872.07,No
+VIS-51960,Pediatrics,Scheduled,11,44838.29,39538.84,5299.45,No
+VIS-51961,Cardiology,Emergency,13,30344.44,18887.23,11457.21,No
+VIS-51962,General Medicine,Outpatient,0,3824.31,1956.49,1867.82,No
+VIS-51963,General Medicine,Emergency,10,9414.63,3908.24,5506.39,No
+VIS-51964,Orthopedics,Outpatient,0,1219.42,523.57,695.85,No
+VIS-51965,Neurology,Emergency,5,96640.8,41383.06,55257.74,Yes
+VIS-51966,Pediatrics,Outpatient,0,1555.59,646.73,908.86,No
+VIS-51967,General Medicine,Outpatient,0,1647.51,1110.82,536.69,No
+VIS-51968,Neurology,Scheduled,2,128556.49,105841.24,22715.25,Yes
+VIS-51969,Neurology,Scheduled,13,60435.46,34631.14,25804.32,No
+VIS-51970,General Medicine,Scheduled,2,60275.77,34620.57,25655.2,No
+VIS-51971,Neurology,Scheduled,8,26456.99,11959.27,14497.72,No
+VIS-51972,Pediatrics,Emergency,3,60899.42,24395.85,36503.57,No
+VIS-51973,Cardiology,Outpatient,0,4184.45,3665.07,519.38,No
+VIS-51974,General Medicine,Scheduled,7,37385.25,23509.7,13875.55,Yes
+VIS-51975,Pediatrics,Outpatient,0,3605.82,2771.77,834.05,No
+VIS-51976,Neurology,Emergency,11,70142.56,58506.25,11636.31,No
+VIS-51977,Pediatrics,Scheduled,6,50941.95,23228.64,27713.31,No
+VIS-51978,Orthopedics,Outpatient,0,1699.28,902.85,796.43,No
+VIS-51979,Pediatrics,Scheduled,8,59188.7,38531.26,20657.44,No
+VIS-51980,Cardiology,Scheduled,3,116866.19,64123.61,52742.58,No
+VIS-51981,General Medicine,Scheduled,1,48954.37,20885.67,28068.7,No
+VIS-51982,Cardiology,Outpatient,0,3777.96,3197.78,580.18,No
+VIS-51983,Orthopedics,Scheduled,6,25690.77,13485.62,12205.15,No
+VIS-51984,Cardiology,Outpatient,0,1502.7,655.76,846.94,No
+VIS-51985,General Medicine,Scheduled,6,26288.89,16066.91,10221.98,No
+VIS-51986,Cardiology,Outpatient,0,943.31,756.72,186.59,Yes
+VIS-51987,Orthopedics,Scheduled,8,21213.82,10272.24,10941.58,No
+VIS-51988,Orthopedics,Emergency,10,41438.09,25627.25,15810.84,No
+VIS-51989,Orthopedics,Scheduled,3,55792.52,27492.46,28300.06,No
+VIS-51990,General Medicine,Outpatient,0,4242.2,3432.19,810.01,No
+VIS-51991,General Medicine,Outpatient,0,3472.04,2296.48,1175.56,No
+VIS-51992,Neurology,Emergency,13,130616.29,90019.02,40597.27,No
+VIS-51993,Orthopedics,Scheduled,9,22481.95,17395.95,5086.0,No
+VIS-51994,Cardiology,Scheduled,6,102135.32,88842.58,13292.74,No
+VIS-51995,Orthopedics,Scheduled,1,63606.01,28807.13,34798.88,No
+VIS-51996,Orthopedics,Scheduled,3,41647.46,34266.56,7380.9,No
+VIS-51997,Pediatrics,Scheduled,4,30672.84,19542.11,11130.73,Yes
+VIS-51998,Orthopedics,Scheduled,3,20760.99,14953.1,5807.89,No
+VIS-51999,Pediatrics,Scheduled,6,23886.08,19739.17,4146.91,No
+VIS-52000,Cardiology,Emergency,7,38928.61,21929.5,16999.11,Yes
+VIS-52001,Orthopedics,Scheduled,12,47173.02,39378.41,7794.61,No
+VIS-52002,Orthopedics,Scheduled,11,48439.7,34668.72,13770.98,Yes
+VIS-52003,Neurology,Scheduled,2,115679.59,62409.75,53269.84,No
+VIS-52004,Pediatrics,Outpatient,0,2529.54,2175.14,354.4,No
+VIS-52005,Pediatrics,Outpatient,0,1311.56,562.55,749.01,No
+VIS-52006,Neurology,Outpatient,0,2361.13,1641.63,719.5,No
+VIS-52007,Cardiology,Scheduled,13,111558.53,45564.26,65994.27,No
+VIS-52008,General Medicine,Outpatient,0,3966.43,1748.55,2217.88,No
+VIS-52009,Orthopedics,Scheduled,6,9869.06,4441.92,5427.14,No
+VIS-52010,Pediatrics,Scheduled,4,19633.94,16632.55,3001.39,No
+VIS-52011,Orthopedics,Scheduled,12,62717.8,42607.42,20110.38,No
+VIS-52012,General Medicine,Emergency,1,30918.14,16386.79,14531.35,No
+VIS-52013,Orthopedics,Outpatient,0,1061.46,631.91,429.55,No
+VIS-52014,General Medicine,Outpatient,0,1553.72,1272.53,281.19,No
+VIS-52015,Orthopedics,Scheduled,12,54654.56,37441.51,17213.05,No
+VIS-52016,Neurology,Scheduled,2,113011.68,46991.87,66019.81,No
+VIS-52017,Neurology,Outpatient,0,1604.66,1340.88,263.78,No
+VIS-52018,Neurology,Scheduled,5,25508.49,17071.1,8437.39,No
+VIS-52019,Pediatrics,Emergency,12,9763.66,4863.25,4900.41,No
+VIS-52020,Orthopedics,Emergency,9,34979.7,26500.74,8478.96,No
+VIS-52021,Cardiology,Scheduled,5,104509.79,69702.37,34807.42,No
+VIS-52022,Pediatrics,Scheduled,8,24424.14,12081.89,12342.25,No
+VIS-52023,Cardiology,Scheduled,12,23465.27,17013.35,6451.92,No
+VIS-52024,Cardiology,Scheduled,10,77436.32,55808.53,21627.79,Yes
+VIS-52025,Pediatrics,Outpatient,0,1610.18,1412.71,197.47,No
+VIS-52026,Pediatrics,Outpatient,0,1469.41,781.92,687.49,Yes
+VIS-52027,Pediatrics,Emergency,2,51479.17,34706.44,16772.73,No
+VIS-52028,Orthopedics,Scheduled,5,41264.16,23129.11,18135.05,No
+VIS-52029,General Medicine,Outpatient,0,1965.86,1079.43,886.43,No
+VIS-52030,Orthopedics,Emergency,1,32632.98,21303.48,11329.5,Yes
+VIS-52031,Pediatrics,Outpatient,0,1628.52,1233.49,395.03,No
+VIS-52032,General Medicine,Outpatient,0,2878.16,2021.64,856.52,Yes
+VIS-52033,General Medicine,Outpatient,0,3600.88,1651.61,1949.27,No
+VIS-52034,Cardiology,Emergency,2,68977.26,59402.42,9574.84,No
+VIS-52035,Orthopedics,Emergency,11,28023.84,21140.4,6883.44,No
+VIS-52036,Neurology,Emergency,3,45484.69,31369.12,14115.57,No
+VIS-52037,Neurology,Outpatient,0,1996.84,942.74,1054.1,No
+VIS-52038,Pediatrics,Outpatient,0,2132.21,996.69,1135.52,No
+VIS-52039,Orthopedics,Scheduled,8,23768.03,12994.7,10773.33,No
+VIS-52040,Orthopedics,Outpatient,0,1134.14,977.12,157.02,No
+VIS-52041,General Medicine,Emergency,12,13868.97,6566.77,7302.2,No
+VIS-52042,Cardiology,Emergency,10,144499.99,105099.67,39400.32,No
+VIS-52043,General Medicine,Scheduled,3,26782.48,19348.68,7433.8,No
+VIS-52044,Pediatrics,Outpatient,0,3779.88,1685.73,2094.15,No
+VIS-52045,Orthopedics,Scheduled,12,48037.58,36204.39,11833.19,No
+VIS-52046,Orthopedics,Outpatient,0,2887.4,1842.47,1044.93,No
+VIS-52047,Orthopedics,Scheduled,4,31988.8,20804.81,11183.99,No
+VIS-52048,Orthopedics,Scheduled,4,44916.48,18089.91,26826.57,No
+VIS-52049,Cardiology,Outpatient,0,2961.59,2512.61,448.98,No
+VIS-52050,General Medicine,Emergency,9,49034.66,34578.51,14456.15,No
+VIS-52051,General Medicine,Scheduled,4,64630.58,45387.73,19242.85,No
+VIS-52052,Neurology,Scheduled,9,53881.73,32035.84,21845.89,No
+VIS-52053,General Medicine,Emergency,11,25037.0,18799.84,6237.16,No
+VIS-52054,Orthopedics,Scheduled,8,46349.08,37844.66,8504.42,No
+VIS-52055,Cardiology,Scheduled,4,124322.38,80499.12,43823.26,No
+VIS-52056,Neurology,Scheduled,3,37263.11,25060.99,12202.12,No
+VIS-52057,General Medicine,Outpatient,0,3962.34,1997.72,1964.62,No
+VIS-52058,General Medicine,Emergency,2,58785.96,33896.08,24889.88,No
+VIS-52059,Pediatrics,Outpatient,0,2260.99,1433.65,827.34,No
+VIS-52060,Neurology,Scheduled,8,47451.67,34669.96,12781.71,No
+VIS-52061,Orthopedics,Outpatient,0,2282.14,1976.04,306.1,No
+VIS-52062,General Medicine,Scheduled,8,16197.53,7589.19,8608.34,No
+VIS-52063,Neurology,Scheduled,1,19871.7,13205.08,6666.62,No
+VIS-52064,Cardiology,Outpatient,0,3749.84,2645.44,1104.4,No
+VIS-52065,Orthopedics,Emergency,7,39189.36,31851.11,7338.25,No
+VIS-52066,Cardiology,Emergency,8,77716.38,63866.43,13849.95,No
+VIS-52067,Pediatrics,Outpatient,0,1591.75,1162.52,429.23,No
+VIS-52068,Orthopedics,Scheduled,7,38145.26,18970.17,19175.09,No
+VIS-52069,Cardiology,Outpatient,0,2286.09,1805.8,480.29,No
+VIS-52070,Cardiology,Scheduled,11,79323.04,54675.38,24647.66,No
+VIS-52071,Orthopedics,Emergency,12,10447.47,9200.74,1246.73,No
+VIS-52072,General Medicine,Outpatient,0,4214.39,3694.37,520.02,Yes
+VIS-52073,General Medicine,Emergency,3,50850.52,34366.39,16484.13,No
+VIS-52074,General Medicine,Scheduled,4,49471.54,43123.37,6348.17,No
+VIS-52075,Cardiology,Scheduled,5,89376.53,36900.64,52475.89,No
+VIS-52076,Pediatrics,Emergency,1,18659.32,16005.07,2654.25,No
+VIS-52077,Orthopedics,Emergency,10,11215.26,9894.99,1320.27,No
+VIS-52078,General Medicine,Emergency,3,26684.02,23736.45,2947.57,No
+VIS-52079,General Medicine,Outpatient,0,2327.38,1836.3,491.08,No
+VIS-52080,General Medicine,Scheduled,6,50661.76,24841.0,25820.76,No
+VIS-52081,Cardiology,Outpatient,0,1348.08,1196.19,151.89,No
+VIS-52082,Cardiology,Emergency,3,120639.8,74070.14,46569.66,Yes
+VIS-52083,Pediatrics,Emergency,5,31573.5,20068.63,11504.87,No
+VIS-52084,Cardiology,Scheduled,4,118394.4,48253.18,70141.22,Yes
+VIS-52085,General Medicine,Outpatient,0,2630.46,1503.74,1126.72,Yes
+VIS-52086,Neurology,Emergency,2,18854.53,9965.99,8888.54,No
+VIS-52087,Cardiology,Outpatient,0,3049.88,1905.89,1143.99,No
+VIS-52088,General Medicine,Outpatient,0,2380.64,1272.67,1107.97,No
+VIS-52089,Pediatrics,Outpatient,0,2499.42,1558.74,940.68,No
+VIS-52090,Neurology,Emergency,4,116084.15,54998.69,61085.46,No
+VIS-52091,Cardiology,Scheduled,4,41602.41,36444.27,5158.14,No
+VIS-52092,Pediatrics,Outpatient,0,894.9,655.12,239.78,No
+VIS-52093,General Medicine,Outpatient,0,1858.76,1662.15,196.61,No
+VIS-52094,Orthopedics,Scheduled,11,14306.62,5757.11,8549.51,Yes
+VIS-52095,Cardiology,Outpatient,0,2072.12,1694.8,377.32,No
+VIS-52096,Neurology,Scheduled,3,39666.75,17538.08,22128.67,Yes
+VIS-52097,Neurology,Outpatient,0,1159.01,912.05,246.96,No
+VIS-52098,Orthopedics,Scheduled,11,54654.34,47070.27,7584.07,No
+VIS-52099,Cardiology,Scheduled,8,39855.21,18745.48,21109.73,No
+VIS-52100,Cardiology,Scheduled,6,60386.46,53023.72,7362.74,Yes
+VIS-52101,Orthopedics,Scheduled,1,5112.42,3160.15,1952.27,No
+VIS-52102,Cardiology,Emergency,9,114636.56,65584.02,49052.54,No
+VIS-52103,General Medicine,Scheduled,3,32796.68,26167.91,6628.77,No
+VIS-52104,Orthopedics,Outpatient,0,3999.31,3305.59,693.72,No
+VIS-52105,Neurology,Emergency,4,19026.21,15568.38,3457.83,No
+VIS-52106,Orthopedics,Scheduled,10,14828.8,10558.27,4270.53,No
+VIS-52107,Pediatrics,Outpatient,0,1753.47,961.08,792.39,No
+VIS-52108,Pediatrics,Scheduled,10,58289.52,31375.66,26913.86,No
+VIS-52109,General Medicine,Outpatient,0,2109.95,1085.21,1024.74,No
+VIS-52110,General Medicine,Outpatient,0,1491.52,705.84,785.68,No
+VIS-52111,Cardiology,Scheduled,12,118595.13,70716.77,47878.36,No
+VIS-52112,Orthopedics,Scheduled,7,23139.42,19160.0,3979.42,No
+VIS-52113,Pediatrics,Outpatient,0,2093.62,1880.25,213.37,No
+VIS-52114,Orthopedics,Scheduled,5,44277.09,33066.01,11211.08,No
+VIS-52115,Cardiology,Emergency,4,63047.64,30141.55,32906.09,No
+VIS-52116,Orthopedics,Outpatient,0,860.94,634.32,226.62,No
+VIS-52117,Orthopedics,Emergency,2,64349.35,34599.31,29750.04,No
+VIS-52118,Cardiology,Scheduled,5,43741.38,33191.71,10549.67,No
+VIS-52119,Orthopedics,Emergency,13,19661.78,10187.61,9474.17,No
+VIS-52120,Orthopedics,Scheduled,8,13036.35,6283.94,6752.41,Yes
+VIS-52121,Cardiology,Emergency,2,33009.41,23675.57,9333.84,No
+VIS-52122,Pediatrics,Scheduled,13,35118.28,26077.98,9040.3,No
+VIS-52123,Orthopedics,Scheduled,1,61384.51,30224.87,31159.64,No
+VIS-52124,Cardiology,Outpatient,0,3379.64,2217.06,1162.58,Yes
+VIS-52125,General Medicine,Scheduled,11,44454.71,37356.39,7098.32,Yes
+VIS-52126,Cardiology,Scheduled,6,60077.43,44601.99,15475.44,Yes
+VIS-52127,Pediatrics,Scheduled,13,53786.24,39691.02,14095.22,No
+VIS-52128,Pediatrics,Scheduled,13,33401.19,25444.26,7956.93,No
+VIS-52129,Neurology,Outpatient,0,2492.83,1433.4,1059.43,Yes
+VIS-52130,Orthopedics,Emergency,1,64670.57,32527.54,32143.03,No
+VIS-52131,Pediatrics,Outpatient,0,3053.1,2340.97,712.13,No
+VIS-52132,General Medicine,Emergency,9,57090.87,46013.55,11077.32,Yes
+VIS-52133,Cardiology,Scheduled,8,81767.74,69331.12,12436.62,No
+VIS-52134,Cardiology,Scheduled,4,33510.02,26728.25,6781.77,No
+VIS-52135,Neurology,Scheduled,7,143305.58,82120.48,61185.1,No
+VIS-52136,Neurology,Scheduled,10,99204.27,62844.55,36359.72,No
+VIS-52137,General Medicine,Emergency,4,13921.13,10997.06,2924.07,No
+VIS-52138,General Medicine,Emergency,6,49403.0,33040.6,16362.4,Yes
+VIS-52139,Orthopedics,Outpatient,0,2424.88,1645.47,779.41,No
+VIS-52140,Orthopedics,Outpatient,0,3842.84,3348.16,494.68,No
+VIS-52141,General Medicine,Outpatient,0,1825.18,1603.98,221.2,No
+VIS-52142,General Medicine,Scheduled,10,61539.23,48038.01,13501.22,No
+VIS-52143,Orthopedics,Outpatient,0,1899.78,1528.91,370.87,No
+VIS-52144,Cardiology,Emergency,7,144637.3,76981.63,67655.67,No
+VIS-52145,Pediatrics,Emergency,9,47010.45,32761.97,14248.48,No
+VIS-52146,Orthopedics,Emergency,11,63277.36,40431.88,22845.48,No
+VIS-52147,General Medicine,Scheduled,2,48449.65,20374.24,28075.41,No
+VIS-52148,General Medicine,Emergency,10,50249.61,42298.49,7951.12,No
+VIS-52149,General Medicine,Scheduled,8,12282.7,6729.15,5553.55,No
+VIS-52150,Cardiology,Emergency,9,13996.17,12119.06,1877.11,No
+VIS-52151,General Medicine,Outpatient,0,1119.69,804.22,315.47,No
+VIS-52152,Pediatrics,Outpatient,0,2417.92,1950.11,467.81,No
+VIS-52153,Orthopedics,Outpatient,0,2287.7,1439.84,847.86,No
+VIS-52154,Orthopedics,Emergency,13,16030.75,7914.5,8116.25,No
+VIS-52155,Pediatrics,Scheduled,4,7607.53,6370.24,1237.29,No
+VIS-52156,Neurology,Scheduled,8,104048.65,82335.14,21713.51,No
+VIS-52157,Orthopedics,Emergency,11,16871.17,13113.49,3757.68,No
+VIS-52158,Orthopedics,Outpatient,0,4420.67,2238.6,2182.07,No
+VIS-52159,General Medicine,Outpatient,0,1182.75,781.59,401.16,No
+VIS-52160,General Medicine,Emergency,10,26813.62,15050.86,11762.76,No
+VIS-52161,General Medicine,Scheduled,5,33735.49,23830.36,9905.13,No
+VIS-52162,General Medicine,Scheduled,9,18109.65,12064.9,6044.75,No
+VIS-52163,General Medicine,Outpatient,0,2662.36,1301.07,1361.29,No
+VIS-52164,General Medicine,Scheduled,2,12468.56,8875.93,3592.63,Yes
+VIS-52165,General Medicine,Scheduled,13,5098.46,2136.7,2961.76,No
+VIS-52166,Orthopedics,Emergency,12,46892.15,20415.38,26476.77,No
+VIS-52167,Pediatrics,Outpatient,0,3887.83,1910.44,1977.39,No
+VIS-52168,Pediatrics,Emergency,1,39481.64,27218.73,12262.91,No
+VIS-52169,Pediatrics,Scheduled,13,18710.09,14589.08,4121.01,No
+VIS-52170,Orthopedics,Outpatient,0,2259.88,1788.1,471.78,No
+VIS-52171,General Medicine,Scheduled,13,42577.72,22920.4,19657.32,No
+VIS-52172,General Medicine,Emergency,10,6953.01,4116.9,2836.11,No
+VIS-52173,Orthopedics,Outpatient,0,1148.63,593.7,554.93,No
+VIS-52174,Cardiology,Scheduled,6,139440.05,58308.35,81131.7,No
+VIS-52175,Cardiology,Scheduled,4,102244.81,66206.43,36038.38,No
+VIS-52176,Cardiology,Outpatient,0,3378.89,2272.41,1106.48,No
+VIS-52177,Cardiology,Outpatient,0,1179.26,1023.06,156.2,Yes
+VIS-52178,Neurology,Scheduled,6,42982.21,32491.92,10490.29,No
+VIS-52179,Orthopedics,Scheduled,7,28468.81,24686.77,3782.04,No
+VIS-52180,Neurology,Emergency,9,39296.21,21210.2,18086.01,No
+VIS-52181,Orthopedics,Scheduled,1,53567.61,40834.84,12732.77,No
+VIS-52182,General Medicine,Scheduled,12,41386.66,28935.3,12451.36,No
+VIS-52183,Pediatrics,Outpatient,0,1528.27,838.1,690.17,Yes
+VIS-52184,Neurology,Outpatient,0,3652.36,1846.54,1805.82,No
+VIS-52185,Pediatrics,Outpatient,0,2800.66,1527.82,1272.84,No
+VIS-52186,General Medicine,Outpatient,0,1569.05,1396.21,172.84,No
+VIS-52187,Neurology,Outpatient,0,3918.56,1612.9,2305.66,Yes
+VIS-52188,Neurology,Outpatient,0,1576.87,1344.15,232.72,No
+VIS-52189,Pediatrics,Scheduled,3,46437.68,36492.72,9944.96,No
+VIS-52190,General Medicine,Emergency,2,28994.57,19478.42,9516.15,No
+VIS-52191,Neurology,Scheduled,5,111678.3,92594.93,19083.37,No
+VIS-52192,Neurology,Scheduled,10,68320.36,29103.33,39217.03,No
+VIS-52193,Cardiology,Outpatient,0,1860.48,1250.45,610.03,No
+VIS-52194,General Medicine,Emergency,8,62660.33,34006.49,28653.84,Yes
+VIS-52195,Pediatrics,Outpatient,0,3607.27,1460.59,2146.68,No
+VIS-52196,Orthopedics,Emergency,12,54658.91,38781.78,15877.13,No
+VIS-52197,Pediatrics,Scheduled,5,23773.32,17327.9,6445.42,No
+VIS-52198,Neurology,Outpatient,0,2087.42,1451.57,635.85,No
+VIS-52199,Orthopedics,Scheduled,8,15368.32,9147.95,6220.37,No
+VIS-52200,Pediatrics,Outpatient,0,2452.96,1967.61,485.35,No
+VIS-52201,Neurology,Scheduled,3,144596.32,82648.27,61948.05,Yes
+VIS-52202,Orthopedics,Scheduled,12,40369.22,28338.35,12030.87,No
+VIS-52203,General Medicine,Outpatient,0,3479.72,3124.89,354.83,No
+VIS-52204,Cardiology,Outpatient,0,3528.72,2903.87,624.85,No
+VIS-52205,Pediatrics,Outpatient,0,1550.34,1119.56,430.78,No
+VIS-52206,Orthopedics,Emergency,10,8361.65,6163.24,2198.41,Yes
+VIS-52207,Cardiology,Outpatient,0,1249.9,1025.54,224.36,No
+VIS-52208,General Medicine,Emergency,13,48181.48,23507.97,24673.51,No
+VIS-52209,Pediatrics,Emergency,1,32347.53,14721.5,17626.03,No
+VIS-52210,Neurology,Outpatient,0,4147.31,2116.98,2030.33,No
+VIS-52211,Orthopedics,Emergency,13,26990.15,20843.68,6146.47,No
+VIS-52212,General Medicine,Emergency,13,11160.31,8759.35,2400.96,No
+VIS-52213,Cardiology,Scheduled,4,140806.29,58307.73,82498.56,No
+VIS-52214,Orthopedics,Outpatient,0,2282.61,981.5,1301.11,Yes
+VIS-52215,General Medicine,Scheduled,3,55892.03,49787.64,6104.39,No
+VIS-52216,General Medicine,Outpatient,0,970.38,626.92,343.46,No
+VIS-52217,General Medicine,Emergency,13,26560.79,17741.33,8819.46,No
+VIS-52218,Orthopedics,Scheduled,13,40663.24,28711.95,11951.29,No
+VIS-52219,Orthopedics,Outpatient,0,2739.15,2416.54,322.61,No
+VIS-52220,General Medicine,Emergency,8,48661.81,23345.5,25316.31,Yes
+VIS-52221,General Medicine,Outpatient,0,4067.26,2914.36,1152.9,No
+VIS-52222,Orthopedics,Emergency,11,50516.01,22121.13,28394.88,No
+VIS-52223,Orthopedics,Scheduled,8,23606.93,15503.2,8103.73,No
+VIS-52224,Cardiology,Emergency,8,140922.02,87390.4,53531.62,No
+VIS-52225,Pediatrics,Scheduled,3,60144.13,32122.62,28021.51,No
+VIS-52226,Cardiology,Scheduled,8,95794.83,59419.27,36375.56,No
+VIS-52227,Cardiology,Outpatient,0,2686.92,2012.85,674.07,No
+VIS-52228,General Medicine,Scheduled,6,35985.21,29525.54,6459.67,No
+VIS-52229,Orthopedics,Outpatient,0,3520.24,2789.62,730.62,No
+VIS-52230,General Medicine,Scheduled,8,34005.48,23546.47,10459.01,No
+VIS-52231,Neurology,Emergency,13,143199.48,121503.24,21696.24,Yes
+VIS-52232,Orthopedics,Scheduled,9,47629.82,35575.92,12053.9,Yes
+VIS-52233,Neurology,Scheduled,1,43676.95,35777.22,7899.73,No
+VIS-52234,General Medicine,Scheduled,1,44508.68,26665.89,17842.79,No
+VIS-52235,Pediatrics,Emergency,12,34066.16,25521.91,8544.25,No
+VIS-52236,Pediatrics,Scheduled,4,14591.31,6380.09,8211.22,No
+VIS-52237,Orthopedics,Outpatient,0,2719.7,2389.44,330.26,No
+VIS-52238,Orthopedics,Outpatient,0,3978.24,2843.07,1135.17,No
+VIS-52239,Pediatrics,Emergency,1,6477.89,5365.98,1111.91,No
+VIS-52240,Pediatrics,Emergency,9,56074.59,36039.08,20035.51,No
+VIS-52241,Neurology,Emergency,9,103126.13,42840.84,60285.29,No
+VIS-52242,General Medicine,Scheduled,11,48539.72,31357.65,17182.07,No
+VIS-52243,General Medicine,Scheduled,7,58557.87,44673.45,13884.42,Yes
+VIS-52244,General Medicine,Outpatient,0,4291.76,1856.89,2434.87,No
+VIS-52245,Pediatrics,Scheduled,2,22708.4,10222.2,12486.2,No
+VIS-52246,Cardiology,Outpatient,0,4200.77,1794.36,2406.41,No
+VIS-52247,Neurology,Outpatient,0,1601.2,736.46,864.74,No
+VIS-52248,Orthopedics,Emergency,4,13662.51,9661.73,4000.78,No
+VIS-52249,Cardiology,Scheduled,12,85794.01,71826.43,13967.58,Yes
+VIS-52250,Cardiology,Outpatient,0,4232.33,2689.48,1542.85,No
+VIS-52251,Neurology,Scheduled,4,19233.56,15471.32,3762.24,No
+VIS-52252,Neurology,Scheduled,10,82227.2,49277.98,32949.22,No
+VIS-52253,General Medicine,Outpatient,0,3310.48,2739.87,570.61,No
+VIS-52254,General Medicine,Outpatient,0,3558.07,1703.53,1854.54,No
+VIS-52255,Pediatrics,Emergency,5,35235.13,24205.42,11029.71,No
+VIS-52256,Cardiology,Emergency,12,88462.44,58392.53,30069.91,No
+VIS-52257,Orthopedics,Scheduled,5,32220.83,14545.1,17675.73,No
+VIS-52258,Orthopedics,Outpatient,0,3476.06,1804.5,1671.56,No
+VIS-52259,Pediatrics,Scheduled,8,27754.54,17827.01,9927.53,No
+VIS-52260,General Medicine,Emergency,3,21823.47,17151.57,4671.9,Yes
+VIS-52261,General Medicine,Emergency,7,20766.02,17700.64,3065.38,No
+VIS-52262,Cardiology,Scheduled,1,98900.27,75938.21,22962.06,No
+VIS-52263,Pediatrics,Outpatient,0,4220.98,2306.8,1914.18,No
+VIS-52264,Neurology,Outpatient,0,1812.48,818.14,994.34,No
+VIS-52265,Orthopedics,Outpatient,0,1724.38,1142.59,581.79,No
+VIS-52266,General Medicine,Emergency,1,47939.72,27430.33,20509.39,No
+VIS-52267,Orthopedics,Scheduled,3,5548.42,3782.14,1766.28,No
+VIS-52268,Pediatrics,Scheduled,1,55053.54,32975.53,22078.01,Yes
+VIS-52269,Pediatrics,Scheduled,11,27756.92,16365.41,11391.51,No
+VIS-52270,Pediatrics,Outpatient,0,4136.21,3540.56,595.65,No
+VIS-52271,General Medicine,Scheduled,1,47513.65,34863.98,12649.67,No
+VIS-52272,General Medicine,Emergency,3,52563.91,38626.75,13937.16,Yes
+VIS-52273,General Medicine,Outpatient,0,1433.44,669.22,764.22,No
+VIS-52274,Neurology,Emergency,11,60436.1,35949.33,24486.77,No
+VIS-52275,Pediatrics,Emergency,9,21834.24,17060.92,4773.32,No
+VIS-52276,Cardiology,Scheduled,5,107108.59,73205.95,33902.64,No
+VIS-52277,General Medicine,Emergency,12,6364.62,4010.87,2353.75,No
+VIS-52278,Pediatrics,Emergency,4,42153.66,37364.15,4789.51,No
+VIS-52279,Cardiology,Scheduled,7,127457.79,59673.75,67784.04,No
+VIS-52280,Cardiology,Scheduled,2,17814.12,8557.56,9256.56,No
+VIS-52281,Pediatrics,Outpatient,0,1875.57,1278.43,597.14,No
+VIS-52282,General Medicine,Emergency,6,17476.93,10531.4,6945.53,No
+VIS-52283,Pediatrics,Outpatient,0,4492.96,2877.03,1615.93,No
+VIS-52284,General Medicine,Emergency,10,64137.46,43224.62,20912.84,No
+VIS-52285,General Medicine,Outpatient,0,1259.99,584.3,675.69,Yes
+VIS-52286,Neurology,Emergency,1,37904.45,20281.18,17623.27,No
+VIS-52287,Orthopedics,Outpatient,0,884.96,591.66,293.3,No
+VIS-52288,General Medicine,Emergency,4,38973.81,19361.3,19612.51,No
+VIS-52289,Neurology,Scheduled,6,103217.18,84616.91,18600.27,No
+VIS-52290,Pediatrics,Emergency,10,44270.48,35050.88,9219.6,Yes
+VIS-52291,Pediatrics,Outpatient,0,1761.98,1205.34,556.64,No
+VIS-52292,Orthopedics,Emergency,4,17197.93,11135.03,6062.9,No
+VIS-52293,Cardiology,Outpatient,0,1006.24,870.18,136.06,No
+VIS-52294,Neurology,Outpatient,0,3140.85,2437.83,703.02,No
+VIS-52295,General Medicine,Outpatient,0,1708.35,715.91,992.44,No
+VIS-52296,Cardiology,Scheduled,7,23799.39,12177.94,11621.45,No
+VIS-52297,General Medicine,Scheduled,3,26270.74,11466.94,14803.8,No
+VIS-52298,Cardiology,Outpatient,0,1349.33,1210.81,138.52,No
+VIS-52299,Pediatrics,Outpatient,0,2673.1,1633.52,1039.58,No
+VIS-52300,Cardiology,Outpatient,0,1351.74,631.4,720.34,No
+VIS-52301,General Medicine,Outpatient,0,4457.76,2581.42,1876.34,No
+VIS-52302,Cardiology,Outpatient,0,2041.59,1816.96,224.63,No
+VIS-52303,Orthopedics,Outpatient,0,2557.11,1205.68,1351.43,Yes
+VIS-52304,General Medicine,Emergency,13,40798.26,23600.64,17197.62,No
+VIS-52305,Neurology,Outpatient,0,3947.33,2123.27,1824.06,No
+VIS-52306,Orthopedics,Scheduled,3,61877.9,49199.64,12678.26,No
+VIS-52307,General Medicine,Emergency,10,27017.78,11151.67,15866.11,No
+VIS-52308,Neurology,Scheduled,8,68330.38,59676.84,8653.54,No
+VIS-52309,Orthopedics,Outpatient,0,1358.56,1133.51,225.05,No
+VIS-52310,Neurology,Scheduled,2,37223.29,21670.8,15552.49,Yes
+VIS-52311,Orthopedics,Scheduled,1,48333.06,41113.37,7219.69,No
+VIS-52312,General Medicine,Scheduled,5,31116.64,19070.36,12046.28,No
+VIS-52313,General Medicine,Emergency,7,55536.09,30320.55,25215.54,No
+VIS-52314,Orthopedics,Scheduled,13,36748.75,22177.97,14570.78,No
+VIS-52315,Cardiology,Outpatient,0,1846.0,1499.87,346.13,No
+VIS-52316,General Medicine,Emergency,4,45758.5,31141.64,14616.86,No
+VIS-52317,Orthopedics,Scheduled,8,33365.86,16970.2,16395.66,No
+VIS-52318,Orthopedics,Emergency,1,58413.38,25400.66,33012.72,No
+VIS-52319,Cardiology,Emergency,5,61455.34,43220.22,18235.12,No
+VIS-52320,Neurology,Scheduled,2,45872.53,37120.37,8752.16,No
+VIS-52321,Orthopedics,Emergency,11,31366.33,25963.69,5402.64,Yes
+VIS-52322,Pediatrics,Outpatient,0,3941.5,3198.38,743.12,No
+VIS-52323,General Medicine,Outpatient,0,3850.31,2528.56,1321.75,No
+VIS-52324,Cardiology,Emergency,3,130831.93,77041.52,53790.41,No
+VIS-52325,Cardiology,Outpatient,0,3943.68,3500.81,442.87,No
+VIS-52326,Pediatrics,Emergency,6,24808.21,21364.97,3443.24,Yes
+VIS-52327,Neurology,Emergency,13,90766.98,70436.47,20330.51,No
+VIS-52328,Pediatrics,Outpatient,0,3740.4,2300.48,1439.92,No
+VIS-52329,Orthopedics,Scheduled,11,55346.69,49077.73,6268.96,No
+VIS-52330,Orthopedics,Scheduled,2,29105.39,17083.45,12021.94,No
+VIS-52331,Cardiology,Emergency,8,80307.77,59607.75,20700.02,No
+VIS-52332,Orthopedics,Outpatient,0,1875.47,1026.17,849.3,No
+VIS-52333,Neurology,Outpatient,0,3381.98,2765.92,616.06,No
+VIS-52334,Pediatrics,Outpatient,0,3285.88,2727.5,558.38,Yes
+VIS-52335,General Medicine,Emergency,4,40423.44,26459.58,13963.86,Yes
+VIS-52336,Cardiology,Scheduled,10,95432.74,64998.04,30434.7,No
+VIS-52337,Pediatrics,Outpatient,0,4125.02,3606.42,518.6,No
+VIS-52338,Neurology,Outpatient,0,3834.19,1806.13,2028.06,No
+VIS-52339,Orthopedics,Outpatient,0,1261.83,802.14,459.69,No
+VIS-52340,Orthopedics,Scheduled,7,43564.42,28935.99,14628.43,No
+VIS-52341,Cardiology,Emergency,5,33491.83,27068.81,6423.02,No
+VIS-52342,General Medicine,Outpatient,0,1349.07,1064.29,284.78,No
+VIS-52343,Cardiology,Emergency,7,71747.58,50297.52,21450.06,Yes
+VIS-52344,General Medicine,Emergency,7,34132.8,16308.54,17824.26,Yes
+VIS-52345,Pediatrics,Outpatient,0,1185.2,714.8,470.4,No
+VIS-52346,General Medicine,Emergency,10,35708.68,15911.91,19796.77,No
+VIS-52347,Cardiology,Emergency,2,35474.12,16856.45,18617.67,No
+VIS-52348,Pediatrics,Emergency,11,38038.63,19523.46,18515.17,No
+VIS-52349,Neurology,Emergency,6,122670.12,69533.1,53137.02,No
+VIS-52350,Pediatrics,Outpatient,0,1118.01,693.26,424.75,No
+VIS-52351,Pediatrics,Scheduled,12,28955.14,22015.6,6939.54,No
+VIS-52352,Pediatrics,Emergency,8,19022.45,7829.47,11192.98,No
+VIS-52353,Cardiology,Emergency,8,88428.65,73925.35,14503.3,No
+VIS-52354,Pediatrics,Outpatient,0,4106.02,3679.16,426.86,No
+VIS-52355,Pediatrics,Scheduled,9,16836.34,14850.63,1985.71,No
+VIS-52356,Orthopedics,Scheduled,5,45578.28,27916.13,17662.15,No
+VIS-52357,Pediatrics,Emergency,13,10585.63,6347.99,4237.64,Yes
+VIS-52358,Orthopedics,Scheduled,10,37747.79,24957.43,12790.36,Yes
+VIS-52359,Neurology,Scheduled,3,101917.95,74634.8,27283.15,No
+VIS-52360,Cardiology,Scheduled,11,101229.01,54541.81,46687.2,No
+VIS-52361,Cardiology,Scheduled,5,110186.58,80157.26,30029.32,No
+VIS-52362,Pediatrics,Emergency,6,30042.43,16662.19,13380.24,Yes
+VIS-52363,General Medicine,Outpatient,0,3612.1,2638.04,974.06,No
+VIS-52364,Pediatrics,Scheduled,9,33373.67,24240.85,9132.82,No
+VIS-52365,Cardiology,Outpatient,0,1994.8,798.75,1196.05,No
+VIS-52366,Orthopedics,Scheduled,9,24317.31,20320.15,3997.16,Yes
+VIS-52367,Pediatrics,Scheduled,4,15540.27,7712.24,7828.03,No
+VIS-52368,General Medicine,Outpatient,0,3466.13,3106.97,359.16,No
+VIS-52369,Cardiology,Scheduled,10,32964.44,22251.66,10712.78,No
+VIS-52370,General Medicine,Scheduled,5,43172.77,25612.37,17560.4,No
+VIS-52371,General Medicine,Emergency,8,44921.68,20028.65,24893.03,No
+VIS-52372,Neurology,Emergency,9,50122.44,37115.25,13007.19,No
+VIS-52373,Orthopedics,Emergency,1,34317.76,19900.63,14417.13,No
+VIS-52374,Pediatrics,Scheduled,3,45255.37,39892.07,5363.3,No
+VIS-52375,General Medicine,Emergency,12,5010.51,4151.89,858.62,No
+VIS-52376,Orthopedics,Emergency,13,21484.39,9930.22,11554.17,No
+VIS-52377,General Medicine,Outpatient,0,2204.66,1386.39,818.27,No
+VIS-52378,Cardiology,Emergency,4,135803.46,84477.15,51326.31,No
+VIS-52379,Orthopedics,Scheduled,9,32854.21,24784.81,8069.4,No
+VIS-52380,General Medicine,Scheduled,12,35418.98,19001.36,16417.62,No
+VIS-52381,Pediatrics,Scheduled,1,44847.39,36690.15,8157.24,No
+VIS-52382,Pediatrics,Scheduled,11,32089.28,27940.97,4148.31,No
+VIS-52383,Orthopedics,Scheduled,10,30943.07,20922.77,10020.3,No
+VIS-52384,General Medicine,Emergency,8,63462.72,54808.06,8654.66,No
+VIS-52385,Pediatrics,Emergency,13,53739.26,30238.02,23501.24,No
+VIS-52386,General Medicine,Scheduled,2,47105.74,26316.39,20789.35,No
+VIS-52387,General Medicine,Scheduled,12,33832.26,25769.07,8063.19,No
+VIS-52388,Cardiology,Scheduled,1,58059.24,36123.4,21935.84,No
+VIS-52389,Pediatrics,Outpatient,0,2990.04,1608.87,1381.17,No
+VIS-52390,Orthopedics,Scheduled,10,31772.7,17628.12,14144.58,No
+VIS-52391,Cardiology,Emergency,11,74056.44,60443.52,13612.92,No
+VIS-52392,Cardiology,Scheduled,7,41473.18,30005.79,11467.39,Yes
+VIS-52393,Cardiology,Emergency,4,117239.46,93291.22,23948.24,Yes
+VIS-52394,Neurology,Emergency,12,117213.19,71076.62,46136.57,No
+VIS-52395,General Medicine,Scheduled,2,23055.37,20044.57,3010.8,No
+VIS-52396,Pediatrics,Outpatient,0,1869.75,1580.6,289.15,No
+VIS-52397,Pediatrics,Emergency,4,21683.04,9061.23,12621.81,No
+VIS-52398,Orthopedics,Scheduled,13,14758.86,8596.6,6162.26,No
+VIS-52399,Neurology,Scheduled,10,126143.46,55119.78,71023.68,No
+VIS-52400,Pediatrics,Outpatient,0,1782.65,925.02,857.63,No
+VIS-52401,General Medicine,Outpatient,0,3385.03,2920.75,464.28,Yes
+VIS-52402,Neurology,Scheduled,2,25254.95,21415.19,3839.76,No
+VIS-52403,Cardiology,Emergency,11,109805.77,47002.17,62803.6,No
+VIS-52404,General Medicine,Scheduled,4,13838.37,5782.88,8055.49,No
+VIS-52405,Cardiology,Scheduled,11,33121.49,23945.07,9176.42,No
+VIS-52406,General Medicine,Scheduled,12,54891.89,28429.81,26462.08,No
+VIS-52407,General Medicine,Scheduled,2,22455.16,9007.01,13448.15,No
+VIS-52408,Pediatrics,Emergency,12,15343.17,12527.38,2815.79,No
+VIS-52409,Orthopedics,Emergency,7,37213.56,22035.61,15177.95,No
+VIS-52410,Cardiology,Emergency,3,21956.21,13362.52,8593.69,No
+VIS-52411,Cardiology,Outpatient,0,3428.56,1558.67,1869.89,No
+VIS-52412,Pediatrics,Outpatient,0,3912.98,2495.0,1417.98,No
+VIS-52413,General Medicine,Scheduled,7,19904.15,15686.62,4217.53,Yes
+VIS-52414,General Medicine,Emergency,2,46879.92,25775.35,21104.57,No
+VIS-52415,Neurology,Scheduled,4,19154.36,15590.42,3563.94,No
+VIS-52416,Cardiology,Scheduled,11,75577.07,54801.81,20775.26,No
+VIS-52417,General Medicine,Outpatient,0,4322.21,2625.97,1696.24,No
+VIS-52418,Neurology,Outpatient,0,2790.83,1820.52,970.31,Yes
+VIS-52419,Pediatrics,Outpatient,0,2319.89,1057.6,1262.29,No
+VIS-52420,General Medicine,Outpatient,0,821.69,695.93,125.76,No
+VIS-52421,Pediatrics,Outpatient,0,1746.92,1479.52,267.4,No
+VIS-52422,Pediatrics,Outpatient,0,2385.39,1410.3,975.09,No
+VIS-52423,General Medicine,Emergency,7,27645.59,20166.82,7478.77,No
+VIS-52424,General Medicine,Outpatient,0,2424.14,1896.43,527.71,No
+VIS-52425,Orthopedics,Outpatient,0,887.5,721.41,166.09,No
+VIS-52426,Cardiology,Outpatient,0,2765.6,2108.31,657.29,No
+VIS-52427,Cardiology,Emergency,12,45429.05,29554.71,15874.34,No
+VIS-52428,Pediatrics,Outpatient,0,2282.22,1709.21,573.01,No
+VIS-52429,Orthopedics,Emergency,6,58184.98,50836.85,7348.13,No
+VIS-52430,Pediatrics,Emergency,3,54686.44,34765.08,19921.36,No
+VIS-52431,Cardiology,Emergency,13,64929.65,28626.28,36303.37,No
+VIS-52432,Orthopedics,Outpatient,0,1000.02,804.31,195.71,No
+VIS-52433,General Medicine,Outpatient,0,4088.93,3110.15,978.78,Yes
+VIS-52434,Neurology,Outpatient,0,2276.27,1248.45,1027.82,No
+VIS-52435,Orthopedics,Outpatient,0,2574.32,1786.9,787.42,No
+VIS-52436,Orthopedics,Outpatient,0,1117.07,487.52,629.55,Yes
+VIS-52437,General Medicine,Scheduled,8,46552.47,29770.99,16781.48,Yes
+VIS-52438,Cardiology,Scheduled,11,106712.08,63975.74,42736.34,Yes
+VIS-52439,Orthopedics,Outpatient,0,2312.07,1214.74,1097.33,No
+VIS-52440,General Medicine,Emergency,9,58332.9,27817.6,30515.3,No
+VIS-52441,Pediatrics,Scheduled,4,7918.04,4527.99,3390.05,No
+VIS-52442,Cardiology,Outpatient,0,1937.9,1682.22,255.68,No
+VIS-52443,Cardiology,Outpatient,0,1565.35,1028.2,537.15,No
+VIS-52444,Cardiology,Emergency,9,104821.57,52470.18,52351.39,No
+VIS-52445,Neurology,Emergency,13,39220.84,32071.46,7149.38,No
+VIS-52446,Neurology,Outpatient,0,3400.08,1818.06,1582.02,No
+VIS-52447,Cardiology,Emergency,3,117942.21,94514.48,23427.73,No
+VIS-52448,Cardiology,Outpatient,0,3697.98,1510.04,2187.94,No
+VIS-52449,Neurology,Scheduled,2,15730.92,13555.13,2175.79,No
+VIS-52450,Orthopedics,Outpatient,0,4242.9,2831.12,1411.78,No
+VIS-52451,General Medicine,Outpatient,0,3444.15,2692.0,752.15,No
+VIS-52452,Orthopedics,Outpatient,0,3807.31,2121.09,1686.22,No
+VIS-52453,Orthopedics,Emergency,8,43744.74,36002.26,7742.48,No
+VIS-52454,Orthopedics,Emergency,10,36747.39,27407.18,9340.21,No
+VIS-52455,General Medicine,Outpatient,0,3185.31,1349.15,1836.16,No
+VIS-52456,Pediatrics,Emergency,6,26607.99,11183.6,15424.39,No
+VIS-52457,General Medicine,Outpatient,0,2493.92,1447.76,1046.16,Yes
+VIS-52458,Pediatrics,Emergency,8,47745.84,20336.83,27409.01,No
+VIS-52459,Pediatrics,Scheduled,3,45058.7,18999.04,26059.66,No
+VIS-52460,Cardiology,Scheduled,13,90939.97,53547.04,37392.93,No
+VIS-52461,Pediatrics,Outpatient,0,982.09,506.18,475.91,No
+VIS-52462,Cardiology,Outpatient,0,1864.84,1073.06,791.78,No
+VIS-52463,Cardiology,Outpatient,0,3032.83,1825.01,1207.82,No
+VIS-52464,General Medicine,Outpatient,0,2515.4,1113.92,1401.48,No
+VIS-52465,Neurology,Outpatient,0,2050.91,1441.73,609.18,No
+VIS-52466,General Medicine,Outpatient,0,3452.99,1981.82,1471.17,No
+VIS-52467,Cardiology,Outpatient,0,2232.01,1741.8,490.21,No
+VIS-52468,Orthopedics,Outpatient,0,4161.14,3726.79,434.35,No
+VIS-52469,General Medicine,Outpatient,0,2767.27,1634.81,1132.46,No
+VIS-52470,Orthopedics,Scheduled,8,34010.55,26221.2,7789.35,No
+VIS-52471,Orthopedics,Outpatient,0,2047.63,1121.32,926.31,No
+VIS-52472,Pediatrics,Scheduled,11,13053.9,10516.59,2537.31,Yes
+VIS-52473,Pediatrics,Outpatient,0,835.55,619.56,215.99,No
+VIS-52474,General Medicine,Emergency,10,45613.45,23929.16,21684.29,No
+VIS-52475,Orthopedics,Scheduled,10,8922.5,5624.03,3298.47,No
+VIS-52476,General Medicine,Outpatient,0,2002.64,1608.27,394.37,No
+VIS-52477,General Medicine,Emergency,2,57538.11,43425.65,14112.46,No
+VIS-52478,Pediatrics,Outpatient,0,2568.91,1068.19,1500.72,No
+VIS-52479,General Medicine,Emergency,11,58002.01,23245.62,34756.39,No
+VIS-52480,Neurology,Outpatient,0,1027.62,798.39,229.23,No
+VIS-52481,General Medicine,Emergency,13,55603.24,34853.54,20749.7,No
+VIS-52482,General Medicine,Outpatient,0,4246.49,2784.61,1461.88,No
+VIS-52483,Cardiology,Emergency,13,133511.96,117800.89,15711.07,No
+VIS-52484,General Medicine,Emergency,7,25191.18,11741.81,13449.37,No
+VIS-52485,Pediatrics,Scheduled,13,10706.87,4455.21,6251.66,No
+VIS-52486,Neurology,Emergency,2,133704.66,66115.03,67589.63,No
+VIS-52487,Orthopedics,Outpatient,0,1382.23,1045.34,336.89,Yes
+VIS-52488,Neurology,Outpatient,0,2820.21,1384.96,1435.25,No
+VIS-52489,Cardiology,Outpatient,0,2307.58,1532.98,774.6,No
+VIS-52490,Orthopedics,Scheduled,12,62471.3,51715.19,10756.11,No
+VIS-52491,Neurology,Outpatient,0,2338.98,1918.41,420.57,No
+VIS-52492,Cardiology,Emergency,11,61251.29,30940.38,30310.91,Yes
+VIS-52493,Neurology,Emergency,2,90044.86,76411.67,13633.19,No
+VIS-52494,General Medicine,Scheduled,5,36665.04,32885.45,3779.59,No
+VIS-52495,Cardiology,Outpatient,0,2472.87,2193.46,279.41,No
+VIS-52496,Pediatrics,Emergency,11,35155.38,29727.23,5428.15,Yes
+VIS-52497,Pediatrics,Emergency,13,10906.85,4706.94,6199.91,No
+VIS-52498,General Medicine,Scheduled,9,61094.89,43596.72,17498.17,No
+VIS-52499,Neurology,Outpatient,0,1726.33,1070.29,656.04,No
+VIS-52500,Pediatrics,Outpatient,0,2909.51,1570.11,1339.4,No
+VIS-52501,Orthopedics,Outpatient,0,931.27,519.42,411.85,Yes
+VIS-52502,General Medicine,Emergency,2,22740.16,19818.97,2921.19,No
+VIS-52503,Pediatrics,Outpatient,0,3348.2,2933.06,415.14,No
+VIS-52504,Orthopedics,Emergency,13,32441.83,14619.28,17822.55,No
+VIS-52505,General Medicine,Outpatient,0,3501.62,1757.24,1744.38,No
+VIS-52506,Cardiology,Scheduled,9,32669.81,28062.84,4606.97,No
+VIS-52507,Cardiology,Outpatient,0,4455.86,3150.13,1305.73,No
+VIS-52508,General Medicine,Scheduled,13,31743.54,23907.52,7836.02,No
+VIS-52509,Neurology,Emergency,8,83658.93,47999.84,35659.09,No
+VIS-52510,Pediatrics,Scheduled,10,20454.96,10649.91,9805.05,No
+VIS-52511,Cardiology,Emergency,4,57106.61,35562.59,21544.02,No
+VIS-52512,Orthopedics,Scheduled,5,44275.28,25253.61,19021.67,No
+VIS-52513,Pediatrics,Emergency,13,25503.61,22245.96,3257.65,No
+VIS-52514,Pediatrics,Scheduled,6,48112.88,23212.44,24900.44,Yes
+VIS-52515,Pediatrics,Scheduled,9,22151.54,19844.63,2306.91,No
+VIS-52516,Pediatrics,Outpatient,0,3632.2,3099.09,533.11,No
+VIS-52517,General Medicine,Outpatient,0,3297.36,2260.59,1036.77,No
+VIS-52518,General Medicine,Outpatient,0,1584.77,905.24,679.53,Yes
+VIS-52519,Cardiology,Emergency,10,18654.48,14211.4,4443.08,No
+VIS-52520,Cardiology,Scheduled,13,135718.21,86904.75,48813.46,No
+VIS-52521,General Medicine,Emergency,6,19111.41,11227.34,7884.07,Yes
+VIS-52522,Orthopedics,Outpatient,0,2935.59,1662.31,1273.28,No
+VIS-52523,Pediatrics,Emergency,6,22871.19,10065.33,12805.86,Yes
+VIS-52524,General Medicine,Outpatient,0,3235.34,1997.31,1238.03,No
+VIS-52525,Pediatrics,Emergency,11,47075.1,24663.56,22411.54,No
+VIS-52526,Cardiology,Emergency,6,21882.76,8966.28,12916.48,No
+VIS-52527,General Medicine,Emergency,10,8001.13,4133.79,3867.34,No
+VIS-52528,Neurology,Outpatient,0,4465.74,2310.5,2155.24,Yes
+VIS-52529,Cardiology,Scheduled,1,114149.97,62909.54,51240.43,No
+VIS-52530,General Medicine,Emergency,1,20695.08,18060.16,2634.92,Yes
+VIS-52531,General Medicine,Scheduled,9,34482.78,29304.32,5178.46,No
+VIS-52532,Orthopedics,Outpatient,0,4344.53,1807.36,2537.17,No
+VIS-52533,Cardiology,Emergency,10,84333.56,43776.8,40556.76,No
+VIS-52534,Orthopedics,Outpatient,0,2351.38,1460.51,890.87,No
+VIS-52535,General Medicine,Scheduled,2,7254.66,3909.47,3345.19,No
+VIS-52536,Pediatrics,Scheduled,5,40086.92,23956.79,16130.13,No
+VIS-52537,Orthopedics,Scheduled,9,57899.27,47205.79,10693.48,No
+VIS-52538,Orthopedics,Scheduled,6,37568.78,25721.11,11847.67,No
+VIS-52539,Orthopedics,Outpatient,0,3692.59,2251.19,1441.4,No
+VIS-52540,General Medicine,Scheduled,9,58158.64,37391.44,20767.2,No
+VIS-52541,General Medicine,Scheduled,2,29439.08,15819.28,13619.8,No
+VIS-52542,Pediatrics,Emergency,10,29694.95,14996.04,14698.91,Yes
+VIS-52543,General Medicine,Scheduled,11,60283.33,30514.99,29768.34,No
+VIS-52544,Orthopedics,Scheduled,1,25437.03,20331.97,5105.06,No
+VIS-52545,Pediatrics,Scheduled,2,44690.42,22198.83,22491.59,No
+VIS-52546,General Medicine,Outpatient,0,3093.62,2646.85,446.77,No
+VIS-52547,Orthopedics,Outpatient,0,2595.14,1621.12,974.02,No
+VIS-52548,General Medicine,Emergency,2,43518.83,29015.52,14503.31,No
+VIS-52549,Pediatrics,Scheduled,5,47188.45,33290.85,13897.6,No
+VIS-52550,Pediatrics,Emergency,1,60488.66,33457.68,27030.98,No
+VIS-52551,Cardiology,Scheduled,11,118501.54,100463.34,18038.2,No
+VIS-52552,General Medicine,Scheduled,2,26481.96,18647.56,7834.4,No
+VIS-52553,General Medicine,Emergency,5,30928.49,26281.52,4646.97,No
+VIS-52554,Cardiology,Scheduled,5,132186.23,86416.8,45769.43,No
+VIS-52555,Pediatrics,Emergency,7,21255.35,8916.27,12339.08,No
+VIS-52556,Neurology,Emergency,4,55204.75,22941.65,32263.1,No
+VIS-52557,General Medicine,Scheduled,6,46347.29,25669.25,20678.04,No
+VIS-52558,Cardiology,Outpatient,0,1209.88,996.53,213.35,No
+VIS-52559,Neurology,Outpatient,0,3712.64,1979.66,1732.98,No
+VIS-52560,Orthopedics,Scheduled,6,61902.11,39754.68,22147.43,No
+VIS-52561,Pediatrics,Scheduled,9,43589.48,21828.33,21761.15,Yes
+VIS-52562,Pediatrics,Scheduled,13,9334.23,7234.28,2099.95,No
+VIS-52563,Cardiology,Emergency,3,43723.6,32131.37,11592.23,No
+VIS-52564,Orthopedics,Outpatient,0,1160.78,988.11,172.67,No
+VIS-52565,General Medicine,Scheduled,9,23545.87,13598.55,9947.32,Yes
+VIS-52566,General Medicine,Outpatient,0,4276.34,3816.4,459.94,No
+VIS-52567,Orthopedics,Outpatient,0,2129.06,1785.93,343.13,No
+VIS-52568,Pediatrics,Scheduled,11,16061.89,10026.17,6035.72,No
+VIS-52569,General Medicine,Scheduled,13,44694.09,37102.24,7591.85,No
+VIS-52570,Orthopedics,Scheduled,9,58978.87,36119.37,22859.5,No
+VIS-52571,Neurology,Scheduled,13,16587.75,13166.62,3421.13,No
+VIS-52572,Orthopedics,Outpatient,0,3273.15,1898.54,1374.61,No
+VIS-52573,General Medicine,Outpatient,0,1869.63,986.53,883.1,Yes
+VIS-52574,Pediatrics,Scheduled,13,27444.23,21099.31,6344.92,No
+VIS-52575,Cardiology,Scheduled,13,43553.67,38427.41,5126.26,Yes
+VIS-52576,Cardiology,Scheduled,2,132510.15,101134.45,31375.7,No
+VIS-52577,Cardiology,Emergency,2,129840.95,115326.71,14514.24,No
+VIS-52578,Neurology,Outpatient,0,3037.76,2613.28,424.48,No
+VIS-52579,Pediatrics,Outpatient,0,859.5,527.0,332.5,No
+VIS-52580,Cardiology,Scheduled,7,137894.7,89978.11,47916.59,No
+VIS-52581,Cardiology,Scheduled,8,74165.83,36727.92,37437.91,No
+VIS-52582,Orthopedics,Emergency,3,34336.48,21274.55,13061.93,Yes
+VIS-52583,Pediatrics,Scheduled,7,51377.06,40259.17,11117.89,No
+VIS-52584,General Medicine,Emergency,7,41822.41,27654.74,14167.67,No
+VIS-52585,Pediatrics,Emergency,7,12284.26,10892.71,1391.55,No
+VIS-52586,General Medicine,Emergency,2,11321.66,5179.25,6142.41,No
+VIS-52587,Orthopedics,Outpatient,0,1732.9,1133.09,599.81,No
+VIS-52588,Orthopedics,Scheduled,8,9234.8,6150.89,3083.91,Yes
+VIS-52589,General Medicine,Emergency,11,54978.77,26082.55,28896.22,No
+VIS-52590,Pediatrics,Emergency,10,7367.37,5883.09,1484.28,No
+VIS-52591,Pediatrics,Scheduled,8,61758.75,49967.27,11791.48,No
+VIS-52592,Pediatrics,Outpatient,0,1211.14,1027.89,183.25,No
+VIS-52593,Neurology,Emergency,5,126065.41,109490.24,16575.17,No
+VIS-52594,Pediatrics,Outpatient,0,1677.8,1298.14,379.66,No
+VIS-52595,Neurology,Outpatient,0,3244.72,2663.5,581.22,No
+VIS-52596,Cardiology,Scheduled,7,57501.59,25099.22,32402.37,No
+VIS-52597,Neurology,Emergency,7,20948.18,12399.43,8548.75,No
+VIS-52598,Cardiology,Outpatient,0,3502.58,1900.12,1602.46,No
+VIS-52599,Orthopedics,Outpatient,0,3789.11,3019.66,769.45,Yes
+VIS-52600,General Medicine,Emergency,10,22924.4,12706.4,10218.0,No
+VIS-52601,Pediatrics,Emergency,4,52074.67,33875.87,18198.8,No
+VIS-52602,General Medicine,Emergency,5,32449.44,19855.52,12593.92,No
+VIS-52603,Orthopedics,Emergency,12,48770.17,38004.38,10765.79,No
+VIS-52604,General Medicine,Scheduled,13,43717.64,30094.19,13623.45,No
+VIS-52605,Neurology,Emergency,6,135672.98,81042.65,54630.33,No
+VIS-52606,Orthopedics,Emergency,6,24679.77,11488.78,13190.99,No
+VIS-52607,General Medicine,Scheduled,10,11602.61,5588.38,6014.23,No
+VIS-52608,General Medicine,Scheduled,9,52296.73,39784.85,12511.88,No
+VIS-52609,General Medicine,Outpatient,0,3807.34,1586.73,2220.61,No
+VIS-52610,Cardiology,Outpatient,0,896.61,555.23,341.38,No
+VIS-52611,Cardiology,Emergency,3,28775.38,22012.04,6763.34,Yes
+VIS-52612,Cardiology,Outpatient,0,3879.15,2259.25,1619.9,No
+VIS-52613,General Medicine,Emergency,5,41036.33,29765.02,11271.31,No
+VIS-52614,Neurology,Scheduled,1,72226.06,56660.14,15565.92,No
+VIS-52615,Neurology,Emergency,1,121951.72,102442.67,19509.05,No
+VIS-52616,Neurology,Outpatient,0,1710.22,875.95,834.27,No
+VIS-52617,Pediatrics,Scheduled,10,24492.7,18421.6,6071.1,No
+VIS-52618,Orthopedics,Scheduled,5,51411.14,34927.99,16483.15,No
+VIS-52619,Neurology,Emergency,1,90607.35,57039.86,33567.49,No
+VIS-52620,General Medicine,Emergency,11,17505.12,10665.03,6840.09,Yes
+VIS-52621,Neurology,Outpatient,0,4107.73,3435.79,671.94,No
+VIS-52622,General Medicine,Scheduled,12,64660.67,31659.66,33001.01,No
+VIS-52623,Orthopedics,Scheduled,7,13673.13,10791.02,2882.11,Yes
+VIS-52624,Orthopedics,Outpatient,0,1897.12,831.45,1065.67,No
+VIS-52625,Pediatrics,Emergency,10,49967.77,33674.12,16293.65,No
+VIS-52626,Pediatrics,Outpatient,0,1256.8,603.25,653.55,Yes
+VIS-52627,Pediatrics,Emergency,8,32874.14,20702.7,12171.44,No
+VIS-52628,Neurology,Emergency,10,41051.07,26322.27,14728.8,No
+VIS-52629,General Medicine,Outpatient,0,3258.23,2495.9,762.33,No
+VIS-52630,General Medicine,Scheduled,2,26587.38,13413.28,13174.1,No
+VIS-52631,Cardiology,Emergency,3,124805.71,68331.23,56474.48,No
+VIS-52632,Cardiology,Outpatient,0,2495.6,1623.34,872.26,Yes
+VIS-52633,Orthopedics,Outpatient,0,2785.1,2167.46,617.64,Yes
+VIS-52634,Neurology,Scheduled,10,130236.5,87549.9,42686.6,No
+VIS-52635,General Medicine,Emergency,8,51114.54,40739.36,10375.18,No
+VIS-52636,Orthopedics,Emergency,11,53530.61,38934.43,14596.18,No
+VIS-52637,Orthopedics,Emergency,1,5749.72,4942.31,807.41,No
+VIS-52638,Cardiology,Scheduled,13,99429.86,73019.88,26409.98,No
+VIS-52639,Orthopedics,Emergency,9,32956.92,18891.22,14065.7,Yes
+VIS-52640,Cardiology,Outpatient,0,4069.67,1832.96,2236.71,Yes
+VIS-52641,Orthopedics,Emergency,5,7295.87,5487.64,1808.23,No
+VIS-52642,Neurology,Scheduled,10,124350.46,110829.39,13521.07,Yes
+VIS-52643,Cardiology,Scheduled,1,30021.33,19328.0,10693.33,No
+VIS-52644,Orthopedics,Outpatient,0,2989.83,1397.9,1591.93,No
+VIS-52645,Pediatrics,Emergency,11,48591.85,27219.45,21372.4,No
+VIS-52646,Orthopedics,Scheduled,10,16852.83,10198.52,6654.31,No
+VIS-52647,Pediatrics,Emergency,8,15001.52,7031.2,7970.32,Yes
+VIS-52648,Pediatrics,Outpatient,0,3324.46,1881.8,1442.66,No
+VIS-52649,General Medicine,Scheduled,9,15033.27,12017.75,3015.52,No
+VIS-52650,General Medicine,Outpatient,0,2698.23,1507.11,1191.12,No
+VIS-52651,Cardiology,Scheduled,9,46915.22,42191.89,4723.33,No
+VIS-52652,Orthopedics,Outpatient,0,917.15,500.25,416.9,No
+VIS-52653,Pediatrics,Emergency,11,9026.56,4058.27,4968.29,No
+VIS-52654,Pediatrics,Outpatient,0,1286.22,1021.4,264.82,No
+VIS-52655,Cardiology,Emergency,11,84519.18,38922.93,45596.25,No
+VIS-52656,Orthopedics,Scheduled,9,17685.83,7495.34,10190.49,No
+VIS-52657,Orthopedics,Outpatient,0,3943.12,2358.16,1584.96,No
+VIS-52658,Orthopedics,Emergency,6,6632.5,5643.05,989.45,Yes
+VIS-52659,Orthopedics,Emergency,11,44569.16,30540.31,14028.85,No
+VIS-52660,Neurology,Emergency,7,23904.82,20531.73,3373.09,No
+VIS-52661,Orthopedics,Scheduled,12,58422.0,48882.59,9539.41,No
+VIS-52662,Orthopedics,Scheduled,7,7469.98,3271.69,4198.29,No
+VIS-52663,Pediatrics,Emergency,4,13581.72,5811.21,7770.51,Yes
+VIS-52664,Neurology,Emergency,3,48931.47,26858.88,22072.59,Yes
+VIS-52665,Cardiology,Scheduled,9,25380.14,21358.89,4021.25,No
+VIS-52666,Orthopedics,Scheduled,3,59691.32,38948.21,20743.11,No
+VIS-52667,Orthopedics,Scheduled,3,12942.54,11376.02,1566.52,Yes
+VIS-52668,Orthopedics,Outpatient,0,1107.08,608.11,498.97,No
+VIS-52669,General Medicine,Scheduled,13,8590.09,5353.2,3236.89,No
+VIS-52670,Cardiology,Emergency,4,119198.9,49223.86,69975.04,No
+VIS-52671,General Medicine,Outpatient,0,3204.54,2681.71,522.83,No
+VIS-52672,Orthopedics,Outpatient,0,3600.55,1728.21,1872.34,Yes
+VIS-52673,Neurology,Emergency,10,105757.41,94468.89,11288.52,No
+VIS-52674,Pediatrics,Outpatient,0,4381.32,2419.55,1961.77,No
+VIS-52675,Pediatrics,Outpatient,0,3643.36,3179.3,464.06,No
+VIS-52676,Pediatrics,Emergency,10,27953.2,20550.04,7403.16,No
+VIS-52677,Pediatrics,Scheduled,10,22387.04,15390.03,6997.01,No
+VIS-52678,Orthopedics,Emergency,3,22519.59,10361.69,12157.9,No
+VIS-52679,General Medicine,Scheduled,2,23762.73,10742.35,13020.38,No
+VIS-52680,General Medicine,Outpatient,0,1489.59,793.87,695.72,No
+VIS-52681,Cardiology,Outpatient,0,2254.62,1304.88,949.74,No
+VIS-52682,Orthopedics,Scheduled,5,11604.2,8221.33,3382.87,No
+VIS-52683,Pediatrics,Scheduled,11,22828.37,11047.01,11781.36,No
+VIS-52684,General Medicine,Scheduled,1,15509.1,11574.0,3935.1,No
+VIS-52685,Neurology,Emergency,1,134310.39,57491.0,76819.39,Yes
+VIS-52686,General Medicine,Outpatient,0,2506.62,2086.91,419.71,No
+VIS-52687,Orthopedics,Scheduled,11,54356.21,45580.17,8776.04,No
+VIS-52688,Orthopedics,Outpatient,0,2977.28,2524.96,452.32,No
+VIS-52689,Orthopedics,Scheduled,6,40912.16,25050.27,15861.89,No
+VIS-52690,Pediatrics,Outpatient,0,811.86,377.6,434.26,No
+VIS-52691,General Medicine,Scheduled,12,5765.38,3775.2,1990.18,Yes
+VIS-52692,Orthopedics,Emergency,4,21725.62,16928.81,4796.81,No
+VIS-52693,Pediatrics,Outpatient,0,1018.6,544.44,474.16,No
+VIS-52694,General Medicine,Outpatient,0,1825.66,1339.14,486.52,No
+VIS-52695,Pediatrics,Outpatient,0,3086.67,1263.65,1823.02,No
+VIS-52696,Orthopedics,Outpatient,0,3423.86,2760.77,663.09,No
+VIS-52697,Orthopedics,Outpatient,0,3065.46,1559.82,1505.64,No
+VIS-52698,Pediatrics,Outpatient,0,2851.32,2441.29,410.03,No
+VIS-52699,General Medicine,Outpatient,0,1100.72,738.83,361.89,No
+VIS-52700,General Medicine,Scheduled,8,12697.53,7462.74,5234.79,No
+VIS-52701,General Medicine,Scheduled,1,7462.04,5735.56,1726.48,No
+VIS-52702,Pediatrics,Emergency,10,53745.86,29910.49,23835.37,No
+VIS-52703,Cardiology,Outpatient,0,1997.21,1512.97,484.24,No
+VIS-52704,Cardiology,Scheduled,5,65510.28,36441.86,29068.42,No
+VIS-52705,Cardiology,Outpatient,0,3109.43,2561.07,548.36,No
+VIS-52706,Orthopedics,Outpatient,0,4384.96,3905.03,479.93,No
+VIS-52707,Pediatrics,Emergency,11,41905.88,30544.89,11360.99,No
+VIS-52708,General Medicine,Scheduled,13,12039.7,8054.82,3984.88,No
+VIS-52709,Cardiology,Emergency,13,132043.6,83180.43,48863.17,No
+VIS-52710,Orthopedics,Emergency,6,18778.4,16235.7,2542.7,No
+VIS-52711,Pediatrics,Scheduled,5,52438.19,32452.62,19985.57,Yes
+VIS-52712,General Medicine,Scheduled,11,49857.07,40137.25,9719.82,Yes
+VIS-52713,Cardiology,Scheduled,10,67204.61,27011.88,40192.73,No
+VIS-52714,Orthopedics,Emergency,6,36331.58,30744.41,5587.17,Yes
+VIS-52715,Pediatrics,Outpatient,0,1645.88,976.62,669.26,Yes
+VIS-52716,Orthopedics,Outpatient,0,3399.59,1833.24,1566.35,No
+VIS-52717,General Medicine,Scheduled,3,63756.0,30312.07,33443.93,No
+VIS-52718,Pediatrics,Emergency,9,30630.43,13347.45,17282.98,No
+VIS-52719,General Medicine,Scheduled,7,64875.0,54566.91,10308.09,No
+VIS-52720,General Medicine,Emergency,10,20143.85,11398.39,8745.46,No
+VIS-52721,Orthopedics,Emergency,1,12236.47,10844.31,1392.16,No
+VIS-52722,Orthopedics,Emergency,5,64909.35,39625.27,25284.08,No
+VIS-52723,Orthopedics,Emergency,10,27564.53,24088.0,3476.53,No
+VIS-52724,Pediatrics,Scheduled,13,56561.59,41241.83,15319.76,No
+VIS-52725,Cardiology,Emergency,1,15924.72,7596.27,8328.45,No
+VIS-52726,General Medicine,Scheduled,3,42685.78,23604.76,19081.02,No
+VIS-52727,Cardiology,Scheduled,6,12440.82,10829.51,1611.31,Yes
+VIS-52728,General Medicine,Scheduled,2,35270.21,21675.97,13594.24,No
+VIS-52729,Pediatrics,Scheduled,5,49193.58,21058.04,28135.54,Yes
+VIS-52730,Pediatrics,Outpatient,0,3099.0,1766.88,1332.12,Yes
+VIS-52731,Neurology,Scheduled,7,95475.47,80020.04,15455.43,No
+VIS-52732,General Medicine,Emergency,12,24596.27,22106.64,2489.63,No
+VIS-52733,Orthopedics,Scheduled,13,43024.09,17847.43,25176.66,No
+VIS-52734,Orthopedics,Scheduled,9,56285.77,35770.56,20515.21,No
+VIS-52735,Orthopedics,Outpatient,0,2637.58,1379.42,1258.16,Yes
+VIS-52736,Pediatrics,Scheduled,1,37502.23,33406.49,4095.74,No
+VIS-52737,Cardiology,Emergency,7,123505.43,73115.39,50390.04,No
+VIS-52738,Neurology,Emergency,8,28206.41,24449.73,3756.68,No
+VIS-52739,Pediatrics,Scheduled,3,41065.21,28963.67,12101.54,No
+VIS-52740,Pediatrics,Outpatient,0,2555.39,2161.64,393.75,No
+VIS-52741,Orthopedics,Emergency,2,30036.28,26268.49,3767.79,No
+VIS-52742,General Medicine,Scheduled,8,29458.48,13328.09,16130.39,No
+VIS-52743,Orthopedics,Scheduled,7,42971.41,21523.03,21448.38,No
+VIS-52744,Neurology,Scheduled,12,131378.69,69982.03,61396.66,No
+VIS-52745,Orthopedics,Emergency,1,44003.58,29376.33,14627.25,No
+VIS-52746,General Medicine,Outpatient,0,1778.17,925.72,852.45,No
+VIS-52747,Orthopedics,Outpatient,0,1309.88,1135.52,174.36,Yes
+VIS-52748,General Medicine,Outpatient,0,4419.51,2167.31,2252.2,No
+VIS-52749,Pediatrics,Emergency,2,23249.25,11287.74,11961.51,No
+VIS-52750,Cardiology,Scheduled,4,74002.7,35211.54,38791.16,No
+VIS-52751,Pediatrics,Emergency,3,6040.63,3733.08,2307.55,No
+VIS-52752,Pediatrics,Emergency,2,53670.11,22681.78,30988.33,No
+VIS-52753,Pediatrics,Outpatient,0,3734.48,2763.64,970.84,No
+VIS-52754,General Medicine,Emergency,5,46681.23,24477.23,22204.0,Yes
+VIS-52755,Pediatrics,Emergency,6,26363.88,22850.52,3513.36,No
+VIS-52756,Cardiology,Scheduled,6,61692.85,30222.03,31470.82,No
+VIS-52757,Cardiology,Outpatient,0,2635.23,1157.99,1477.24,No
+VIS-52758,General Medicine,Scheduled,7,29120.08,17507.64,11612.44,No
+VIS-52759,Pediatrics,Emergency,12,15106.46,7895.11,7211.35,No
+VIS-52760,Pediatrics,Outpatient,0,1654.8,1381.01,273.79,Yes
+VIS-52761,Cardiology,Emergency,13,55999.89,36969.89,19030.0,No
+VIS-52762,Pediatrics,Outpatient,0,873.59,557.66,315.93,No
+VIS-52763,Pediatrics,Scheduled,6,25475.03,20103.02,5372.01,No
+VIS-52764,Pediatrics,Emergency,13,54265.04,39413.75,14851.29,No
+VIS-52765,General Medicine,Emergency,6,33154.99,13421.51,19733.48,No
+VIS-52766,Pediatrics,Scheduled,8,16137.4,11985.63,4151.77,No
+VIS-52767,General Medicine,Outpatient,0,3370.66,2548.89,821.77,No
+VIS-52768,Cardiology,Outpatient,0,880.08,428.75,451.33,No
+VIS-52769,General Medicine,Outpatient,0,1371.91,1035.37,336.54,No
+VIS-52770,Pediatrics,Scheduled,12,39928.32,35812.73,4115.59,Yes
+VIS-52771,Orthopedics,Outpatient,0,3287.88,1798.56,1489.32,No
+VIS-52772,Neurology,Scheduled,5,51199.94,21467.42,29732.52,No
+VIS-52773,Pediatrics,Emergency,12,21678.92,17889.64,3789.28,No
+VIS-52774,Pediatrics,Emergency,5,6238.9,3134.79,3104.11,Yes
+VIS-52775,Cardiology,Emergency,11,49897.85,39379.68,10518.17,Yes
+VIS-52776,Neurology,Scheduled,11,139588.44,84245.83,55342.61,No
+VIS-52777,Orthopedics,Outpatient,0,2269.16,1933.14,336.02,Yes
+VIS-52778,Orthopedics,Outpatient,0,2012.96,1753.27,259.69,No
+VIS-52779,General Medicine,Scheduled,7,42595.17,25473.4,17121.77,No
+VIS-52780,Cardiology,Scheduled,10,143549.44,127821.88,15727.56,Yes
+VIS-52781,General Medicine,Emergency,13,31263.04,12939.36,18323.68,No
+VIS-52782,Pediatrics,Emergency,11,10696.53,7321.84,3374.69,No
+VIS-52783,Cardiology,Scheduled,11,107418.81,82646.86,24771.95,Yes
+VIS-52784,General Medicine,Scheduled,7,58845.57,36124.51,22721.06,No
+VIS-52785,Neurology,Scheduled,3,102489.73,74752.35,27737.38,Yes
+VIS-52786,Orthopedics,Outpatient,0,2639.91,1461.73,1178.18,No
+VIS-52787,Orthopedics,Outpatient,0,1711.85,751.0,960.85,No
+VIS-52788,Pediatrics,Outpatient,0,2450.17,2002.9,447.27,No
+VIS-52789,Cardiology,Emergency,1,68157.99,37362.88,30795.11,No
+VIS-52790,General Medicine,Emergency,5,62760.66,31243.74,31516.92,Yes
+VIS-52791,Orthopedics,Emergency,10,7216.8,3607.96,3608.84,Yes
+VIS-52792,General Medicine,Outpatient,0,2149.24,1743.64,405.6,No
+VIS-52793,Neurology,Scheduled,11,53369.98,23102.18,30267.8,No
+VIS-52794,General Medicine,Emergency,4,63928.13,41486.0,22442.13,No
+VIS-52795,Cardiology,Outpatient,0,823.94,409.62,414.32,No
+VIS-52796,Orthopedics,Scheduled,1,22548.03,16367.28,6180.75,No
+VIS-52797,Neurology,Scheduled,5,141520.06,113145.76,28374.3,No
+VIS-52798,General Medicine,Outpatient,0,1389.14,945.76,443.38,No
+VIS-52799,Cardiology,Emergency,6,116977.34,82754.12,34223.22,Yes
+VIS-52800,General Medicine,Scheduled,7,38823.96,27632.2,11191.76,No
+VIS-52801,Cardiology,Outpatient,0,4152.01,2850.37,1301.64,No
+VIS-52802,Pediatrics,Outpatient,0,4030.48,2053.68,1976.8,No
+VIS-52803,Cardiology,Outpatient,0,2932.07,2130.9,801.17,No
+VIS-52804,Cardiology,Emergency,10,85716.94,67468.94,18248.0,No
+VIS-52805,General Medicine,Emergency,11,14065.91,11422.37,2643.54,No
+VIS-52806,Cardiology,Emergency,12,20035.74,8809.44,11226.3,No
+VIS-52807,Pediatrics,Emergency,9,48925.88,29299.44,19626.44,No
+VIS-52808,Cardiology,Outpatient,0,3066.48,1792.69,1273.79,No
+VIS-52809,General Medicine,Emergency,12,52722.33,45432.44,7289.89,No
+VIS-52810,General Medicine,Scheduled,4,6092.39,4445.8,1646.59,No
+VIS-52811,Neurology,Outpatient,0,4254.63,2707.6,1547.03,No
+VIS-52812,Neurology,Outpatient,0,1070.22,941.61,128.61,No
+VIS-52813,Pediatrics,Outpatient,0,4147.14,1992.29,2154.85,No
+VIS-52814,Pediatrics,Emergency,1,16473.76,9567.53,6906.23,No
+VIS-52815,Orthopedics,Scheduled,4,20599.13,14718.69,5880.44,Yes
+VIS-52816,Neurology,Outpatient,0,4025.65,2637.02,1388.63,Yes
+VIS-52817,Orthopedics,Scheduled,11,32086.34,22309.38,9776.96,No
+VIS-52818,Cardiology,Emergency,7,104357.39,81485.49,22871.9,No
+VIS-52819,Cardiology,Emergency,1,131697.49,98515.62,33181.87,Yes
+VIS-52820,Neurology,Outpatient,0,1878.9,1368.89,510.01,No
+VIS-52821,Orthopedics,Emergency,13,13145.81,9960.14,3185.67,No
+VIS-52822,General Medicine,Outpatient,0,2799.7,2213.91,585.79,No
+VIS-52823,Orthopedics,Emergency,9,28295.45,14296.19,13999.26,No
+VIS-52824,Cardiology,Emergency,6,118234.7,87977.3,30257.4,No
+VIS-52825,Orthopedics,Emergency,10,5302.94,3883.03,1419.91,No
+VIS-52826,Neurology,Emergency,8,89191.31,67116.98,22074.33,No
+VIS-52827,Pediatrics,Scheduled,6,35956.05,18776.83,17179.22,No
+VIS-52828,Pediatrics,Outpatient,0,3943.97,2132.19,1811.78,No
+VIS-52829,Cardiology,Scheduled,7,88683.36,69656.95,19026.41,No
+VIS-52830,General Medicine,Outpatient,0,4484.01,2641.08,1842.93,No
+VIS-52831,General Medicine,Emergency,3,6592.01,5679.09,912.92,No
+VIS-52832,Cardiology,Outpatient,0,2663.22,1216.7,1446.52,No
+VIS-52833,Neurology,Outpatient,0,4411.22,2144.91,2266.31,No
+VIS-52834,Orthopedics,Emergency,8,61736.14,30415.83,31320.31,No
+VIS-52835,Cardiology,Outpatient,0,1608.81,873.16,735.65,No
+VIS-52836,Orthopedics,Outpatient,0,3860.72,3282.83,577.89,No
+VIS-52837,Pediatrics,Scheduled,5,53322.34,31369.77,21952.57,No
+VIS-52838,General Medicine,Outpatient,0,4361.2,2750.66,1610.54,No
+VIS-52839,General Medicine,Outpatient,0,2684.67,1641.39,1043.28,No
+VIS-52840,Cardiology,Scheduled,7,82388.57,66193.64,16194.93,No
+VIS-52841,Pediatrics,Scheduled,7,52187.73,30694.38,21493.35,No
+VIS-52842,Cardiology,Outpatient,0,4496.26,3670.07,826.19,No
+VIS-52843,Pediatrics,Emergency,6,23548.12,15093.77,8454.35,No
+VIS-52844,Pediatrics,Emergency,3,45998.08,23995.24,22002.84,No
+VIS-52845,General Medicine,Scheduled,11,45269.01,27858.45,17410.56,No
+VIS-52846,General Medicine,Scheduled,1,56439.46,33770.05,22669.41,No
+VIS-52847,Cardiology,Emergency,6,98381.65,51238.16,47143.49,No
+VIS-52848,Neurology,Emergency,13,72940.63,33640.91,39299.72,Yes
+VIS-52849,Orthopedics,Emergency,9,23649.19,19407.99,4241.2,No
+VIS-52850,Pediatrics,Scheduled,2,63150.64,41540.35,21610.29,No
+VIS-52851,Orthopedics,Scheduled,2,25144.17,13110.24,12033.93,No
+VIS-52852,Cardiology,Outpatient,0,1744.04,1069.21,674.83,No
+VIS-52853,General Medicine,Scheduled,10,52559.39,36945.67,15613.72,Yes
+VIS-52854,Orthopedics,Outpatient,0,2641.31,2007.05,634.26,No
+VIS-52855,General Medicine,Scheduled,1,15994.79,11357.3,4637.49,No
+VIS-52856,Cardiology,Emergency,1,59755.53,30892.91,28862.62,Yes
+VIS-52857,Orthopedics,Outpatient,0,1552.83,706.85,845.98,No
+VIS-52858,Neurology,Emergency,2,39800.44,17387.99,22412.45,No
+VIS-52859,Orthopedics,Scheduled,1,9547.62,4334.73,5212.89,No
+VIS-52860,General Medicine,Scheduled,12,43711.3,25041.37,18669.93,No
+VIS-52861,Neurology,Scheduled,12,61378.77,35445.02,25933.75,No
+VIS-52862,Orthopedics,Outpatient,0,1020.19,907.05,113.14,No
+VIS-52863,General Medicine,Emergency,12,44059.47,18121.79,25937.68,Yes
+VIS-52864,General Medicine,Emergency,11,22810.72,16335.65,6475.07,Yes
+VIS-52865,Orthopedics,Outpatient,0,1399.6,917.55,482.05,Yes
+VIS-52866,General Medicine,Scheduled,13,62619.25,29608.86,33010.39,No
+VIS-52867,General Medicine,Emergency,6,9486.65,8294.59,1192.06,No
+VIS-52868,Orthopedics,Scheduled,5,28199.91,22715.29,5484.62,No
+VIS-52869,Orthopedics,Scheduled,8,41932.44,21403.44,20529.0,No
+VIS-52870,Neurology,Outpatient,0,4475.63,2443.57,2032.06,No
+VIS-52871,General Medicine,Outpatient,0,1105.1,552.58,552.52,No
+VIS-52872,Neurology,Scheduled,13,135891.73,75313.47,60578.26,No
+VIS-52873,Pediatrics,Emergency,10,57852.61,29734.02,28118.59,No
+VIS-52874,Cardiology,Emergency,7,115629.64,61158.82,54470.82,No
+VIS-52875,General Medicine,Scheduled,12,11158.94,7345.9,3813.04,No
+VIS-52876,Cardiology,Scheduled,4,50684.76,28827.77,21856.99,Yes
+VIS-52877,Orthopedics,Scheduled,9,21266.99,13715.49,7551.5,No
+VIS-52878,Pediatrics,Outpatient,0,2776.76,1153.28,1623.48,No
+VIS-52879,Pediatrics,Scheduled,11,12197.92,9401.47,2796.45,No
+VIS-52880,Cardiology,Outpatient,0,3820.18,3301.17,519.01,Yes
+VIS-52881,Cardiology,Emergency,11,102729.09,92273.85,10455.24,Yes
+VIS-52882,Cardiology,Outpatient,0,3985.94,1994.15,1991.79,No
+VIS-52883,Cardiology,Scheduled,4,41609.11,24633.07,16976.04,No
+VIS-52884,General Medicine,Outpatient,0,3095.75,2745.41,350.34,No
+VIS-52885,Orthopedics,Outpatient,0,3948.54,1998.21,1950.33,No
+VIS-52886,General Medicine,Emergency,9,8026.97,5375.91,2651.06,No
+VIS-52887,General Medicine,Outpatient,0,2837.19,2268.73,568.46,No
+VIS-52888,Neurology,Emergency,4,108720.6,45037.24,63683.36,No
+VIS-52889,Neurology,Emergency,2,61419.43,27795.0,33624.43,No
+VIS-52890,Pediatrics,Emergency,2,26212.4,13061.11,13151.29,Yes
+VIS-52891,Pediatrics,Emergency,13,6937.9,4355.47,2582.43,No
+VIS-52892,General Medicine,Scheduled,6,34382.41,14014.43,20367.98,No
+VIS-52893,General Medicine,Outpatient,0,3006.34,1850.8,1155.54,No
+VIS-52894,Orthopedics,Emergency,6,49423.67,23760.78,25662.89,No
+VIS-52895,Cardiology,Scheduled,7,23482.38,19369.89,4112.49,No
+VIS-52896,Orthopedics,Emergency,13,29999.75,19294.93,10704.82,No
+VIS-52897,Cardiology,Scheduled,12,46252.98,20148.01,26104.97,No
+VIS-52898,General Medicine,Scheduled,7,17412.7,10994.7,6418.0,Yes
+VIS-52899,Orthopedics,Outpatient,0,1708.93,1093.93,615.0,No
+VIS-52900,Cardiology,Emergency,13,59955.59,32966.38,26989.21,No
+VIS-52901,Neurology,Scheduled,12,109460.37,63912.08,45548.29,No
+VIS-52902,Orthopedics,Outpatient,0,2412.06,2135.36,276.7,No
+VIS-52903,Orthopedics,Emergency,3,8790.42,4602.71,4187.71,No
+VIS-52904,Cardiology,Outpatient,0,2085.35,1539.6,545.75,No
+VIS-52905,Cardiology,Emergency,10,26589.66,19424.43,7165.23,No
+VIS-52906,Pediatrics,Scheduled,7,17713.15,10825.72,6887.43,No
+VIS-52907,Neurology,Emergency,9,29199.25,25288.67,3910.58,No
+VIS-52908,General Medicine,Emergency,9,63319.82,49691.64,13628.18,No
+VIS-52909,Pediatrics,Outpatient,0,4056.32,1665.22,2391.1,No
+VIS-52910,Neurology,Scheduled,11,95118.01,61142.79,33975.22,No
+VIS-52911,Orthopedics,Scheduled,7,20033.55,9155.22,10878.33,No
+VIS-52912,Orthopedics,Emergency,4,15457.16,8400.14,7057.02,No
+VIS-52913,Orthopedics,Scheduled,8,55517.44,28833.15,26684.29,No
+VIS-52914,General Medicine,Outpatient,0,1069.04,831.47,237.57,Yes
+VIS-52915,Pediatrics,Scheduled,2,46593.18,24441.03,22152.15,No
+VIS-52916,Orthopedics,Scheduled,8,22691.03,20340.53,2350.5,No
+VIS-52917,General Medicine,Outpatient,0,2611.57,1212.17,1399.4,No
+VIS-52918,Orthopedics,Outpatient,0,3496.22,2118.08,1378.14,No
+VIS-52919,Cardiology,Emergency,12,16833.18,10852.27,5980.91,No
+VIS-52920,Pediatrics,Scheduled,12,15533.27,9574.7,5958.57,No
+VIS-52921,Neurology,Outpatient,0,3194.45,1426.84,1767.61,No
+VIS-52922,General Medicine,Outpatient,0,4203.01,2155.63,2047.38,No
+VIS-52923,General Medicine,Outpatient,0,1754.99,1158.96,596.03,No
+VIS-52924,Cardiology,Outpatient,0,1353.81,1082.93,270.88,No
+VIS-52925,Pediatrics,Scheduled,11,60489.42,45016.2,15473.22,No
+VIS-52926,Pediatrics,Outpatient,0,4001.73,2690.13,1311.6,No
+VIS-52927,Orthopedics,Outpatient,0,4166.22,3702.91,463.31,No
+VIS-52928,Cardiology,Scheduled,3,28587.57,22312.18,6275.39,Yes
+VIS-52929,Orthopedics,Scheduled,5,60413.09,50340.29,10072.8,No
+VIS-52930,Pediatrics,Emergency,3,39878.55,16204.98,23673.57,No
+VIS-52931,Orthopedics,Emergency,13,45016.82,22872.48,22144.34,No
+VIS-52932,Pediatrics,Emergency,6,32247.12,24505.31,7741.81,No
+VIS-52933,Orthopedics,Scheduled,6,26323.88,14192.54,12131.34,No
+VIS-52934,Cardiology,Outpatient,0,1217.56,702.52,515.04,Yes
+VIS-52935,General Medicine,Outpatient,0,1627.38,1131.63,495.75,No
+VIS-52936,Neurology,Emergency,8,90155.08,60523.9,29631.18,No
+VIS-52937,Pediatrics,Scheduled,1,24011.83,12255.16,11756.67,No
+VIS-52938,Orthopedics,Outpatient,0,1242.88,1043.2,199.68,No
+VIS-52939,Orthopedics,Outpatient,0,3425.65,2445.54,980.11,No
+VIS-52940,Cardiology,Outpatient,0,2755.58,2046.54,709.04,No
+VIS-52941,Cardiology,Outpatient,0,952.01,775.19,176.82,No
+VIS-52942,Neurology,Outpatient,0,3288.35,1483.77,1804.58,No
+VIS-52943,Orthopedics,Emergency,5,56690.12,36112.64,20577.48,No
+VIS-52944,Orthopedics,Outpatient,0,3670.17,1626.46,2043.71,No
+VIS-52945,Cardiology,Outpatient,0,4221.33,1843.37,2377.96,No
+VIS-52946,Cardiology,Outpatient,0,2050.21,1559.42,490.79,No
+VIS-52947,Pediatrics,Scheduled,5,10284.85,8175.0,2109.85,No
+VIS-52948,Neurology,Outpatient,0,3442.27,1467.18,1975.09,No
+VIS-52949,General Medicine,Emergency,9,59118.03,48549.72,10568.31,No
+VIS-52950,Orthopedics,Outpatient,0,1980.29,1070.64,909.65,No
+VIS-52951,Neurology,Outpatient,0,1781.83,1296.21,485.62,No
+VIS-52952,Cardiology,Emergency,10,107076.31,79539.81,27536.5,No
+VIS-52953,Pediatrics,Outpatient,0,3494.35,2614.5,879.85,No
+VIS-52954,Pediatrics,Outpatient,0,3869.34,2668.91,1200.43,No
+VIS-52955,Cardiology,Scheduled,4,111201.33,50776.73,60424.6,No
+VIS-52956,Pediatrics,Scheduled,6,29026.04,13231.52,15794.52,No
+VIS-52957,Pediatrics,Emergency,12,30380.37,14293.29,16087.08,No
+VIS-52958,Orthopedics,Scheduled,11,53278.12,45843.66,7434.46,No
+VIS-52959,Pediatrics,Emergency,11,21029.05,10624.2,10404.85,No
+VIS-52960,Cardiology,Scheduled,10,26465.31,12611.46,13853.85,No
+VIS-52961,General Medicine,Scheduled,7,18076.9,16164.94,1911.96,No
+VIS-52962,Pediatrics,Emergency,3,35320.41,14205.5,21114.91,No
+VIS-52963,Cardiology,Scheduled,12,87874.18,69274.76,18599.42,Yes
+VIS-52964,General Medicine,Scheduled,6,9236.26,7597.69,1638.57,Yes
+VIS-52965,Orthopedics,Outpatient,0,1922.44,1405.43,517.01,Yes
+VIS-52966,General Medicine,Emergency,13,49957.55,44333.84,5623.71,No
+VIS-52967,Cardiology,Scheduled,13,126708.84,71805.87,54902.97,Yes
+VIS-52968,Cardiology,Scheduled,3,29280.91,13000.19,16280.72,No
+VIS-52969,Neurology,Emergency,12,80989.28,42142.4,38846.88,No
+VIS-52970,General Medicine,Outpatient,0,1354.04,608.76,745.28,No
+VIS-52971,Cardiology,Scheduled,6,108033.01,69521.12,38511.89,Yes
+VIS-52972,Neurology,Scheduled,1,32880.34,29014.14,3866.2,No
+VIS-52973,Cardiology,Outpatient,0,1157.68,762.66,395.02,No
+VIS-52974,General Medicine,Outpatient,0,2430.67,1367.7,1062.97,No
+VIS-52975,Pediatrics,Emergency,9,10683.5,9114.64,1568.86,No
+VIS-52976,General Medicine,Scheduled,6,53964.68,38136.3,15828.38,No
+VIS-52977,Orthopedics,Outpatient,0,3859.32,3338.31,521.01,No
+VIS-52978,General Medicine,Scheduled,6,35703.63,31511.57,4192.06,No
+VIS-52979,Orthopedics,Scheduled,13,39347.84,34166.72,5181.12,No
+VIS-52980,Orthopedics,Outpatient,0,1290.6,962.91,327.69,No
+VIS-52981,General Medicine,Emergency,4,21598.67,14058.91,7539.76,No
+VIS-52982,Cardiology,Scheduled,5,28093.3,15313.23,12780.07,Yes
+VIS-52983,Pediatrics,Scheduled,4,17862.35,15552.21,2310.14,No
+VIS-52984,Pediatrics,Emergency,6,28671.69,19281.68,9390.01,No
+VIS-52985,Orthopedics,Scheduled,7,45910.69,41213.6,4697.09,No
+VIS-52986,Orthopedics,Scheduled,1,48677.78,41821.32,6856.46,Yes
+VIS-52987,Orthopedics,Emergency,3,31668.3,18664.13,13004.17,No
+VIS-52988,General Medicine,Outpatient,0,1884.25,1578.43,305.82,No
+VIS-52989,Orthopedics,Scheduled,2,53578.57,35756.92,17821.65,Yes
+VIS-52990,Orthopedics,Scheduled,11,31253.99,24106.53,7147.46,No
+VIS-52991,Neurology,Outpatient,0,2873.92,1840.66,1033.26,Yes
+VIS-52992,Pediatrics,Emergency,12,21004.68,18792.79,2211.89,No
+VIS-52993,Pediatrics,Scheduled,5,8990.97,5389.53,3601.44,No
+VIS-52994,Neurology,Scheduled,8,33880.4,15174.93,18705.47,Yes
+VIS-52995,Orthopedics,Scheduled,5,47787.01,39620.87,8166.14,No
+VIS-52996,Orthopedics,Scheduled,9,21593.49,16801.22,4792.27,No
+VIS-52997,Neurology,Emergency,1,28809.42,13341.39,15468.03,No
+VIS-52998,Cardiology,Outpatient,0,3175.5,2071.72,1103.78,No
+VIS-52999,General Medicine,Scheduled,11,33680.08,24900.21,8779.87,No
